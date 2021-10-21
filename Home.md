@@ -1,2 +1,2 @@
-OntoSmart is a methdology for ontology development.
+OntoSmart is a methodology for ontology development.
 Its core is reutilization, and ontology networking when neccesary.
