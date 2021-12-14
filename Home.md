@@ -5,7 +5,7 @@
 
 Since its begining todate, Ontologies as software artifacts, an Ontology Engineering, as the discipline characterized as the systematic development of ontologies, have evolved considerable. Making Ontology development process a high complex task. 
 
-Ontologies went to be: "the specification of a conceptualization" (Gruber), to a complex hierarchical structure where the Uper Level Ontology (ULO) stands out, 
+Ontologies went to be: "the specification of a conceptualization" (Gruber), to a complex hierarchical structure where the Uper Level Ontology (ULO) stands out as the interoperability artifact by excellence. 
 
 # Building Blocks
 
