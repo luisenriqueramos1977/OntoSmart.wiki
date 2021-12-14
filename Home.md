@@ -5,6 +5,8 @@
 
 Since its begining todate, Ontologies as software artifacts, an Ontology Engineering, as the discipline characterized as the systematic development of ontologies, have evolved considerable. Making Ontology development process a high complex task. 
 
+Ontologies went to be: "the specification of a compcetualization" (Gruber), 
+
 # Building Blocks
 
 
