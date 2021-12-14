@@ -7,6 +7,8 @@ Since its begining todate, Ontologies as software artifacts, an Ontology Enginee
 
 Ontologies went to be: "the specification of a conceptualization" (Gruber), to a complex hierarchical structure where the Uper Level Ontology (ULO) stands out as the interoperability artifact by excellence (Gomez Perez).  
 
+Languages for the development of ontologies also evolved together with this discipline. 
+
 # Building Blocks
 
 
