@@ -9,7 +9,7 @@ Ontologies went to be: "the specification of a conceptualization" (Gruber), to a
 
 Languages for the development of ontologies also evolved together with this discipline. Going from FOL based languages, like Commom Logic (CL), to RDf and OWL (a DL based language). Today almost all projects where ontologies are used, choose RDF/OWL to develop their ontologies.
 
-Of course, given the complexity of the Ontology development process, and the necesity of a systematic development, many methdologies for Ontologies develoment have been proposed to date.  The methontology (gomez perez) is the first we want to mention, given that this is one of the earlier efforts to systematize the ontology development process. In the methontology ontology is aimmed at being developed from scratch using different sources of data, and its proponents provided a set off defined steps and criterias to go across its workflow. 
+Of course, given the complexity of the Ontology development process, and the necesity of a systematic development, many methdologies for Ontologies develoment have been proposed to date.  The Methontology (gomez perez) is the first we want to mention, given that this is one of the earlier efforts to systematize the ontology development process. In the Methontology ontology is aimmed at being developed from scratch using different sources of data, and its proponents provided a set of defined steps and criterias to go across its workflow. Besides of the relevance of the Methontology, todate there is a large amount of ontologies developed. 
 
  
 
