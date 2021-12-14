@@ -13,6 +13,8 @@ Of course, given the complexity of the Ontology development process, and the nec
 
 This issue of many Ontologies representing the same domain, sometimes in contradictory way (citation needed), same as Ontologies become very large to be maneagable, made appear other approaches and methodologies. Neon Methodology (gomez perez) and E-connections (kutz) are some of those. In the case of Neon Methodology its aim is at reutilization of existing Ontologies, and creation of modules that should be integrated in a new one Ontology, while in E-connections its aim at extending one ontology writen in a low expressive language, beyond its expresiveness limitation, in order to satisfy certain requirement.
 
+Here we want to remark the variable **expresiveness**. 
+
 # Building Blocks
 
 
