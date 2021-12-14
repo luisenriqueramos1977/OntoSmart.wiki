@@ -3,7 +3,7 @@
 
 # Justification
 
-Since its begining todate, Ontologies as software artifacts, an Ontology Engineering have evolved considerable. Making Onotlogy development process a high complex task. 
+Since its begining todate, Ontologies as software artifacts, an Ontology Engineering, as the discipline characterize as the for the systematic development of ontologies, have evolved considerable. Making Ontology development process a high complex task. 
 
 # Building Blocks
 
