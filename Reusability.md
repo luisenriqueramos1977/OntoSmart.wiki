@@ -1,4 +1,4 @@
-The possibility of ontology re utilization is for more than saving time in development, it also imply a higher possibility of interoperability, because implies at least an agreement in terminology. This aspect drove us to present the following task to facilitate reuse within Onto\textit{Smart}:
+The possibility of ontology re utilization is for more than saving time in development, it also imply a higher possibility of interoperability, because implies at least an agreement in terminology. This aspect drove us to present the following task to facilitate reuse within Onto<em>Smart</em>:
 
 
 \begin{itemize}
