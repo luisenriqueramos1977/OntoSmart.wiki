@@ -1,6 +1,4 @@
 The possibility of ontology re utilization is for more than saving time in development, it also imply a higher possibility of interoperability, because implies at least an agreement in terminology. This aspect drove us to present the following task to facilitate reuse within Onto<em>Smart</em>:
-
-	
 	* **Finding ontologies related to the target domain**
 	
 	This task can be carried out in two independent ways.  First obtaining information about related ontologies from documentary sources -- that is, obtaining ontology references from specialized scientific search engines or related document sources, such as specialized books. Second, ontologies can also be obtained from specialized ontology search engines such as \gls{lov}\footnote{https://lov.linkeddata.es/dataset/lov/},  AberOWL ontology repository\footnote{http://aber-owl.net/}, and Ontohub\footnote{https://ontohub.org/}.
