@@ -25,10 +25,10 @@ There are other aspects that we will discuss later, regarding this methodologies
 In next Section we will intrduce Onto<em>Smart</em> in a general way.
 
 
+[Building Blocks](Building Blocks)
 
 
-
-# Building Blocks
+# 
 
 
 [[https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/ontosmart_12_2021_building_blocks.png]]
