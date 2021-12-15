@@ -15,7 +15,9 @@ This issue of many Ontologies representing the same domain, sometimes in contrad
 
 Here we want to remark the variable **expresiveness**. In Ontology Engineering we have to deal with the ambivalence of **expresiveness** and **decidability**. That means, on the one hand, while FOL is highly expresivess, it is low decidable. Meanwhile, on the other hand OWL is a high decidable Ontology Language, but low expressive. 
 
-Going into details of expresiveness, OWL, one of the most used ontology language has a very limited expresiveness, in order to grand decidability in a reasonable time. That means, for instance, that with OWL we only can represent binary relations. There are some patters to overcome this issue in practical ways, but this is a fundamental limitations to take in account. Moreover, OWL supports transitive or irreflexible relations, but not both simultaneously.  As a consequence of this inference about parthood relations and ordering can not be performed. Finally, given that OWL is based in monotonic logic, no reasoning that implies changes in the Knowledge Base (KB) can be performed. 
+Going into details of expresiveness, OWL, one of the most used ontology language has a very limited expresiveness, in order to grand decidability in a reasonable time. That means, for instance, that with OWL we only can represent binary relations. There are some patters to overcome this issue in practical ways, but this is a fundamental limitations to take in account. Moreover, OWL supports transitive or irreflexible relations, but not both simultaneously.  As a consequence of this inference about parthood relations and ordering can not be performed. Finally, given that OWL is based in monotonic logic, no reasoning that implies consecutive changes in the Knowledge Base (KB) can be performed. 
+
+Having in mind the limitations of OWL we can retake Neon and E-connections, to say that Neon does not provide a mechanism to deal with OWL limitations, and that E-connections 
 
 
 
