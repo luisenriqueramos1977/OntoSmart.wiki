@@ -17,7 +17,11 @@ Thus, going into a first abstraction level accros Onto<em>Smart</em> Building Bl
 
 * **Heterogeneity**, we proceed to evaluate the reasoning requirements, and to draw the bridge among the respective logics in order to reach the scheduled goals. From **Axiomatization** or  **Heterogeneity**, we proceed to implementation. 
 
-* **Implementation** in most Ontology Engineering is a common activity in most Ontology Methodologies. It implies the implementation of the ontology in a target ontology language. Of course, given that our methodology is reusability focused, at this stage is highly likely to have an ontology or group of ontologies implemented in a given ontology language. If not the case, then we must proceed to implement it. At the end of our methodology, we present the **System Evaluation** Building Block. Our evaluation recommendation is two fold, first considering development process, and also consider functionality and application, Subsection **system_evaluation** we described more details of our approach.
+* **Implementation** in most Ontology Engineering is a common activity in most Ontology Methodologies. It implies the implementation of the ontology in a target ontology language. Of course, given that our methodology is reusability focused, at this stage is highly likely to have an ontology or group of ontologies implemented in a given ontology language. If not the case, then we must proceed to implement it. At the end of our methodology, we present the **System Evaluation** Building Block. 
+
+* **System Evaluation** Our evaluation recommendation is two fold, first considering development process, and also consider functionality and application, Subsection **system_evaluation** we described more details of our approach.
+
+* **Return_Disp** is an stage used in the case the previous step was not satisfactory, then we return to initial stage and repeat the procedure.
 
 **Building Blocks**
 
