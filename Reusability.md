@@ -2,7 +2,7 @@ The possibility of ontology re utilization is for more than saving time in devel
 
 * **Finding ontologies related to the target domain**
 	
-	This task can be carried out in two independent ways.  First obtaining information about related ontologies from documentary sources -- that is, obtaining ontology references from specialized scientific search engines or related document sources, such as specialized books. Second, ontologies can also be obtained from specialized ontology search engines such as \gls{lov}\footnote{https://lov.linkeddata.es/dataset/lov/},  AberOWL ontology repository\footnote{http://aber-owl.net/}, and Ontohub\footnote{https://ontohub.org/}.
+	This task can be carried out in two independent ways.  First obtaining information about related ontologies from documentary sources -- that is, obtaining ontology references from specialized scientific search engines or related document sources, such as specialized books. Second, ontologies can also be obtained from specialized ontology search engines such as [LOV](https://lov.linkeddata.es/dataset/lov/),  [AberOWL ontology repository](http://aber-owl.net/), and [Ontohub](https://ontohub.org/).
 	
 * **Quality assurance from the information point of view**
 	
