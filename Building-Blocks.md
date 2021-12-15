@@ -28,6 +28,6 @@ Thus, going into a first abstraction level accros Onto<em>Smart</em> Building Bl
 [[https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/ontosmart_12_2021_building_blocks.png]]
 
 
-Every Building Blocks redirect to a Section, where they are described in details, and in most cases we provide additional elements like definitions and metrics which will help us along the use of Onto<em>Smart</em>. We also included some Sections with experimental implementations of Onto<em>Smart</em>, and Software Application where Onto<em>Smart</em>  is being progressive implemented. 
+Every Building Blocks redirect to a Section, where they are described in details, and in most cases we provide additional elements like definitions and metrics which will help us along the use of Onto<em>Smart</em>. We also included some Sections with experimental implementations of Onto<em>Smart</em>, and **Onto<em>Smart</em>  Suit** a Software Application where Onto<em>Smart</em>  is being progressive implemented. 
 
 
