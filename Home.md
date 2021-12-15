@@ -21,6 +21,8 @@ Having in mind the limitations of OWL we can retake Neon and E-connections, to s
 
 There are other aspects that we will discuss later, regarding this methodologies, but the aspects mentioned in the previous paragraph are the basemen to propose Onto<em>Smart</em>, as a methodology that let us go from the users' requirements to the development of an ontology or network of ontologies toward the inclusion of a more expresive (hetereogenous logics) when neccesary.
 
+In next Section we will intrduce Onto<em>Smart</em> in a general way.
+
 
 
 
