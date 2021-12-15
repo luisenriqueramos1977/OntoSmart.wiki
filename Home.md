@@ -27,6 +27,8 @@ In next Section we will intrduce Onto<em>Smart</em> in a general way.
 
 [Building Blocks]https://github.com/luisenriqueramos1977/OntoSmart/wiki/Building-Blocks
 
+[Building Blocks](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Building-Blocks)
+
 
 # 
 
