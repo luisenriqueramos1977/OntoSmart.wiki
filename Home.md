@@ -1,6 +1,6 @@
 # Presentation
 
-OntoSmart is a methodology for ontology development. Its core is reutilization, and ontology networking when neccesary.
+Onto<em>Smart</em> is a methodology for ontology development. Its core is reutilization, and ontology networking when neccesary.
 
 # Justification
 
