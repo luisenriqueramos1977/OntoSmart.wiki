@@ -1,4 +1,4 @@
-As it can be evidenced in the figure, Onto<em>Smart</em> is divded in two large Sections, identified as **Development** and **Implementation**. That is because we developed Onto<em>Smart</em> in an application centered context given that we consider that using methodologies products in applications is the best way to evaluate the methodology itself.
+As it can be evidenced in the figure (below), Onto<em>Smart</em> is divded in two large Sections, identified as **Development** and **Implementation**. That is because we developed Onto<em>Smart</em> in an application centered context given that we consider that using methodologies products in applications is the best way to evaluate the methodology itself.
 
 
 
