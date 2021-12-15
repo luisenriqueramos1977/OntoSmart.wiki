@@ -19,9 +19,9 @@ Going into details of expresiveness, OWL, one of the most used ontology language
 
 Having in mind the limitations of OWL we can retake Neon and E-connections, to say that Neon does not provide a mechanism to deal with OWL limitations, and that E-connections provides a framework to extend an OWL ontology to a FOL based language, but it does not provide a criteria to go from the requirements of a user toward a network of ontologies or hyperontology (bateman). 
 
-There are other aspects that we will discuss later, regarding this methodologies, but the aspects mentioned in the previous paragraph are the basemen to propose Onto_ Smart _, as a methodology
+There are other aspects that we will discuss later, regarding this methodologies, but the aspects mentioned in the previous paragraph are the basemen to propose Onto<em>Smart</em>, as a methodology
 
-<em>cat's meow</em>.
+
 
 
 
