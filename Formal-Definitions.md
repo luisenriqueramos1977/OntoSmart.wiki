@@ -2,7 +2,7 @@ Thus, in order to continue with this subject, and to provide sufficient generali
 
 
 ## Definition 1
-	A set of overlapping ontologies is a set of the form 
+> A set of overlapping ontologies is a set of the form 
 	
 	$O \equiv \{O_{1},O_{2},..,O_{n}\}$
 	where any ontology is of the form $O_{i} \equiv \{C,P,I\}$. If C, P and I corresponds to Concepts, Predicates and Instances, then 
