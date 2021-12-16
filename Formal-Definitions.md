@@ -21,7 +21,8 @@ the following conditions are fulfilled
 	
 and
 	
-2. <a href="https://www.codecogs.com/eqnedit.php?latex=C_{i}&space;\neq&space;C_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{i}&space;\neq&space;C_{j}" title="C_{i} \neq C_{j}" /></a>
+2. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=C_{i}&space;\neq&space;C_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{i}&space;\neq&space;C_{j}" title="C_{i} \neq C_{j}" /></a>
 	
 
 
