@@ -25,7 +25,7 @@ In Definition \ref{def4.1} we considered that for any arbitrary set of ontologie
 Another fundamental aspect in ontology re utilization, and in our methodology, is the requirement of finding ontologies that are able to provide answers to \gls{cq}. In this regard, we expect to obtain answers to \gls{cq} from the knowledge encoded in the ontology in the form of concepts or their instantiation. Moreover, methodologically speaking, we can consider the process depicted in Fig. \ref{figure3-1} as finished, as soon as we find an ontology that provides answers to all the proposed \gls{cq}, if any. We formalize this scenario below:
 
 
-Definition 2
+## Definition 2
 	
 	Given an ontology $O$, and a set of competency questions $CQ$, where  $CQ \equiv \{q_{1},q_{2},..,q_{n}\}$, both sets are related by means of an answer function $f$. This can be represented as follows:
 	
@@ -60,7 +60,7 @@ Definition 2
 
 
 
-Definition 2
+## Definition 3
 	
 	Given a set of ontologies $O$, a set of competency questions $Q \equiv \{q_{1},q_{2},..,q_{n}\}$, and an answer function  defined as indicated in Definition \ref{def4.2}, a fully reusable ontology $o_{r} \in O$ is where:
 	
@@ -75,7 +75,7 @@ The definition above provides us with a mechanism to determine when ontology can
 
 With the notions previously defined it is possible to introduce the next definition:
 
-Definition 2
+## Definition 4
 	(Modular Domain). Given a set of ontologies 
 	$O\equiv\{O_{1},O_{2},..,$
 	$O_{x},O_{y}\}$, a set of competency questions $CQ \equiv \{q_{1},q_{2},..,q_{n}\}$, a set of concepts $C \equiv \{c_{1},c_{2},..,c_{j}\}$ and a function  $f(q_{n} )$, then a modular domain (D) is defined as follows:
