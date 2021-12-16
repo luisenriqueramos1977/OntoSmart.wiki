@@ -16,17 +16,16 @@ The possibility of ontology re utilization is for more than saving time in devel
 	To apply \gls{cq}´s in the selected ontologies we followed a process similar to the one proposed by \cite{Diefenbach_2018} for performing automatic questions answering using Semantic Web Technologies. Those specific steps are listed bellow:
 	
 	
-	\begin{enumerate}
-		\item To identify entities, properties, actions (verbs) and classes in \gls{cq}. 
+		1. To identify entities, properties, actions (verbs) and classes in \gls{cq}. 
 		
-		\item To identify possible query patterns. 
+		2. To identify possible query patterns. 
 		
-		\item To build queries according to patterns.
+		3. To build queries according to patterns.
 		
-		\item To apply queries to ontologies. 
+		4. To apply queries to ontologies. 
 		
-		\item To tabulate and graph results.
-	\end{enumerate}
+		5. To tabulate and graph results.
+	
 	
 	
 	After following the steps indicated above in the set of preselected ontologies, we can tabulate them in order to assess ontology performance. If we find any ontology which provides answers to all \gls{cq}, then we can proceed to consider that ontology for use and continue with the evaluation of the system implemented. This scenario would corresponds to a full reusable ontology as define in Definition \ref{def4.3}. Finding partial answers to queries will require the development of ontologies, but finding distributed answers throughout ontologies means that hyper relations may be beneficial, but they have to be found by another procedure. We formalized this scenario in Definition \ref{def4.4}. 
