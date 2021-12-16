@@ -28,7 +28,7 @@ and
 
 In [Definition 4](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Formal-Definitions#definition-4) we considered that for any arbitrary set of ontologies, they are overlapping if there are two groups of concepts, those that are equal to each other and those that are not for every pair of ontologies. Otherwise, we would be talking about isolated or redundant sets of ontologies.
 
-Another fundamental aspect in ontology re utilization, and in our methodology, is the requirement of finding ontologies that are able to provide answers to \gls{cq}. In this regard, we expect to obtain answers to \gls{cq} from the knowledge encoded in the ontology in the form of concepts or their instantiation. Moreover, methodologically speaking, we can consider the process depicted in [OntoSmart Builiding Blocks](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Building-Blocks#ontosmart-building-blocks) as finished, as soon as we find an ontology that provides answers to all the proposed \gls{cq}, if any. We formalize this scenario below:
+Another fundamental aspect in ontology re utilization, and in our methodology, is the requirement of finding ontologies that are able to provide answers to CQ. In this regard, we expect to obtain answers to CQ from the knowledge encoded in the ontology in the form of concepts or their instantiation. Moreover, methodologically speaking, we can consider the process depicted in [OntoSmart Builiding Blocks](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Building-Blocks#ontosmart-building-blocks) as finished, as soon as we find an ontology that provides answers to all the proposed CQ, if any. We formalize this scenario below:
 
 
 ## Definition 2
@@ -88,7 +88,7 @@ $O_{x},O_{y}\}$, a set of competency questions $CQ \equiv \{q_{1},q_{2},..,q_{n}
 	
 $D=\{c_j\mid c_j \in o_x  \cap c_j \in o_y \cap f(q_{n} )=c_j\}$
 	
-a modular domain appears when an arbitrary concept $c_j$ is found as a member of at least two ontologies $o_x$ and $o_y$ and at the same time this concept $c_j$ satisfies the function $f(q_{n} )$. In other words, the concept $c_j$ is the answer to a \gls{cq}. 
+a modular domain appears when an arbitrary concept $c_j$ is found as a member of at least two ontologies $o_x$ and $o_y$ and at the same time this concept $c_j$ satisfies the function $f(q_{n} )$. In other words, the concept $c_j$ is the answer to a CQ. 
 
 
 
