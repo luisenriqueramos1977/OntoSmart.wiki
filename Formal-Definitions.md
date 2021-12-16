@@ -19,7 +19,7 @@ and
 	
 
 
-In Definition \ref{def4.1} we considered that for any arbitrary set of ontologies, they are overlapping if there are two groups of concepts, those that are equal to each other and those that are not for every pair of ontologies. Otherwise, we would be talking about isolated or redundant sets of ontologies.
+In [Definition 4](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Formal-Definitions#definition-4) we considered that for any arbitrary set of ontologies, they are overlapping if there are two groups of concepts, those that are equal to each other and those that are not for every pair of ontologies. Otherwise, we would be talking about isolated or redundant sets of ontologies.
 
 Another fundamental aspect in ontology re utilization, and in our methodology, is the requirement of finding ontologies that are able to provide answers to \gls{cq}. In this regard, we expect to obtain answers to \gls{cq} from the knowledge encoded in the ontology in the form of concepts or their instantiation. Moreover, methodologically speaking, we can consider the process depicted in Fig. \ref{figure3-1} as finished, as soon as we find an ontology that provides answers to all the proposed \gls{cq}, if any. We formalize this scenario below:
 
