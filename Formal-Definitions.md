@@ -1,6 +1,6 @@
 Thus, in order to continue with this subject, and to provide sufficient generalization, it is beneficial to formalize the definition of some scenario that we will possibly find within the application of Onto\textit{Smart}:
 
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;$O \equiv \{O_{1},O_{2},..,O_{n}\}$" title="$O \equiv \{O_{1},O_{2},..,O_{n}\}$" />
 
 ## Definition 1
 A set of overlapping ontologies is a set of the form 
