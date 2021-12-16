@@ -23,7 +23,7 @@ Thus, going into a first abstraction level accros Onto<em>Smart</em> Building Bl
 
 * **Return_Disp** is an stage used in the case the previous step was not satisfactory, then we return to initial stage and repeat the procedure.
 
-**Building Blocks**
+### OntoSmart Building Blocks
 
 [[https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/ontosmart_12_2021_building_blocks.png]]
 
