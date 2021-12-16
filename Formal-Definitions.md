@@ -1,11 +1,12 @@
 Thus, in order to continue with this subject, and to provide sufficient generalization, it is beneficial to formalize the definition of some scenario that we will possibly find within the application of Onto\textit{Smart}:
 
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;$O \equiv \{O_{1},O_{2},..,O_{n}\}$" title="$O \equiv \{O_{1},O_{2},..,O_{n}\}$" />
+
 
 ## Definition 1
 A set of overlapping ontologies is a set of the form 
 	
-$O \equiv \{O_{1},O_{2},..,O_{n}\}$
+<a href="https://www.codecogs.com/eqnedit.php?latex=O&space;\equiv&space;\{O_{1},O_{2},..,O_{n}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O&space;\equiv&space;\{O_{1},O_{2},..,O_{n}\}" title="O \equiv \{O_{1},O_{2},..,O_{n}\}" /></a>
+
 where any ontology is of the form $O_{i} \equiv \{C,P,I\}$. If C, P and I corresponds to Concepts, Predicates and Instances, then 
 	
 $\forall \{(O_{i}, O_{j}) \in O \}_{i \neq j}$
