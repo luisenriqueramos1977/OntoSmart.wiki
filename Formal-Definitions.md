@@ -83,7 +83,7 @@ With the notions previously defined it is possible to introduce the next definit
 	
 <a href="https://www.codecogs.com/eqnedit.php?latex=D=\{c_j\mid&space;c_j&space;\in&space;o_x&space;\cap&space;c_j&space;\in&space;o_y&space;\cap&space;f(q_{n}&space;)=c_j\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D=\{c_j\mid&space;c_j&space;\in&space;o_x&space;\cap&space;c_j&space;\in&space;o_y&space;\cap&space;f(q_{n}&space;)=c_j\}" title="D=\{c_j\mid c_j \in o_x \cap c_j \in o_y \cap f(q_{n} )=c_j\}" /></a>
 	
-a modular domain appears when an arbitrary concept <a href="https://www.codecogs.com/eqnedit.php?latex=c_j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_j" title="c_j" /></a> is found as a member of at least two ontologies o\_x and $o_y$ and at the same time this concept $c_j$ satisfies the function $f(q_{n} )$. In other words, the concept $c_j$ is the answer to a CQ. 
+a modular domain appears when an arbitrary concept <a href="https://www.codecogs.com/eqnedit.php?latex=c_j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_j" title="c_j" /></a> is found as a member of at least two ontologies o<u>x</u> and $o_y$ and at the same time this concept $c_j$ satisfies the function $f(q_{n} )$. In other words, the concept $c_j$ is the answer to a CQ. 
 
 
 
