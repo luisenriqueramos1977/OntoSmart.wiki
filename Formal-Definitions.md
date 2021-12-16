@@ -33,34 +33,29 @@ Another fundamental aspect in ontology re utilization, and in our methodology, i
 
 ## Definition 2
 	
-Given an ontology _O_, and a set of competency questions CQ, where  <a href="https://www.codecogs.com/eqnedit.php?latex=CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" title="CQ \equiv \{q_{1},q_{2},..,q_{n}\}" /></a>, both sets are related by means of an answer function $f$. This can be represented as follows:
+Given an ontology _O_, and a set of competency questions CQ, where  <a href="https://www.codecogs.com/eqnedit.php?latex=CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" title="CQ \equiv \{q_{1},q_{2},..,q_{n}\}" /></a>, both sets are related by means of an answer function _f_. This can be represented as follows:
 	
-f = CQ \textrightarrow O 
+f = CQ \rightarrow  O 
 	
-The assignment of the element $c_{1}$ of $O$ by f to an element $q_{1}$ of $CQ$ is denoted by
+The assignment of the element <a href="https://www.codecogs.com/eqnedit.php?latex=c_{1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{1}" title="c_{1}" /></a> of _O_ by f to an element q_{1} of _CQ_ is denoted by
 	
-$f(q_{1}) = c_{1}$
+<a href="https://www.codecogs.com/eqnedit.php?latex=f(q_{1})&space;=&space;c_{1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(q_{1})&space;=&space;c_{1}" title="f(q_{1}) = c_{1}" /></a>
 	
-We also can define the inverse function $f^{-1}(c_{n})$ which represent the set of elements of $O$ which correspond to answer of the queries in $CQ$ such definition is denoted as follows:
+We also can define the inverse function <a href="https://www.codecogs.com/eqnedit.php?latex=f^{-1}(c_{n})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f^{-1}(c_{n})" title="f^{-1}(c_{n})" /></a> which represent the set of elements of _O_ which correspond to answer of the queries in _CQ_ such definition is denoted as follows:
 	
-$f^{-1}(c_{n})= \{ q_{n} \in CQ \mid f(q_{n})=c_{n}\}$
+<a href="https://www.codecogs.com/eqnedit.php?latex=f^{-1}(c_{n})=&space;\{&space;q_{n}&space;\in&space;CQ&space;\mid&space;f(q_{n})=c_{n}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f^{-1}(c_{n})=&space;\{&space;q_{n}&space;\in&space;CQ&space;\mid&space;f(q_{n})=c_{n}\}" title="f^{-1}(c_{n})= \{ q_{n} \in CQ \mid f(q_{n})=c_{n}\}" /></a>
 	
 	
 Moreover, we have to consider the possibility that O provides no answers to a given $q_{n}$ in $CQ$. Thus our $O$ set has to be modified as follows $\tilde{O} \equiv \{O, \phi \}$ where $\phi$ corresponds to the empty set, that means no answer to the query is provided. With this new set $\tilde{O}$ we can redefine our answer function $f$ as follows:
 	
-$f(q_{n}) =  \{c_{n} if   f^{-1}(c_{n})= q_{n} \}$
+<a href="https://www.codecogs.com/eqnedit.php?latex=f(q_{n})&space;=&space;\{c_{n}&space;if&space;f^{-1}(c_{n})=&space;q_{n}&space;\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(q_{n})&space;=&space;\{c_{n}&space;if&space;f^{-1}(c_{n})=&space;q_{n}&space;\}" title="f(q_{n}) = \{c_{n} if f^{-1}(c_{n})= q_{n} \}" /></a>
 	
 	
 	
-$\phi$ if there is no $c_{n} \in O$ that satisfies the function  $f^{-1}(c_{n}) = q_{n}$ 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\phi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\phi" title="\phi" /></a> if there is no <a href="https://www.codecogs.com/eqnedit.php?latex=c_{n}&space;\in&space;O" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{n}&space;\in&space;O" title="c_{n} \in O" /></a> that satisfies the function  <a href="https://www.codecogs.com/eqnedit.php?latex=f^{-1}(c_{n})&space;=&space;q_{n}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f^{-1}(c_{n})&space;=&space;q_{n}" title="f^{-1}(c_{n}) = q_{n}" /></a> 
 	
-	\begin{equation*}
-		f(q_{n})=\begin{cases}
-			c_{n}  \quad &\text{if} \, f^{-1}(c_{n})= q_{n} \\
-			\phi \quad &\text{if} \, f^{-1}(c_{n})= 0 \\
-		\end{cases}
-	\end{equation*}
 	
+		<a href="https://www.codecogs.com/eqnedit.php?latex=f(q_{n})=\begin{cases}&space;c_{n}&space;\quad&space;&\text{if}&space;\,&space;f^{-1}(c_{n})=&space;q_{n}&space;\\&space;\phi&space;\quad&space;&\text{if}&space;\,&space;f^{-1}(c_{n})=&space;0&space;\\&space;\end{cases}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(q_{n})=\begin{cases}&space;c_{n}&space;\quad&space;&\text{if}&space;\,&space;f^{-1}(c_{n})=&space;q_{n}&space;\\&space;\phi&space;\quad&space;&\text{if}&space;\,&space;f^{-1}(c_{n})=&space;0&space;\\&space;\end{cases}" title="f(q_{n})=\begin{cases} c_{n} \quad &\text{if} \, f^{-1}(c_{n})= q_{n} \\ \phi \quad &\text{if} \, f^{-1}(c_{n})= 0 \\ \end{cases}" /></a>
 	
 
 
