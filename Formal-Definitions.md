@@ -62,11 +62,11 @@ Moreover, we have to consider the possibility that _O_ provides no answers to a 
 
 ## Definition 3
 	
-Given a set of ontologies $O$, a set of competency questions $Q \equiv \{q_{1},q_{2},..,q_{n}\}$, and an answer function  defined as indicated in Definition \ref{def4.2}, a fully reusable ontology $o_{r} \in O$ is where:
+Given a set of ontologies _O_, a set of competency questions <a href="https://www.codecogs.com/eqnedit.php?latex=Q&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Q&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" title="Q \equiv \{q_{1},q_{2},..,q_{n}\}" /></a>, and an answer function  defined as indicated in Definition \ref{def4.2}, a fully reusable ontology <a href="https://www.codecogs.com/eqnedit.php?latex=o_{r}&space;\in&space;O" target="_blank"><img src="https://latex.codecogs.com/gif.latex?o_{r}&space;\in&space;O" title="o_{r} \in O" /></a> is where:
 	
-$\{\forall q_{n} \in CQ \mid  \exists c_j : f(q_{n} )=c_j \cap (c_j \in o_r )\}$
+<a href="https://www.codecogs.com/eqnedit.php?latex=\{\forall&space;q_{n}&space;\in&space;CQ&space;\mid&space;\exists&space;c_j&space;:&space;f(q_{n}&space;)=c_j&space;\cap&space;(c_j&space;\in&space;o_r&space;)\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\{\forall&space;q_{n}&space;\in&space;CQ&space;\mid&space;\exists&space;c_j&space;:&space;f(q_{n}&space;)=c_j&space;\cap&space;(c_j&space;\in&space;o_r&space;)\}" title="\{\forall q_{n} \in CQ \mid \exists c_j : f(q_{n} )=c_j \cap (c_j \in o_r )\}" /></a>
 	
-for all queries $q_{n}$ in CQ, there exists a concept $c_{j}$ that $f(q_{n} )=c_{j}$ ($c_{j}$ is the answer to this query $q_{n}$) and ($c_{j}$ belong to  $o_r$ )
+for all queries <a href="https://www.codecogs.com/eqnedit.php?latex=q_{n}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?q_{n}" title="q_{n}" /></a> in _CQ_, there exists a concept <a href="https://www.codecogs.com/eqnedit.php?latex=c_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{j}" title="c_{j}" /></a> that <a href="https://www.codecogs.com/eqnedit.php?latex=f(q_{n}&space;)=c_{j}$&space;($c_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(q_{n}&space;)=c_{j}$&space;($c_{j}" title="f(q_{n} )=c_{j}$ ($c_{j}" /></a> is the answer to this query <a href="https://www.codecogs.com/eqnedit.php?latex=q_{n}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?q_{n}" title="q_{n}" /></a>) and (<a href="https://www.codecogs.com/eqnedit.php?latex=c_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{j}" title="c_{j}" /></a> belong to  <a href="https://www.codecogs.com/eqnedit.php?latex=o_r" target="_blank"><img src="https://latex.codecogs.com/gif.latex?o_r" title="o_r" /></a> )
 	
 
 
