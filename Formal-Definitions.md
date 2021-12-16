@@ -4,20 +4,19 @@ Thus, in order to continue with this subject, and to provide sufficient generali
 ## Definition 1
 > A set of overlapping ontologies is a set of the form 
 	
-	$O \equiv \{O_{1},O_{2},..,O_{n}\}$
-	where any ontology is of the form $O_{i} \equiv \{C,P,I\}$. If C, P and I corresponds to Concepts, Predicates and Instances, then 
+> $O \equiv \{O_{1},O_{2},..,O_{n}\}$
+> where any ontology is of the form $O_{i} \equiv \{C,P,I\}$. If C, P and I corresponds to Concepts, Predicates and Instances, then 
 	
-	$\forall \{(O_{i}, O_{j}) \in O \}_{i \neq j}$
+> $\forall \{(O_{i}, O_{j}) \in O \}_{i \neq j}$
 	
-	the following conditions are fulfilled
+> the following conditions are fulfilled
 	
-	1. $(C_{i} \cap C_{j}) \neq \varnothing $
+> 1. $(C_{i} \cap C_{j}) \neq \varnothing $
 	
-	and
+> and
 	
-	2. $(C_{i} \neq C_{j})$
+> 2. $(C_{i} \neq C_{j})$
 	
-\end{defn}
 
 
 In Definition \ref{def4.1} we considered that for any arbitrary set of ontologies, they are overlapping if there are two groups of concepts, those that are equal to each other and those that are not for every pair of ontologies. Otherwise, we would be talking about isolated or redundant sets of ontologies.
