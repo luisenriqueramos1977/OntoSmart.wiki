@@ -33,7 +33,7 @@ Another fundamental aspect in ontology re utilization, and in our methodology, i
 
 ## Definition 2
 	
-Given an ontology _O_, and a set of competency questions $CQ$, where  $CQ \equiv \{q_{1},q_{2},..,q_{n}\}$, both sets are related by means of an answer function $f$. This can be represented as follows:
+Given an ontology _O_, and a set of competency questions CQ, where  <a href="https://www.codecogs.com/eqnedit.php?latex=CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" title="CQ \equiv \{q_{1},q_{2},..,q_{n}\}" /></a>, both sets are related by means of an answer function $f$. This can be represented as follows:
 	
 f = CQ \textrightarrow O 
 	
