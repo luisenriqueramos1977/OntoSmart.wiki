@@ -77,13 +77,13 @@ With the notions previously defined it is possible to introduce the next definit
 
 ## Definition 4
 (Modular Domain). Given a set of ontologies 
-$O\equiv\{O_{1},O_{2},..,$
-$O_{x},O_{y}\}$, a set of competency questions $CQ \equiv \{q_{1},q_{2},..,q_{n}\}$, a set of concepts $C \equiv \{c_{1},c_{2},..,c_{j}\}$ and a function  $f(q_{n} )$, then a modular domain (D) is defined as follows:
+<a href="https://www.codecogs.com/eqnedit.php?latex=O\equiv\{O_{1},O_{2},..," target="_blank"><img src="https://latex.codecogs.com/gif.latex?O\equiv\{O_{1},O_{2},..," title="O\equiv\{O_{1},O_{2},..," /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=O_{x},O_{y}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O_{x},O_{y}\}" title="O_{x},O_{y}\}" /></a>, a set of competency questions <a href="https://www.codecogs.com/eqnedit.php?latex=CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" title="CQ \equiv \{q_{1},q_{2},..,q_{n}\}" /></a>, a set of concepts <a href="https://www.codecogs.com/eqnedit.php?latex=C&space;\equiv&space;\{c_{1},c_{2},..,c_{j}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C&space;\equiv&space;\{c_{1},c_{2},..,c_{j}\}" title="C \equiv \{c_{1},c_{2},..,c_{j}\}" /></a> and a function  <a href="https://www.codecogs.com/eqnedit.php?latex=f(q_{n}&space;)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(q_{n}&space;)" title="f(q_{n} )" /></a>, then a modular domain (D) is defined as follows:
 	
 	
-$D=\{c_j\mid c_j \in o_x  \cap c_j \in o_y \cap f(q_{n} )=c_j\}$
+<a href="https://www.codecogs.com/eqnedit.php?latex=D=\{c_j\mid&space;c_j&space;\in&space;o_x&space;\cap&space;c_j&space;\in&space;o_y&space;\cap&space;f(q_{n}&space;)=c_j\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D=\{c_j\mid&space;c_j&space;\in&space;o_x&space;\cap&space;c_j&space;\in&space;o_y&space;\cap&space;f(q_{n}&space;)=c_j\}" title="D=\{c_j\mid c_j \in o_x \cap c_j \in o_y \cap f(q_{n} )=c_j\}" /></a>
 	
-a modular domain appears when an arbitrary concept $c_j$ is found as a member of at least two ontologies $o_x$ and $o_y$ and at the same time this concept $c_j$ satisfies the function $f(q_{n} )$. In other words, the concept $c_j$ is the answer to a CQ. 
+a modular domain appears when an arbitrary concept <a href="https://www.codecogs.com/eqnedit.php?latex=c_j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_j" title="c_j" /></a> is found as a member of at least two ontologies o\_x and $o_y$ and at the same time this concept $c_j$ satisfies the function $f(q_{n} )$. In other words, the concept $c_j$ is the answer to a CQ. 
 
 
 
