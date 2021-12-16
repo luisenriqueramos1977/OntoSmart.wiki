@@ -11,17 +11,17 @@ where any ontology is of the form:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=O_{i}&space;\equiv&space;\{C,P,I\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O_{i}&space;\equiv&space;\{C,P,I\}" title="O_{i} \equiv \{C,P,I\}" /></a>. 
 
-If C, P and I corresponds to Concepts, Predicates and Instances, then 
+If C, P and I corresponds to Concepts, Predicates and Instances, then:
 	
-$\forall \{(O_{i}, O_{j}) \in O \}_{i \neq j}$
+<a href="https://www.codecogs.com/eqnedit.php?latex=\forall&space;\{(O_{i},&space;O_{j})&space;\in&space;O&space;\}_{i&space;\neq&space;j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\forall&space;\{(O_{i},&space;O_{j})&space;\in&space;O&space;\}_{i&space;\neq&space;j}" title="\forall \{(O_{i}, O_{j}) \in O \}_{i \neq j}" /></a>
 	
 the following conditions are fulfilled
 	
-1. $(C_{i} \cap C_{j}) \neq \varnothing $
+1. <a href="https://www.codecogs.com/eqnedit.php?latex=(C_{i}&space;\cap&space;C_{j})&space;\neq&space;\varnothing" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(C_{i}&space;\cap&space;C_{j})&space;\neq&space;\varnothing" title="(C_{i} \cap C_{j}) \neq \varnothing" /></a>
 	
 and
 	
-2. $(C_{i} \neq C_{j})$
+2. <a href="https://www.codecogs.com/eqnedit.php?latex=C_{i}&space;\neq&space;C_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{i}&space;\neq&space;C_{j}" title="C_{i} \neq C_{j}" /></a>
 	
 
 
