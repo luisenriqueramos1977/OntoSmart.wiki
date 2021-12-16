@@ -26,26 +26,26 @@ Another fundamental aspect in ontology re utilization, and in our methodology, i
 
 ## Definition 2
 	
-	Given an ontology $O$, and a set of competency questions $CQ$, where  $CQ \equiv \{q_{1},q_{2},..,q_{n}\}$, both sets are related by means of an answer function $f$. This can be represented as follows:
+Given an ontology $O$, and a set of competency questions $CQ$, where  $CQ \equiv \{q_{1},q_{2},..,q_{n}\}$, both sets are related by means of an answer function $f$. This can be represented as follows:
 	
-	f = CQ \textrightarrow O 
+f = CQ \textrightarrow O 
 	
-	The assignment of the element $c_{1}$ of $O$ by f to an element $q_{1}$ of $CQ$ is denoted by
+The assignment of the element $c_{1}$ of $O$ by f to an element $q_{1}$ of $CQ$ is denoted by
 	
-	$f(q_{1}) = c_{1}$
+$f(q_{1}) = c_{1}$
 	
-	We also can define the inverse function $f^{-1}(c_{n})$ which represent the set of elements of $O$ which correspond to answer of the queries in $CQ$ such definition is denoted as follows:
+We also can define the inverse function $f^{-1}(c_{n})$ which represent the set of elements of $O$ which correspond to answer of the queries in $CQ$ such definition is denoted as follows:
 	
-	$f^{-1}(c_{n})= \{ q_{n} \in CQ \mid f(q_{n})=c_{n}\}$
-	
-	
-	Moreover, we have to consider the possibility that O provides no answers to a given $q_{n}$ in $CQ$. Thus our $O$ set has to be modified as follows $\tilde{O} \equiv \{O, \phi \}$ where $\phi$ corresponds to the empty set, that means no answer to the query is provided. With this new set $\tilde{O}$ we can redefine our answer function $f$ as follows:
-	
-	$f(q_{n}) =  \{c_{n} if   f^{-1}(c_{n})= q_{n} \}$
+$f^{-1}(c_{n})= \{ q_{n} \in CQ \mid f(q_{n})=c_{n}\}$
 	
 	
+Moreover, we have to consider the possibility that O provides no answers to a given $q_{n}$ in $CQ$. Thus our $O$ set has to be modified as follows $\tilde{O} \equiv \{O, \phi \}$ where $\phi$ corresponds to the empty set, that means no answer to the query is provided. With this new set $\tilde{O}$ we can redefine our answer function $f$ as follows:
 	
-	$\phi$ if there is no $c_{n} \in O$ that satisfies the function  $f^{-1}(c_{n}) = q_{n}$ 
+$f(q_{n}) =  \{c_{n} if   f^{-1}(c_{n})= q_{n} \}$
+	
+	
+	
+$\phi$ if there is no $c_{n} \in O$ that satisfies the function  $f^{-1}(c_{n}) = q_{n}$ 
 	
 	\begin{equation*}
 		f(q_{n})=\begin{cases}
@@ -55,19 +55,18 @@ Another fundamental aspect in ontology re utilization, and in our methodology, i
 	\end{equation*}
 	
 	
-\end{defn}
 
 
 
 ## Definition 3
 	
-	Given a set of ontologies $O$, a set of competency questions $Q \equiv \{q_{1},q_{2},..,q_{n}\}$, and an answer function  defined as indicated in Definition \ref{def4.2}, a fully reusable ontology $o_{r} \in O$ is where:
+Given a set of ontologies $O$, a set of competency questions $Q \equiv \{q_{1},q_{2},..,q_{n}\}$, and an answer function  defined as indicated in Definition \ref{def4.2}, a fully reusable ontology $o_{r} \in O$ is where:
 	
-	$\{\forall q_{n} \in CQ \mid  \exists c_j : f(q_{n} )=c_j \cap (c_j \in o_r )\}$
+$\{\forall q_{n} \in CQ \mid  \exists c_j : f(q_{n} )=c_j \cap (c_j \in o_r )\}$
 	
-	for all queries $q_{n}$ in CQ, there exists a concept $c_{j}$ that $f(q_{n} )=c_{j}$ ($c_{j}$ is the answer to this query $q_{n}$) and ($c_{j}$ belong to  $o_r$ )
+for all queries $q_{n}$ in CQ, there exists a concept $c_{j}$ that $f(q_{n} )=c_{j}$ ($c_{j}$ is the answer to this query $q_{n}$) and ($c_{j}$ belong to  $o_r$ )
 	
-\end{defn}
+
 
 
 The definition above provides us with a mechanism to determine when ontology can be directly used in a given domain. That is when the ontology provides answers to every competency question. This kind of ontology is identified as $o_{r}$, and finding this type of ontology among a set of arbitrarily selected domain ontologies grants us the possibility of reusing it in the target domain. 
@@ -75,15 +74,15 @@ The definition above provides us with a mechanism to determine when ontology can
 With the notions previously defined it is possible to introduce the next definition:
 
 ## Definition 4
-	(Modular Domain). Given a set of ontologies 
-	$O\equiv\{O_{1},O_{2},..,$
-	$O_{x},O_{y}\}$, a set of competency questions $CQ \equiv \{q_{1},q_{2},..,q_{n}\}$, a set of concepts $C \equiv \{c_{1},c_{2},..,c_{j}\}$ and a function  $f(q_{n} )$, then a modular domain (D) is defined as follows:
+(Modular Domain). Given a set of ontologies 
+$O\equiv\{O_{1},O_{2},..,$
+$O_{x},O_{y}\}$, a set of competency questions $CQ \equiv \{q_{1},q_{2},..,q_{n}\}$, a set of concepts $C \equiv \{c_{1},c_{2},..,c_{j}\}$ and a function  $f(q_{n} )$, then a modular domain (D) is defined as follows:
 	
 	
-	$D=\{c_j\mid c_j \in o_x  \cap c_j \in o_y \cap f(q_{n} )=c_j\}$
+$D=\{c_j\mid c_j \in o_x  \cap c_j \in o_y \cap f(q_{n} )=c_j\}$
 	
-	a modular domain appears when an arbitrary concept $c_j$ is found as a member of at least two ontologies $o_x$ and $o_y$ and at the same time this concept $c_j$ satisfies the function $f(q_{n} )$. In other words, the concept $c_j$ is the answer to a \gls{cq}. 
-\end{defn}
+a modular domain appears when an arbitrary concept $c_j$ is found as a member of at least two ontologies $o_x$ and $o_y$ and at the same time this concept $c_j$ satisfies the function $f(q_{n} )$. In other words, the concept $c_j$ is the answer to a \gls{cq}. 
+
 
 
 Example:  
