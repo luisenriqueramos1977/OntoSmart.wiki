@@ -415,6 +415,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {69--88}
 }
 
+<a id="1">[31]</a>
 @book{dorr_cad-cam_1987,
 	title = {CAD-CAM zwischen Traum und Wirklichkeit},
 	isbn = {978-3-921451-33-5},
@@ -424,6 +425,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {1987}
 }
 
+<a id="1">[32]</a>
 @misc{hepp_references_2013,
 	title = {References GoodRelations Wiki},
 	howpublished = {http://wiki.goodrelations-vocabulary.org/References},
@@ -433,6 +435,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {2013}
 }
 
+<a id="1">[33]</a>
 @article{radhakrishnan_design_1996,
 	title = {Design rule checker for sheet metal components using medial axis transformation and geometric reasoning},
 	volume = {15},
@@ -445,6 +448,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {1996}
 }
 
+<a id="1">[34]</a>
 @incollection{lastra_ontologies_2009,
 	title = {Ontologies for {Production} {Automation}},
 	isbn = {978-3-540-89783-5},
@@ -457,6 +461,8 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {276--289},
 }
 
+
+<a id="1">[35]</a>
 @misc{w3c_product_2005,
 	title = {Product {Modelling} using {Semantic} {Web} {Technologies}},
 	note = {Available at:\url{https://goo.gl/mn6RPG}},
@@ -466,6 +472,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {2005}
 }
 
+<a id="1">[36]</a>
 @InProceedings{Bellahsene_2017,
 	author="Bellahsene, Zohra
 	and Emonet, Vincent
@@ -486,6 +493,7 @@ Communications of the ACM, 11(3), 147-148.
 	isbn="978-3-319-70407-4"
 }
 
+<a id="1">[37]</a>
 @article{oliver_kutz_chinese_2010,
 	title = {Chinese whispers and connected alignments.},
 	author = {Kutz, Oliver and Immanuel Normann},
@@ -493,6 +501,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {2010}
 }
 
+<a id="1">[38]</a>
 @article{borgo_role_2004,
 	title = {The role of foundational ontologies in manufacturing domain applications},
 	volume = {3290/2004},
@@ -504,6 +513,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {670--688}
 }
 
+<a id="1">[39]</a>
 @inproceedings{lemaignan_mason:_2006,
 	title = {{MASON}: {A} {Proposal} {For} {An} {Ontology} {Of} {Manufacturing} {Domain}},
 	shorttitle = {{MASON}},
@@ -515,6 +525,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {195--200}
 }
 
+<a id="1">[40]</a>
 @inproceedings{abdul-ghafour_common_2007,
 	title = {A {Common} {Design}-{Features} {Ontology} for {Product} {Data} {Semantics} {Interoperability}},
 	isbn = {0-7695-3026-5},
@@ -527,6 +538,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {443--446}
 }
 
+<a id="1">[41]</a>
 @article{chungoora_towards_2010,
 	title = {Towards expressive ontology-based approaches to manufacturing knowledge representation and sharing},
 	volume = {23},
@@ -538,6 +550,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {2010}
 }
 
+<a id="1">[42]</a>
 @article{codescu2017,
 	author = {Codescu, Mihai and Mossakowski, Till and Kutz, Oliver},
 	year = {2017},
@@ -549,6 +562,7 @@ Communications of the ACM, 11(3), 147-148.
 	doi = {10.1007/s13740-017-0080-0}
 }
 
+<a id="1">[43]</a>
 @inproceedings{luttich_specification_2004,
 	title = {Specification of {Ontologies} in {CASL}},
 	
