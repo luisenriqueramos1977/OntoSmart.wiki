@@ -574,14 +574,8 @@ Communications of the ACM, 11(3), 147-148.
 }
 
 <a id="1">[44]</a>
-@book{gomez_perez1,
-	author = {G\'{o}mez-P\'{e}rez, Asunci\'{o}n and Fern\'{a}ndez-L\'{o}pez, Mariano and Corcho, Oscar},
-	title = {Ontological Engineering: With Examples from the Areas of Knowledge Management, e-Commerce and the Semantic Web. (Advanced Information and Knowledge Processing)},
-	year = {2007},
-	isbn = {1846283965},
-	publisher = {Springer-Verlag},
-	address = {Berlin, Heidelberg}
-}
+	G\'{o}mez-P\'{e}rez, Asunci\'{o}n and Fern\'{a}ndez-L\'{o}pez, Mariano and Corcho, Oscar. (2007).
+	Ontological Engineering: With Examples from the Areas of Knowledge Management, e-Commerce and the Semantic Web. (Advanced Information and Knowledge Processing). Springer-Verlag. Berlin, Heidelberg.
 
 <a id="1">[45]</a>
 Gruber, Thomas R. and Olsen, Gregory R. (1994). An Ontology for Engineering Mathematics.
