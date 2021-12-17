@@ -6,7 +6,7 @@ Onto<em>Smart</em> is a methodology for ontology development. Its core aim and s
 
 Since its begining todate, Ontologies as software artifacts, an Ontology Engineering, as the discipline characterized as the systematic development of ontologies, have evolved considerable. Making Ontology development process a high complex task. 
 
-Ontologies went to be: "the specification of a conceptualization" (Gruber)[[1]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#1), to a complex hierarchical structure where the Uper Level Ontology (ULO) stands out as the interoperability artifact by excellence (Gomez Perez).  
+Ontologies went to be: "the specification of a conceptualization" (Gruber)[[45]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#45), to a complex hierarchical structure where the Uper Level Ontology (ULO) stands out as the interoperability artifact by excellence (Gomez Perez).  
 
 Languages for the development of ontologies also evolved together with this discipline. Going from FOL based languages, like Commom Logic (CL), to RDF and OWL (a DL based language). Today almost all projects where ontologies are used, choose RDF/OWL to develop their ontologies.
 
