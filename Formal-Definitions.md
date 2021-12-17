@@ -37,7 +37,7 @@ Given an ontology _O_, and a set of competency questions CQ, where  <a href="htt
 	
 <a href="https://www.codecogs.com/eqnedit.php?latex=f&space;=&space;CQ&space;\rightarrow&space;O" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f&space;=&space;CQ&space;\rightarrow&space;O" title="f = CQ \rightarrow O" /></a>
 	
-The assignment of the element <a href="https://www.codecogs.com/eqnedit.php?latex=c_{1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{1}" title="c_{1}" /></a> of _O_ by f to an element q_{1} of _CQ_ is denoted by
+The assignment of the element <a href="https://www.codecogs.com/eqnedit.php?latex=c_{1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{1}" title="c_{1}" /></a> of _O_ by f to an element q<sub>n</sub> of _CQ_ is denoted by
 	
 <a href="https://www.codecogs.com/eqnedit.php?latex=f(q_{1})&space;=&space;c_{1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(q_{1})&space;=&space;c_{1}" title="f(q_{1}) = c_{1}" /></a>
 	
