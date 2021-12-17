@@ -573,7 +573,24 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {140--150}
 }
 
+<a id="1">[44]</a>
+@book{gomez_perez1,
+	author = {G\'{o}mez-P\'{e}rez, Asunci\'{o}n and Fern\'{a}ndez-L\'{o}pez, Mariano and Corcho, Oscar},
+	title = {Ontological Engineering: With Examples from the Areas of Knowledge Management, e-Commerce and the Semantic Web. (Advanced Information and Knowledge Processing)},
+	year = {2007},
+	isbn = {1846283965},
+	publisher = {Springer-Verlag},
+	address = {Berlin, Heidelberg}
+}
 
-
+<a id="1">[45]</a>
+@inproceedings{gruber_ontology_1994,
+	address = {Bonn, Germany},
+	title = {An {Ontology} for {Engineering} {Mathematics}},
+	booktitle={KR'94: Proceedings of the Fourth International Conference on Principles of Knowledge Representation and Reasoning},
+		note = {Available at \url{http://www-ksl.stanford.edu/knowledge-sharing/papers/engmath.html}},
+	author = {Gruber, Thomas R. and Olsen, Gregory R.},
+	year = {1994},
+}
 
 
