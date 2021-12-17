@@ -5,16 +5,8 @@
 
 
 <a id="1">[2]</a> 
-@article{keil_2018,
-	author = {Keil, Jan Martin and Schindler, Sirko},
-	year = {2018},
-	month = {08},
-	pages = {1-19},
-	title = {Comparison and evaluation of ontologies for units of measurement},
-	volume = {10},
-	journal = {Semantic Web},
-	doi = {10.3233/SW-180310}
-}
+Keil, Jan Martin and Schindler, Sirko. (2018). 	Comparison and evaluation of ontologies for units of measurement. Semantic Web Journal, 10.
+
 
 <a id="1">[3]</a> 
 @inproceedings{codescu_2014,
