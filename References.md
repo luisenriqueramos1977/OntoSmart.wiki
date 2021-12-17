@@ -311,22 +311,9 @@ Communications of the ACM, 11(3), 147-148.
 }
 
 <a id="1">[24]</a> 
-@article{Diefenbach_2018,
-	author    = "Dennis Diefenbach and
-	Andreas Both and
-	Kamal Deep Singh and
-	Pierre Maret",
-	title     = "Towards a Question Answering System over the Semantic Web",
-	journal   = "CoRR",
-	volume    = "abs/1803.00832",
-	year      = "2018",
-	url       = "http://arxiv.org/abs/1803.00832",
-	archivePrefix = "arXiv",
-	eprint    = "1803.00832",
-	timestamp = "Mon, 13 Aug 2018 16:47:56 +0200",
-	biburl    = "https://dblp.org/rec/journals/corr/abs-1803-00832.bib",
-	bibsource = "dblp computer science bibliography, https://dblp.org"
-}
+	Dennis Diefenbach and Andreas Both and Kamal Deep Singh and Pierre Maret. (2008). Towards a Question Answering System over the Semantic Web.
+CoRR.
+
 
 <a id="1">[25]</a> 
 @book{una_int_prob,
