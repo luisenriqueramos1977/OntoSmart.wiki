@@ -124,7 +124,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {375--381}
 }
 
-
+<a id="1">[9]</a> 
 @article{elmaraghy_flexible_2006,
 	title = {Flexible and reconfigurable manufacturing systems paradigms},
 	volume = {17},
@@ -140,7 +140,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {261--276}
 }
 
-
+<a id="1">[10]</a> 
 @inproceedings{abdul_ghafour_ontology-based_2006,
 	address = {Amsterdam, The Netherlands, The Netherlands},
 	title = {An {Ontology}-based {Approach} for {Procedural} {CAD} {Models} {Data} {Exchange}},
@@ -153,7 +153,7 @@ Communications of the ACM, 11(3), 147-148.
 	note = {ACM ID: 1566692}
 }
 
-
+<a id="1">[11]</a> 
 @article{li_integrity_2011,
 	title = {Integrity validation in semantic engineering design environment},
 	volume = {62},
@@ -167,7 +167,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {281--291}
 }
 
-
+<a id="1">[12]</a> 
 @article{dartigues_cad/capp_2007,
 	title = {CAD/CAPP Integration using Feature Ontology},
 	volume = {15},
@@ -181,7 +181,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {237 --249}
 }
 
-
+<a id="1">[13]</a> 
 @inproceedings{semere_daniel_machining_2007,
 	address = {Goeteborg, Sweden},
 	title = {Machining {Ontology} and {Knowledge} {Modelling}},
@@ -190,7 +190,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {2007}
 }
 
-
+<a id="1">[14]</a> 
 @article{Lee:2002,
 	author = {Lee, Yang W. and Strong, Diane M. and Kahn, Beverly K. and Wang, Richard Y.},
 	title = {AIMQ: A Methodology for Information Quality Assessment},
@@ -207,6 +207,7 @@ Communications of the ACM, 11(3), 147-148.
 	publisher = {Elsevier Science Publishers B. V.},
 } 
 
+<a id="1">[15]</a> 
 @inproceedings{tsinarakis_ontomops:_2013,
 	title = {{OntoMoPS}: {A} modular production system description ontology},
 	shorttitle = {{OntoMoPS}},
@@ -220,6 +221,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {748--753}
 }
 
+<a id="1">[16]</a> 
 @article{kjellberg_machine_2009,
 	title = {The machine tool model--{A} core part of the digital factory},
 	volume = {58},
@@ -236,6 +238,7 @@ Communications of the ACM, 11(3), 147-148.
 }
 
 
+<a id="1">[17]</a> 
 @article{vegetti_pronto:_2011,
 	title = {PRONTO: An ontology for comprehensive and consistent representation of product information},
 	volume = {24},
@@ -249,12 +252,14 @@ Communications of the ACM, 11(3), 147-148.
 }
 
 
+<a id="1">[18]</a> 
 @book{chungoora_ontology_2008,
 	title = {Ontology {Mapping} to {Support} {Semantic} {Interoperability} in {Product} {Design} and {Manufacture}},
 	author = {Chungoora, N. and Young, R. I. M.},
 	year = {2008},
 }
 
+<a id="1">[19]</a> 
 @article{krdzavac_reasoning_2011,
 	title = {Reasoning with part–part relations in a description logic},
 	volume = {24},
@@ -269,7 +274,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {347--353}
 }
 
-
+<a id="1">[20]</a> 
 @article{YANG2019148,
 	title = {Ontology-based systems engineering: A state-of-the-art review},
 	journal = {Computers in Industry},
@@ -283,7 +288,7 @@ Communications of the ACM, 11(3), 147-148.
 	keywords = {systems engineering, ontology, state of the art, systematic literature review},
 }
 
-
+<a id="1">[21]</a> 
 @article{Tudorache2020OntologyEC,
 	title={Ontology engineering: Current state, challenges, and future directions},
 	author={Tania Tudorache},
@@ -293,7 +298,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages={125-138}
 }
 
-
+<a id="1">[22]</a> 
 @article{suarez-figueroa_neon_2015,
 	title = {The {NeOn} {Methodology} framework: {A} scenario-based methodology for ontology development},
 	volume = {10},
@@ -308,7 +313,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {107--145}
 }
 
-
+<a id="1">[23]</a> 
 @misc{mosskowski_hets,
 	title = {{HETS} {User} {Guide}},
 	note ={Available at:\url {goo.gl/ecSFYx}},
@@ -317,6 +322,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {2012}
 }
 
+<a id="1">[24]</a> 
 @article{Diefenbach_2018,
 	author    = "Dennis Diefenbach and
 	Andreas Both and
@@ -334,7 +340,7 @@ Communications of the ACM, 11(3), 147-148.
 	bibsource = "dblp computer science bibliography, https://dblp.org"
 }
 
-
+<a id="1">[25]</a> 
 @book{una_int_prob,
 	title = {Introducci{\'o}n a la Probabilidad},
 	isbn = {980-236-192-3},
@@ -344,6 +350,7 @@ Communications of the ACM, 11(3), 147-148.
 }
 
 
+<a id="1">[26]</a> 
 @incollection{daquin_modular_2009,
 	address = {Berlin, Heidelberg},
 	title = {Modular {Ontologies}},
@@ -357,7 +364,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {67--89}
 }
 
-
+<a id="1">[27]</a> 
 @inproceedings{gangemi_modelling_2006,
 	title = {Modelling ontology evaluation and validation},
 	booktitle = {Proceedings of the 3rd European Semantic Web Conference (ESWC 2006), number 4011 in LNCS, Budva},
@@ -366,6 +373,7 @@ Communications of the ACM, 11(3), 147-148.
 	year = {2006},
 }
 
+<a id="1">[28]</a> 
 @article{manouselis_exploring_2010,
 	title = {Exploring ontology metrics in the biomedical domain},
 	volume = {1},
@@ -380,6 +388,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {2319--2328}
 }
 
+<a id="1">[29]</a> 
 @inproceedings{randelli_introducing_2010,
 	address = {Amsterdam, The Netherlands, The Netherlands},
 	title = {Introducing {Ontology} {Best} {Practices} and {Design} {Patterns} into {Robotics}: {USAREnv}},
@@ -393,7 +402,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {67--80}
 }
 
-
+<a id="1">[30]</a> 
 @article{spiliopoulos_discovery_2010,
 	title = {On the discovery of subsumption relations for the alignment of ontologies},
 	volume = {8},
