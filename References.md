@@ -22,16 +22,7 @@ Belay, Alemu Moges and Helo, Petri and Kasie, Fentahun Moges. (2011). Concurrent
 
 
 <a id="1">[6]</a> 
-@article{thilbau_2009,
-	title = {Knowledge formalization for product–process integration applied to forging domain},
-	volume = {44},
-	urldate = {2012-02-21},
-	journal = {The International Journal of Advanced Manufacturing Technology},
-	author = {Alexandre Thibault, Ali Siadat, Mohsen Sadeghi, Régis Bigot, Patrick Martin },
-	month = jul,
-	year = {2009},
-	pages = {1116–1132},
-}
+Alexandre Thibault, Ali Siadat, Mohsen Sadeghi, Régis Bigot, Patrick Martin. (2012). Knowledge formalization for product–process integration applied to forging domain. The International Journal of Advanced Manufacturing Technology, 44, pages 1116–1132.
 
 
 <a id="1">[7]</a> 
