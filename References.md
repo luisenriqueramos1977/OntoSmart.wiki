@@ -1,29 +1,8 @@
-something
-
-
-"...the **go to** statement should be abolished..." [[1]](#1).
-
 ## References
-<a id="1">[1]</a> 
-Dijkstra, E. W. (1968). 
-Go to statement considered harmful. 
-Communications of the ACM, 11(3), 147-148.
 
-<a id="1">[1]</a> 
-@article{martin_design_2003,
-	title = {Design of a production system: an application of integration product-process},
-	volume = {16},
-	issn = {0951-192X},
-	shorttitle = {Design of a production system},
-	note = {Available at \url{http://www.informaworld.com/10.1080/0951192031000115831}},
-	doi = {10.1080/0951192031000115831},
-	number = {7},
-	urldate = {2010-08-20},
-	journal = {International Journal of Computer Integrated Manufacturing},
-	author = {Martin, Patrick and D'Acunto, Alain},
-	year = {2003},
-	pages = {509}
-}
+<a id="1">[1]</a>
+        Martin, Patrick and D'Acunto, Alain. (2003). Design of a production system: an application of integration product-process. International Journal of Computer Integrated Manufacturing, 16,(7), 509. Available at http://www.informaworld.com/10.1080/0951192031000115831.
+
 
 <a id="1">[2]</a> 
 @article{keil_2018,
