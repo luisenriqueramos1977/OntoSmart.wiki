@@ -71,7 +71,7 @@ for all queries _q<sub>n</sub>_ in _CQ_, there exists a concept _c<sub>j</sub>_ 
 
 
 
-The definition above provides us with a mechanism to determine when ontology can be directly used in a given domain. That is when the ontology provides answers to every competency question. This kind of ontology is identified as <a href="https://www.codecogs.com/eqnedit.php?latex=o_{r}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?o_{r}" title="o_{r}" /></a>, and finding this type of ontology among a set of arbitrarily selected domain ontologies grants us the possibility of reusing it in the target domain. 
+The definition above provides us with a mechanism to determine when ontology can be directly used in a given domain. That is when the ontology provides answers to every competency question. This kind of ontology is identified as _o<sub>r</sub>_, and finding this type of ontology among a set of arbitrarily selected domain ontologies grants us the possibility of reusing it in the target domain. 
 
 With the notions previously defined it is possible to introduce the next definition:
 
