@@ -1,4 +1,4 @@
-Thus, in order to continue with this subject, and to provide sufficient generalization, it is beneficial to formalize the definition of some scenario that we will possibly find within the application of Onto\textit{Smart}:
+Thus, in order to continue with this subject, and to provide sufficient generalization, it is beneficial to formalize the definition of some scenario that we will possibly find within the application of Onto_Smart_:
 
 
 
