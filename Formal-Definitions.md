@@ -35,7 +35,7 @@ Another fundamental aspect in ontology re utilization, and in our methodology, i
 	
 Given an ontology _O_, and a set of competency questions CQ, where  <a href="https://www.codecogs.com/eqnedit.php?latex=CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?CQ&space;\equiv&space;\{q_{1},q_{2},..,q_{n}\}" title="CQ \equiv \{q_{1},q_{2},..,q_{n}\}" /></a>, both sets are related by means of an answer function _f_. This can be represented as follows:
 	
-f = CQ \rightarrow  O 
+<a href="https://www.codecogs.com/eqnedit.php?latex=f&space;=&space;CQ&space;\rightarrow&space;O" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f&space;=&space;CQ&space;\rightarrow&space;O" title="f = CQ \rightarrow O" /></a>
 	
 The assignment of the element <a href="https://www.codecogs.com/eqnedit.php?latex=c_{1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{1}" title="c_{1}" /></a> of _O_ by f to an element q_{1} of _CQ_ is denoted by
 	
