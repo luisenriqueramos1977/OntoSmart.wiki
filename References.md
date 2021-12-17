@@ -18,19 +18,8 @@ Ramos, Luis. (2012). Hetereogeneous Logics for Semantic Manufacturing. OSEMA 201
 
 
 <a id="1">[5]</a> 
-@incollection{belay_concurrent_2011,
-	address = {London},
-	title = {Concurrent {Engineering} {Yesterday}, {Today} and {Tomorrow}},
-	isbn = {978-0-85729-798-3 978-0-85729-799-0},
-	
-	
-	booktitle = {Improving {Complex} {Systems} {Today}},
-	publisher = {Springer London},
-	author = {Belay, Alemu Moges and Helo, Petri and Kasie, Fentahun Moges},
-	editor = {Frey, Daniel D. and Fukuda, Shuichi and Rock, Georg},
-	year = {2011},
-	pages = {425--432},
-}
+Belay, Alemu Moges and Helo, Petri and Kasie, Fentahun Moges. (2011). Concurrent Engineering Yesterday, Today and Tomorrow. Improving Complex Systems Today. Springer London. 
+
 
 <a id="1">[6]</a> 
 @article{thilbau_2009,
