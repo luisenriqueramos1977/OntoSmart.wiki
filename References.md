@@ -584,13 +584,8 @@ Communications of the ACM, 11(3), 147-148.
 }
 
 <a id="1">[45]</a>
-@inproceedings{gruber_ontology_1994,
-	address = {Bonn, Germany},
-	title = {An {Ontology} for {Engineering} {Mathematics}},
-	booktitle={KR'94: Proceedings of the Fourth International Conference on Principles of Knowledge Representation and Reasoning},
-		note = {Available at \url{http://www-ksl.stanford.edu/knowledge-sharing/papers/engmath.html}},
-	author = {Gruber, Thomas R. and Olsen, Gregory R.},
-	year = {1994},
-}
+Gruber, Thomas R. and Olsen, Gregory R. (1994). An Ontology for Engineering Mathematics.
+	KR'94: Proceedings of the Fourth International Conference on Principles of Knowledge Representation and Reasoning,
+		Available at \url{http://www-ksl.stanford.edu/knowledge-sharing/papers/engmath.html.
 
 
