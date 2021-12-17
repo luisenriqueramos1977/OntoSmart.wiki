@@ -66,7 +66,7 @@ Given a set of ontologies _O_, a set of competency questions <a href="https://ww
 	
 <a href="https://www.codecogs.com/eqnedit.php?latex=\{\forall&space;q_{n}&space;\in&space;CQ&space;\mid&space;\exists&space;c_j&space;:&space;f(q_{n}&space;)=c_j&space;\cap&space;(c_j&space;\in&space;o_r&space;)\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\{\forall&space;q_{n}&space;\in&space;CQ&space;\mid&space;\exists&space;c_j&space;:&space;f(q_{n}&space;)=c_j&space;\cap&space;(c_j&space;\in&space;o_r&space;)\}" title="\{\forall q_{n} \in CQ \mid \exists c_j : f(q_{n} )=c_j \cap (c_j \in o_r )\}" /></a>
 	
-for all queries _q<sub>n</sub>_ in _CQ_, there exists a concept _c<sub>j</sub>_  that <a href="https://www.codecogs.com/eqnedit.php?latex=f(q_{n}&space;)=c_{j}$&space;($c_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(q_{n}&space;)=c_{j}$&space;($c_{j}" title="f(q_{n} )=c_{j}$ ($c_{j}" /></a> is the answer to this query _q<sub>n</sub>_ ) and (_c<sub>j</sub>_ <a href="https://www.codecogs.com/eqnedit.php?latex=c_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{j}" title="c_{j}" /></a> belong to  _o<sub>r</sub>_ <a href="https://www.codecogs.com/eqnedit.php?latex=o_r" target="_blank"><img src="https://latex.codecogs.com/gif.latex?o_r" title="o_r" /></a> )
+for all queries _q<sub>n</sub>_ in _CQ_, there exists a concept _c<sub>j</sub>_  that <a href="https://www.codecogs.com/eqnedit.php?latex=f(q_{n}&space;)=c_{j}$&space;($c_{j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?f(q_{n}&space;)=c_{j}$&space;($c_{j}" title="f(q_{n} )=c_{j}$ ($c_{j}" /></a> is the answer to this query _q<sub>n</sub>_ ) and (_c<sub>j</sub>_ belong to  _o<sub>r</sub>_ )
 	
 
 
