@@ -26,19 +26,8 @@ Alexandre Thibault, Ali Siadat, Mohsen Sadeghi, Régis Bigot, Patrick Martin. (2
 
 
 <a id="1">[7]</a> 
-@article{buzacott_flexible_1986,
-	title = {Flexible Manufacturing Systems: A Review of Analytical Models},
-	volume = {32},
-	issn = {0025-1909},
-	
-	number = {7},
-	urldate = {2012-02-21},
-	journal = {Management Science},
-	author = {Buzacott, J. A. and Yao, David D.},
-	month = jul,
-	year = {1986},
-	pages = {890--905},
-}
+Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Review of Analytical Models. Management Science, 32(7), pages 890--905.
+
 
 <a id="1">[8]</a> 
 @article{onitsuka_productivity_1995,
