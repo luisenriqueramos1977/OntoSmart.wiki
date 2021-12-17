@@ -9,34 +9,13 @@ Keil, Jan Martin and Schindler, Sirko. (2018). 	Comparison and evaluation of ont
 
 
 <a id="1">[3]</a> 
-@inproceedings{codescu_2014,
-	author = {Codescu, Mihai and Mossakowski, Till and Kutz, Oliver},
-	title = {A Categorical Approach to Ontology Alignment},
-	year = {2014},
-	publisher = {CEUR-WS.org},
-	address = {Aachen, DEU},
-	booktitle = {Proceedings of the 9th International Conference on Ontology Matching - Volume 1317},
-	pages = {1–12},
-	numpages = {12},
-	location = {Riva del Garda, Italy},
-	series = {OM'14}
-}
+Codescu, Mihai and Mossakowski, Till and Kutz, Oliver. (2014). A Categorical Approach to Ontology Alignment. Proceedings of the 9th International Conference on Ontology Matching, 1317, Pages 1–12.
+
 
 <a id="1">[4]</a> 
-@inproceedings{ramos_hetereogeneous_2012,
-	address = {Graz, Austria},
-	title = {Hetereogeneous {Logics} for {Semantic} {Manufacturing}},
-	booktitle={OSEMA 2012
-	Ontology and Semantic Web for Manufacturing},
-	volume = {886},
-	isbn = {1313-0073},
-	note = {Available at \url{http://ceur-ws.org/Vol-886/}},
-	publisher = {CEUR},
-	author = {Ramos, Luis},
-	month = jul,
-	year = {2012},
-	pages = {73}
-}
+Ramos, Luis. (2012). Hetereogeneous Logics for Semantic Manufacturing. OSEMA 2012 Ontology and Semantic Web for Manufacturing, 886. CEUR.
+	Available at http://ceur-ws.org/Vol-886/.
+
 
 <a id="1">[5]</a> 
 @incollection{belay_concurrent_2011,
