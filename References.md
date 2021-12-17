@@ -574,7 +574,7 @@ Communications of the ACM, 11(3), 147-148.
 }
 
 <a id="1">[44]</a>
-	G&oacute;mez-P\'{e}rez, Asunci&oacute;n and Fern\'{a}ndez-L&oacute;pez, Mariano and Corcho, Oscar. (2007).
+	G&oacute;mez-P&eacute;rez, Asunci&oacute;n and Fern&aacute;ndez-L&oacute;pez, Mariano and Corcho, Oscar. (2007).
 	Ontological Engineering: With Examples from the Areas of Knowledge Management, e-Commerce and the Semantic Web. (Advanced Information and Knowledge Processing). Springer-Verlag. Berlin, Heidelberg.
 
 <a id="1">[45]</a>
