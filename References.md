@@ -586,6 +586,6 @@ Communications of the ACM, 11(3), 147-148.
 <a id="1">[45]</a>
 Gruber, Thomas R. and Olsen, Gregory R. (1994). An Ontology for Engineering Mathematics.
 	KR'94: Proceedings of the Fourth International Conference on Principles of Knowledge Representation and Reasoning,
-		Available at \url{http://www-ksl.stanford.edu/knowledge-sharing/papers/engmath.html.
+		Available at http://www-ksl.stanford.edu/knowledge-sharing/papers/engmath.html.
 
 
