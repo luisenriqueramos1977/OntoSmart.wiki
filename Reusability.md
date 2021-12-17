@@ -13,7 +13,7 @@ The possibility of ontology re utilization is for more than saving time in devel
 	
 	As soon as we find ontologies and we accept their quality, we proceed to perform a first check against requirements. This stage relies on the implementation of _CQ_ which the chosen ontology has to answer. Competency reasoning tasks can also be included. This step has to be carried out for any ontology found in previous steps, and considering the availability of query tools for the ontology implementation language. Given that in our previous quality control, we included the _reproducibility_ variable, at this stage such requirements must already be granted. 
 	
-	To apply \gls{cq}´s in the selected ontologies we followed a process similar to the one proposed by \cite{Diefenbach_2018} for performing automatic questions answering using Semantic Web Technologies. Those specific steps are listed bellow:
+	To apply _CQ_´s in the selected ontologies we followed a process similar to the one proposed by \cite{Diefenbach_2018} for performing automatic questions answering using Semantic Web Technologies. Those specific steps are listed bellow:
 	
 	
 		1. To identify entities, properties, actions (verbs) and classes in _CQ_. 
