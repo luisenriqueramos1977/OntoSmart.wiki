@@ -9,6 +9,7 @@ Dijkstra, E. W. (1968).
 Go to statement considered harmful. 
 Communications of the ACM, 11(3), 147-148.
 
+<a id="1">[1]</a> 
 @article{martin_design_2003,
 	title = {Design of a production system: an application of integration product-process},
 	volume = {16},
@@ -24,6 +25,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {509}
 }
 
+<a id="1">[2]</a> 
 @article{keil_2018,
 	author = {Keil, Jan Martin and Schindler, Sirko},
 	year = {2018},
@@ -35,6 +37,7 @@ Communications of the ACM, 11(3), 147-148.
 	doi = {10.3233/SW-180310}
 }
 
+<a id="1">[3]</a> 
 @inproceedings{codescu_2014,
 	author = {Codescu, Mihai and Mossakowski, Till and Kutz, Oliver},
 	title = {A Categorical Approach to Ontology Alignment},
@@ -48,6 +51,7 @@ Communications of the ACM, 11(3), 147-148.
 	series = {OM'14}
 }
 
+<a id="1">[4]</a> 
 @inproceedings{ramos_hetereogeneous_2012,
 	address = {Graz, Austria},
 	title = {Hetereogeneous {Logics} for {Semantic} {Manufacturing}},
@@ -63,6 +67,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {73}
 }
 
+<a id="1">[5]</a> 
 @incollection{belay_concurrent_2011,
 	address = {London},
 	title = {Concurrent {Engineering} {Yesterday}, {Today} and {Tomorrow}},
@@ -77,7 +82,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {425--432},
 }
 
-
+<a id="1">[6]</a> 
 @article{thilbau_2009,
 	title = {Knowledge formalization for product–process integration applied to forging domain},
 	volume = {44},
@@ -90,7 +95,7 @@ Communications of the ACM, 11(3), 147-148.
 }
 
 
-
+<a id="1">[7]</a> 
 @article{buzacott_flexible_1986,
 	title = {Flexible Manufacturing Systems: A Review of Analytical Models},
 	volume = {32},
@@ -105,6 +110,7 @@ Communications of the ACM, 11(3), 147-148.
 	pages = {890--905},
 }
 
+<a id="1">[8]</a> 
 @article{onitsuka_productivity_1995,
 	title = {Productivity evaluation method and design for manufacturability},
 	volume = {16},
