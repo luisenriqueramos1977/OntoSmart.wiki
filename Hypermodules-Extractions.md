@@ -29,8 +29,9 @@ Because our intend was to confirm the existence of an **ULO**. Consequently, bel
 * With this information it is possible to group sets of concepts which are bounded by upper bounds and lower bounds. This is executed by the _set_hyper_module_ procedure, which consequently generates hyper modules as required.
 
 
-\begin{algorithm}[H]
-	\caption{Pseudo Code for Hyper-Modularization}\label{algorithm1} 
+### algorithm1
+
+	\caption{Pseudo Code for Hyper-Modularization}
 	\begin{algorithmic} \Procedure{Preprocessing}{$O_{1},O_{2}$}\Comment{Preprocessing Repository} 
 		\ForAll{$O_{1}\not=O_{2}$} 
 		\State MATCHING\{$O_{1},O_{2}$\}
@@ -62,13 +63,10 @@ Because our intend was to confirm the existence of an **ULO**. Consequently, bel
 		\EndProcedure \Comment{End of CleanHyperMatchingRecord}
 		\State $Hypersubsummed = GetSubsummedwithHypermapping\{C_{1},C_{2}\}$
 		
-	\end{algorithmic} 
-\end{algorithm}
 
 
-\begin{algorithm}[H]
+### algorithm2
 	\caption{Pseudo Code for Compute Hyper Module}\label{algorithm2} 
-	\begin{algorithmic}
 		
 		\Procedure{ComputeHyperModule}{$H_{r}$}
 		
@@ -103,8 +101,6 @@ Because our intend was to confirm the existence of an **ULO**. Consequently, bel
 		\EndFor
 		\EndProcedure
 		
-	\end{algorithmic} 
-\end{algorithm}
 
 
 With regards to the previous described Algorithms, in the related literature we found a similar algorithm proposed by \cite{oliver_kutz_chinese_2010} to generate hyper modules from a multi-ontology environment. Comparatively Algorithms \ref{algorithm1} and \ref{algorithm2}, presented here as part of our proposal for this part of the whole methodology, differ from their work in that we include:
