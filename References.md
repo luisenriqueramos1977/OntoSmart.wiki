@@ -125,14 +125,7 @@ Lastra, Jose L. Martinez and Delamer, Ivan M. (2009). Ontologies for Production 
 
 
 <a id="1">[35]</a>
-@misc{w3c_product_2005,
-	title = {Product {Modelling} using {Semantic} {Web} {Technologies}},
-	note = {Available at:\url{https://goo.gl/mn6RPG}},
-	urldate = {2010-09-22},
-	journal = {Product Modelling using Semantic Web Technologies},
-	author = {W3C},
-	year = {2005}
-}
+W3C. (2005). Product Modelling using Semantic Web Technologies. Available at https://goo.gl/mn6RPG.
 
 <a id="1">[36]</a>
 @InProceedings{Bellahsene_2017,
