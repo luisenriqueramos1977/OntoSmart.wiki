@@ -99,13 +99,7 @@ Joaqu&iacute;n Ortega and Mairo Schebor. (1993). Introducci&oacute;n a la Probab
 D'Aquin, Mathieu and Schlicht, Anne and Stuckenschmidt, Heiner and Sabou, Marta. (2009). Modular Ontologies. Springer-Verlag. Available at http://dx.doi.org/10.1007/978-3-642-01907-4_4.
 
 <a id="1">[27]</a> 
-@inproceedings{gangemi_modelling_2006,
-	title = {Modelling ontology evaluation and validation},
-	booktitle = {Proceedings of the 3rd European Semantic Web Conference (ESWC 2006), number 4011 in LNCS, Budva},
-	publisher = {Springer},
-	author = {Gangemi, Aldo and Catenacci, Carola and Ciaramita, Massimiliano and Lehmann, Jos},
-	year = {2006},
-}
+Gangemi, Aldo and Catenacci, Carola and Ciaramita, Massimiliano and Lehmann, Jos. (2006). Modelling ontology evaluation and validation. Proceedings of the 3rd European Semantic Web Conference (ESWC 2006). Springer.
 
 <a id="1">[28]</a> 
 @article{manouselis_exploring_2010,
