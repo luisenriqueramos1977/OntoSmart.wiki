@@ -79,23 +79,18 @@ Procedure ComputeHyperModule(H_r)
 	  EndIf
      EndFor
      Comment{End of for getting mono-module and multi-modules}
-     \For{$r \gets 0$ to $n$}
-		$GetMultimuduleRecord\{C_{n}\}$
-		\If{$C_{n}$ $SubsummesSomeC = \textbf{TRUE} $ \textbf{AND}  $C_{n}$ $SubsummedbySomeC = \textbf{FALSE} $}
-		
-		\State $UpperBound\{C_{n},H_{r}\}$
-		
-		\Else
-		
-		\If{$C_{n}$ $SubsummesSomeC = \textbf{FALSE} $ \textbf{AND}  $C_{n}$ $SubsummedbySomeC = \textbf{TRUE} $}
-		
-		\State  $LowerBound\{C_{n},H_{r}\}$
-		
-		\EndIf
-		\EndIf
-		\State $SetHyperModule\{UpperBound C_{n},LowerBound C_{n}$, $MultimoduleRecord,H_{r}\}$
-		\EndFor
-		\EndProcedure
+     For r gets 0 to n
+          GetMultimuduleRecord(C_n)
+	  If C_n SubsummesSomeC = TRUE AND  C_n SubsummedbySomeC = FALSE
+	       UpperBound(C_n,H_r)
+	  Else
+               If C_n SubsummesSomeC = FALSE AND C_n SubsummedbySomeC = TRUE
+	            LowerBound(C_n,H_r)
+	       EndIf
+	  EndIf
+	  SetHyperModule(UpperBound (C_n),LowerBound(C_n), MultimoduleRecord,H_r)
+      EndFor
+EndProcedure
 ```	
 
 
