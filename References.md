@@ -118,17 +118,7 @@ Dorr, Hans J. (1987). CAD-CAM zwischen Traum und Wirklichkeit. RKW.
 Hepp, Martin. (2013). References GoodRelations Wiki. Available at http://wiki.goodrelations-vocabulary.org/References. 
 
 <a id="1">[33]</a>
-@article{radhakrishnan_design_1996,
-	title = {Design rule checker for sheet metal components using medial axis transformation and geometric reasoning},
-	volume = {15},
-	issn = {0278-6125},
-	
-	number = {3},
-	urldate = {2011-03-16},
-	journal = {Journal of Manufacturing Systems},
-	author = {Radhakrishnan, Raj and Amsalu, Araya and Kamran, Mehran and Nnaji, B. O.},
-	year = {1996}
-}
+Radhakrishnan, Raj and Amsalu, Araya and Kamran, Mehran and Nnaji, B. O. (1996). Design rule checker for sheet metal components using medial axis transformation and geometric reasoning}. 15(3). Journal of Manufacturing Systems.
 
 <a id="1">[34]</a>
 @incollection{lastra_ontologies_2009,
