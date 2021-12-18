@@ -65,6 +65,7 @@ Procedure CleanHyperMatchingRecord(H_r)
 
 
 ### algorithm2
+```
 	\caption{Pseudo Code for Compute Hyper Module}\label{algorithm2} 
 		
 		\Procedure{ComputeHyperModule}{$H_{r}$}
@@ -99,7 +100,7 @@ Procedure CleanHyperMatchingRecord(H_r)
 		\State $SetHyperModule\{UpperBound C_{n},LowerBound C_{n}$, $MultimoduleRecord,H_{r}\}$
 		\EndFor
 		\EndProcedure
-		
+```	
 
 
 With regards to the previous described Algorithms, in the related literature we found a similar algorithm proposed by \cite{oliver_kutz_chinese_2010} to generate hyper modules from a multi-ontology environment. Comparatively Algorithms \ref{algorithm1} and \ref{algorithm2}, presented here as part of our proposal for this part of the whole methodology, differ from their work in that we include:
