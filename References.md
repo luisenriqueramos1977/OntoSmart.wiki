@@ -109,17 +109,7 @@ Randelli, Gabriele and Nardi, Daniele. (2010). Introducing Ontology Best Practic
 
 
 <a id="1">[30]</a> 
-@article{spiliopoulos_discovery_2010,
-	title = {On the discovery of subsumption relations for the alignment of ontologies},
-	volume = {8},
-	issn = {1570-8268},
-	journal = {Web Semantics: Science, Services and Agents on the World Wide Web},
-	author = {Spiliopoulos, Vassilis and Vouros, George A. and Karkaletsis, Vangelis},
-	month = mar,
-	year = {2010},
-	keywords = {Ontology alignment, Subsumption, Supervised machine learning},
-	pages = {69--88}
-}
+Spiliopoulos, Vassilis and Vouros, George A. and Karkaletsis, Vangelis. (2010). On the discovery of subsumption relations for the alignment of ontologies. 8. Web Semantics: Science, Services and Agents on the World Wide Web. 
 
 <a id="1">[31]</a>
 @book{dorr_cad-cam_1987,
