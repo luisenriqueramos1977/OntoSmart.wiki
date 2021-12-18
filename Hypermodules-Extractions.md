@@ -11,7 +11,7 @@ We define Hyper modules as identified sets of concepts that constitute commonali
 Given that in the previous paragraphs we defined the required terminology, below, with **Algorithm 1** and **Algorithm 2**, we describe the recommended procedure to generate our hyper modules: 
 
 
-* Procedure 1 of Algorithm  \ref{algorithm1}, \texttt{preprocess\_repository}, is carried out on the ontology repository.  There, ontologies are paired and sent to \texttt{Matching} procedure.
+* Procedure 1 of **Algorithm 1**, **preprocess_repository**, is carried out on the ontology repository.  There, ontologies are paired and sent to **Matching** procedure.
 	
 * Procedure 2 of Algorithm  \ref{algorithm1},  \texttt{Matching}, consists in  mapping a pair of ontologies in order to find out similarity of concepts. Mappings that fill this requirement ($mt = true$) are stored in a \texttt{hypermatching\_record}. These mappings are not definitive and require a user check; this is done in next procedure.
 	
