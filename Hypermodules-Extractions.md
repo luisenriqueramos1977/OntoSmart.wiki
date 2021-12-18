@@ -72,16 +72,14 @@ Procedure ComputeHyperModule(H_r)
           GetMatchingConcept(C_1,C_2)
 	  Hypersubsummed = GetSubsummedwithHyperMapping(C_1,C_2)
           Hypersubsummer = GetSubsummerwithHyperMapping(C_1,C_2
-		\If{$Hypersubsummed$ \textbf{AND} $Hypersubsummer = 0$}
-		\State $MonoModuleRecord\{C_{1},C_{2},H_{r}\}$
-		\Else
-		\State $StoreMultiModuleRecord\{C_{1},C_{2},H_{r}\}$
-		\EndIf
-		\EndFor
-		
-		\Comment{End of for getting mono-module and multi-modules}
-		
-		\For{$r \gets 0$ to $n$}
+	  If Hypersubsummed AND Hypersubsummer = 0
+	       MonoModuleRecord(C_1,C_2,H_r)
+          Else
+	       StoreMultiModuleRecord(C_1,C_2,H_r)
+	  EndIf
+     EndFor
+     Comment{End of for getting mono-module and multi-modules}
+     \For{$r \gets 0$ to $n$}
 		$GetMultimuduleRecord\{C_{n}\}$
 		\If{$C_{n}$ $SubsummesSomeC = \textbf{TRUE} $ \textbf{AND}  $C_{n}$ $SubsummedbySomeC = \textbf{FALSE} $}
 		
