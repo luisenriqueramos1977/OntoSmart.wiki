@@ -143,17 +143,8 @@ Lemaignan, S. and Siadat, A. and Dantan, J.-Y. and Semenenko, A. (2006). MASON: 
 
 
 <a id="1">[40]</a>
-@inproceedings{abdul-ghafour_common_2007,
-	title = {A {Common} {Design}-{Features} {Ontology} for {Product} {Data} {Semantics} {Interoperability}},
-	isbn = {0-7695-3026-5},
-	note = {Available at \url{https://goo.gl/1tD6ki}},
-	urldate = {2010-05-02},
-	booktitle = {Proceedings of the {IEEE}/{WIC}/{ACM} {International} {Conference} on {Web} {Intelligence}},
-	publisher = {IEEE Computer Society},
-	author = {Abdul-Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane},
-	year = {2007},
-	pages = {443--446}
-}
+Abdul-Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane. (2007). A Common Design Features Ontology for Product Data Semantics Interoperability. Proceedings of the IEEE WIC ACM International Conference on Web Intelligence. IEEE Computer Society. Available at https://goo.gl/1tD6ki.
+
 
 <a id="1">[41]</a>
 @article{chungoora_towards_2010,
