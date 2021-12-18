@@ -30,18 +30,7 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
 
 
 <a id="1">[8]</a> 
-@article{onitsuka_productivity_1995,
-	title = {Productivity evaluation method and design for manufacturability},
-	volume = {16},
-	issn = {0389-4304},
-	number = {4},
-	urldate = {2012-03-01},
-	journal = {JSAE Review},
-	author = {Onitsuka, Hiroshi and Eguchi, Kaoru and Miura, Naoaki and Matsumura, Hiroatsu},
-	month = oct,
-	year = {1995},
-	pages = {375--381}
-}
+        Onitsuka, Hiroshi and Eguchi, Kaoru and Miura, Naoaki and Matsumura, Hiroatsu. (1995). Productivity evaluation method and design for manufacturability. JSAE Review, 16(4), pages 375--381.
 
 <a id="1">[9]</a> 
 @article{elmaraghy_flexible_2006,
