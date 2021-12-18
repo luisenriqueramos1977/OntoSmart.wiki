@@ -13,11 +13,11 @@ Given that in the previous paragraphs we defined the required terminology, below
 
 * Procedure 1 of **Algorithm 1**, **preprocess_repository**, is carried out on the ontology repository.  There, ontologies are paired and sent to **Matching** procedure.
 	
-* Procedure 2 of Algorithm  \ref{algorithm1},  \texttt{Matching}, consists in  mapping a pair of ontologies in order to find out similarity of concepts. Mappings that fill this requirement ($mt = true$) are stored in a \texttt{hypermatching\_record}. These mappings are not definitive and require a user check; this is done in next procedure.
+* Procedure 2 of **Algorithm 1**,  **Matching**, consists in  mapping a pair of ontologies in order to find out similarity of concepts. Mappings that fill this requirement (_mt = true_) are stored in a **hypermatching_record**. These mappings are not definitive and require a user check; this is done in next procedure.
 	
-* Procedure 3 of Algorithm  \ref{algorithm1}, \texttt{clean\_hypermatching\_record}, consists in presenting the set of mappings obtained by the automatic procedure to an expert for validating them. Mappings considered as valid by experts are held in the data set, the others are removed.
+* Procedure 3 of **Algorithm 1**, _clean_hypermatching_record_, consists in presenting the set of mappings obtained by the automatic procedure to an expert for validating them. Mappings considered as valid by experts are held in the data set, the others are removed.
 
-Because our intend was to confirm the existence of an \gls{ulo}. Consequently, below we describe Algorithm \ref{algorithm2} to get our hyper modules, if any. 
+Because our intend was to confirm the existence of an **ULO**. Consequently, below we describe **Algorithm 2** to get our hyper modules, if any. 
 
 
 \begin{itemize}
