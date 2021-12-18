@@ -84,13 +84,7 @@ Tania Tudorache. (2020). Ontology engineering: Current state, challenges, and fu
 
 
 <a id="1">[23]</a> 
-@misc{mosskowski_hets,
-	title = {{HETS} {User} {Guide}},
-	note ={Available at:\url {goo.gl/ecSFYx}},
-	author = {Mossakowski, Till and Maeder, Christian and Codescu, Mihai},
-	month = apr,
-	year = {2012}
-}
+Mossakowski, Till and Maeder, Christian and Codescu, Mihai. (2012). HETS User Guide. Available at goo.gl/ecSFYx.
 
 <a id="1">[24]</a> 
 	Dennis Diefenbach and Andreas Both and Kamal Deep Singh and Pierre Maret. (2008). Towards a Question Answering System over the Semantic Web.
