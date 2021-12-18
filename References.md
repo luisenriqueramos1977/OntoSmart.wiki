@@ -70,19 +70,7 @@ Kjellberg, T. and von Euler-Chelpin, A. and Hedlind, M. and Lundgren, M. and Siv
 Chungoora, N. and Young, R. I. M. (2008). Ontology Mapping to Support Semantic Interoperability in Product Design and Manufacture.
 
 <a id="1">[19]</a> 
-@article{krdzavac_reasoning_2011,
-	title = {Reasoning with part–part relations in a description logic},
-	volume = {24},
-	issn = {0950-7051},
-	number = {2},
-	urldate = {2011-11-08},
-	journal = {Knowledge-Based Systems},
-	author = {Krdzavac, Nenad and Gasevic, Dragan},
-	month = mar,
-	year = {2011},
-	keywords = {Description logic, manufacturing, Ontology, Part–part relation, Tableau algorithm},
-	pages = {347--353}
-}
+        Krdzavac, Nenad and Gasevic, Dragan. (2011). Reasoning with part–part relations in a description logic. 24,(2),pages 347--353. Knowledge-Based Systems.	
 
 <a id="1">[20]</a> 
 @article{YANG2019148,
