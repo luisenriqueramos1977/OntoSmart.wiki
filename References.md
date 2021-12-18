@@ -56,18 +56,7 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
 
 
 <a id="1">[15]</a> 
-@inproceedings{tsinarakis_ontomops:_2013,
-	title = {{OntoMoPS}: {A} modular production system description ontology},
-	shorttitle = {{OntoMoPS}},
-	doi = {10.1109/MED.2013.6608807},
-	
-	booktitle = {2013 21st {Mediterranean} {Conference} on {Control} {Automation} ({MED})},
-	author = {Tsinarakis, G.J. and Tsinaraki, C.J.},
-	month = jun,
-	year = {2013},
-	
-	pages = {748--753}
-}
+Tsinarakis, G.J. and Tsinaraki, C.J. (2013). OntoMoPS: A modular production system description ontology. 21st Mediterranean Conference on Control Automation (MED). 
 
 <a id="1">[16]</a> 
 @article{kjellberg_machine_2009,
