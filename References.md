@@ -67,11 +67,7 @@ Kjellberg, T. and von Euler-Chelpin, A. and Hedlind, M. and Lundgren, M. and Siv
         Vegetti, Marcela and Leone, Horacio and Henning, Gabriela. (2011). PRONTO: An ontology for comprehensive and consistent representation of product information. 24(8), pages 1305--1327. Engineering Applications of Artificial Intelligence.
 
 <a id="1">[18]</a> 
-@book{chungoora_ontology_2008,
-	title = {Ontology {Mapping} to {Support} {Semantic} {Interoperability} in {Product} {Design} and {Manufacture}},
-	author = {Chungoora, N. and Young, R. I. M.},
-	year = {2008},
-}
+Chungoora, N. and Young, R. I. M. (2008). Ontology Mapping to Support Semantic Interoperability in Product Design and Manufacture.
 
 <a id="1">[19]</a> 
 @article{krdzavac_reasoning_2011,
