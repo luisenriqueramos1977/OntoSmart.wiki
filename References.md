@@ -28,52 +28,52 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
 
 
 ### [8]
-        Onitsuka, Hiroshi and Eguchi, Kaoru and Miura, Naoaki and Matsumura, Hiroatsu. (1995). Productivity evaluation method and design for manufacturability. JSAE Review, 16(4), pages 375--381.
+Onitsuka, Hiroshi and Eguchi, Kaoru and Miura, Naoaki and Matsumura, Hiroatsu. (1995). Productivity evaluation method and design for manufacturability. JSAE Review, 16(4), pages 375--381.
 
 ### [9]
-        ElMaraghy, Hoda A. (2006). Flexible and reconfigurable manufacturing systems paradigms. International Journal of Flexible Manufacturing Systems. 17(4), pages 261--276. Available at goo.gl/YJCLoS.
+ElMaraghy, Hoda A. (2006). Flexible and reconfigurable manufacturing systems paradigms. International Journal of Flexible Manufacturing Systems. 17(4), pages 261--276. Available at goo.gl/YJCLoS.
 
 ### [10] 
-        Abdul Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane. (2006). An Ontology-based Approach for Procedural CAD Models Data Exchange. Proceeding of the 2006 conference on Leading the Web in Concurrent Engineering: Next Generation Concurrent Engineering. IOS Press.
+Abdul Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane. (2006). An Ontology-based Approach for Procedural CAD Models Data Exchange. Proceeding of the 2006 conference on Leading the Web in Concurrent Engineering: Next Generation Concurrent Engineering. IOS Press.
 
 
 ### [11] 
-        Li, Xun and Yoo, Sang Bong. (2011). Integrity validation in semantic engineering design environment. 62(3), pages 281--291. Computers in Industry}. 
+Li, Xun and Yoo, Sang Bong. (2011). Integrity validation in semantic engineering design environment. 62(3), pages 281--291. Computers in Industry}. 
 	
 
 ### [12]
-        Dartigues, Christel and Ghodous, Parisa and Gruninger, Michael and Pallez, Denis and Sriram, Ram. (2007). CAD/CAPP Integration using Feature Ontology. 15(2), pages 237 --249. Concurrent Engineering.
+Dartigues, Christel and Ghodous, Parisa and Gruninger, Michael and Pallez, Denis and Sriram, Ram. (2007). CAD/CAPP Integration using Feature Ontology. 15(2), pages 237 --249. Concurrent Engineering.
 
 
-<a id="1">[13]</a> 
-        Semere, Daniel and Saqib, Dilshad and Lindberg Bengt. (2007). Machining Ontology and Knowledge Modelling.
+### [13] 
+Semere, Daniel and Saqib, Dilshad and Lindberg Bengt. (2007). Machining Ontology and Knowledge Modelling.
 
-<a id="1">[14]</a> 
-	Lee, Yang W. and Strong, Diane M. and Kahn, Beverly K. and Wang, Richard Y. (2002). AIMQ: A Methodology for Information Quality Assessment.
+### [14] 
+Lee, Yang W. and Strong, Diane M. and Kahn, Beverly K. and Wang, Richard Y. (2002). AIMQ: A Methodology for Information Quality Assessment.
 	Inf. Manage (40). Elsevier Science Publishers B. V.
 
 
-<a id="1">[15]</a> 
+### [15] 
 Tsinarakis, G.J. and Tsinaraki, C.J. (2013). OntoMoPS: A modular production system description ontology. 21st Mediterranean Conference on Control Automation (MED). 
 
-<a id="1">[16]</a> 
+### [16] 
 Kjellberg, T. and von Euler-Chelpin, A. and Hedlind, M. and Lundgren, M. and Sivard, G. and Chen, D. (2009). The machine tool model--A core part of the digital factory. 58(1), pages 425--428. CIRP Annals - Manufacturing Technology. Available at http://www.sciencedirect.com/science/article/B8CXH-4W1SGP9-G/2/725ddad6ba71adb44a955ff46acd9124.
 
 
 
-<a id="1">[17]</a> 
-        Vegetti, Marcela and Leone, Horacio and Henning, Gabriela. (2011). PRONTO: An ontology for comprehensive and consistent representation of product information. 24(8), pages 1305--1327. Engineering Applications of Artificial Intelligence.
+### [17] 
+Vegetti, Marcela and Leone, Horacio and Henning, Gabriela. (2011). PRONTO: An ontology for comprehensive and consistent representation of product information. 24(8), pages 1305--1327. Engineering Applications of Artificial Intelligence.
 
-<a id="1">[18]</a> 
+### [18] 
 Chungoora, N. and Young, R. I. M. (2008). Ontology Mapping to Support Semantic Interoperability in Product Design and Manufacture.
 
-<a id="1">[19]</a> 
-        Krdzavac, Nenad and Gasevic, Dragan. (2011). Reasoning with part–part relations in a description logic. 24,(2),pages 347--353. Knowledge-Based Systems.	
+### [19] 
+Krdzavac, Nenad and Gasevic, Dragan. (2011). Reasoning with part–part relations in a description logic. 24,(2),pages 347--353. Knowledge-Based Systems.	
 
-<a id="1">[20]</a> 
+### [20] 
 Lan Yang and Kathryn Cormican and Ming Yu. (2019). Ontology-based systems engineering: A state-of-the-art review. Computers in Industry. 111, pages 148-171. Available at https://www.sciencedirect.com/science/article/pii/S0166361518307887.
 
-<a id="1">[21]</a> 
+### [21] 
 Tania Tudorache. (2020). Ontology engineering: Current state, challenges, and future directions. Semantic Web. 11, pages 125-138.
 
 
