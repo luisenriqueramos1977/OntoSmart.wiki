@@ -112,14 +112,7 @@ Randelli, Gabriele and Nardi, Daniele. (2010). Introducing Ontology Best Practic
 Spiliopoulos, Vassilis and Vouros, George A. and Karkaletsis, Vangelis. (2010). On the discovery of subsumption relations for the alignment of ontologies. 8. Web Semantics: Science, Services and Agents on the World Wide Web. 
 
 <a id="1">[31]</a>
-@book{dorr_cad-cam_1987,
-	title = {CAD-CAM zwischen Traum und Wirklichkeit},
-	isbn = {978-3-921451-33-5},
-	language = {de},
-	publisher = {RKW},
-	author = {Dorr, Hans J.},
-	year = {1987}
-}
+Dorr, Hans J. (1987). CAD-CAM zwischen Traum und Wirklichkeit. RKW.
 
 <a id="1">[32]</a>
 @misc{hepp_references_2013,
