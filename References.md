@@ -109,38 +109,38 @@ Randelli, Gabriele and Nardi, Daniele. (2010). Introducing Ontology Best Practic
 ### [30] 
 Spiliopoulos, Vassilis and Vouros, George A. and Karkaletsis, Vangelis. (2010). On the discovery of subsumption relations for the alignment of ontologies. 8. Web Semantics: Science, Services and Agents on the World Wide Web. 
 
-<a id="1">[31]</a>
+### [31]
 Dorr, Hans J. (1987). CAD-CAM zwischen Traum und Wirklichkeit. RKW.
 
-<a id="1">[32]</a>
+### [32]
 Hepp, Martin. (2013). References GoodRelations Wiki. Available at http://wiki.goodrelations-vocabulary.org/References. 
 
-<a id="1">[33]</a>
+### [33]
 Radhakrishnan, Raj and Amsalu, Araya and Kamran, Mehran and Nnaji, B. O. (1996). Design rule checker for sheet metal components using medial axis transformation and geometric reasoning}. 15(3). Journal of Manufacturing Systems.
 
-<a id="1">[34]</a>
+### [34]
 Lastra, Jose L. Martinez and Delamer, Ivan M. (2009). Ontologies for Production Automation. Advances in Web Semantics I: Ontologies, Web Services and Applied Semantic Web. Available at http://portal.acm.org/citation.cfm?id=1505694.
 
 
-<a id="1">[35]</a>
+### [35]
 W3C. (2005). Product Modelling using Semantic Web Technologies. Available at https://goo.gl/mn6RPG.
 
-<a id="1">[36]</a>
+### [36]
 Bellahsene, Zohra and Emonet, Vincent and Ngo, Duyhoa and Todorov, Konstantin. (2017). YAM++ Online: A Web Platform for Ontology and Thesaurus Matching and Mapping Validation. The Semantic Web: ESWC 2017 Satellite Events. Springer International Publishing.
 
 
-<a id="1">[37]</a>
+### [37]
 Kutz, Oliver and Immanuel Normann. (2010). Chinese whispers and connected alignments. Available at ceur-ws.org/Vol-689/om2010_Tpaper3.pdf.
 
-<a id="1">[38]</a>
+### [38]
 Borgo, Stefano and Leitao, Paulo. (2004). The role of foundational ontologies in manufacturing domain applications. LNCS. 3290/2004, pages 670--688.
 
 
-<a id="1">[39]</a>
+### [39]
 Lemaignan, S. and Siadat, A. and Dantan, J.-Y. and Semenenko, A. (2006). MASON: A Proposal For An Ontology Of Manufacturing Domain. Distributed Intelligent Systems Collective Intelligence and Its Applications DIS 2006. IEEE Workshop on.
 
 
-<a id="1">[40]</a>
+### [40]
 Abdul-Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane. (2007). A Common Design Features Ontology for Product Data Semantics Interoperability. Proceedings of the IEEE WIC ACM International Conference on Web Intelligence. IEEE Computer Society. Available at https://goo.gl/1tD6ki.
 
 
