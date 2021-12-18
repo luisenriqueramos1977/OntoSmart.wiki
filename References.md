@@ -76,14 +76,8 @@ Chungoora, N. and Young, R. I. M. (2008). Ontology Mapping to Support Semantic I
 Lan Yang and Kathryn Cormican and Ming Yu. (2019). Ontology-based systems engineering: A state-of-the-art review. Computers in Industry. 111, pages 148-171. Available at https://www.sciencedirect.com/science/article/pii/S0166361518307887.
 
 <a id="1">[21]</a> 
-@article{Tudorache2020OntologyEC,
-	title={Ontology engineering: Current state, challenges, and future directions},
-	author={Tania Tudorache},
-	journal={Semantic Web},
-	year={2020},
-	volume={11},
-	pages={125-138}
-}
+Tania Tudorache. (2020). Ontology engineering: Current state, challenges, and future directions. Semantic Web. 11, pages 125-138.
+
 
 <a id="1">[22]</a> 
 @article{suarez-figueroa_neon_2015,
