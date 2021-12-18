@@ -1,6 +1,7 @@
 ## References
 
 <a id="1">[1]</a>
+### [1]
         Martin, Patrick and D'Acunto, Alain. (2003). Design of a production system: an application of integration product-process. International Journal of Computer Integrated Manufacturing, 16,(7), 509. Available at http://www.informaworld.com/10.1080/0951192031000115831.
 
 
