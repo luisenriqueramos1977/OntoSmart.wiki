@@ -58,9 +58,9 @@ Procedure CleanHyperMatchingRecord(H_r)
 		     r=r+1
 		    Continue      
 		EndIf
-		EndFor
-		EndProcedure Comment{End of CleanHyperMatchingRecord}
-		Hypersubsummed = GetSubsummedwithHypermapping(C_1,C_2)
+     EndFor
+     EndProcedure Comment{End of CleanHyperMatchingRecord}
+     Hypersubsummed = GetSubsummedwithHypermapping(C_1,C_2)
 ```	
 
 
