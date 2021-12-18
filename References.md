@@ -135,16 +135,8 @@ Bellahsene, Zohra and Emonet, Vincent and Ngo, Duyhoa and Todorov, Konstantin. (
 Kutz, Oliver and Immanuel Normann. (2010). Chinese whispers and connected alignments. Available at ceur-ws.org/Vol-689/om2010_Tpaper3.pdf.
 
 <a id="1">[38]</a>
-@article{borgo_role_2004,
-	title = {The role of foundational ontologies in manufacturing domain applications},
-	volume = {3290/2004},
-	
-	urldate = {2010-08-26},
-	journal = {LNCS},
-	author = {Borgo, Stefano and Leitao, Paulo},
-	year = {2004},
-	pages = {670--688}
-}
+Borgo, Stefano and Leitao, Paulo. (2004). The role of foundational ontologies in manufacturing domain applications. LNCS. 3290/2004, pages 670--688.
+
 
 <a id="1">[39]</a>
 @inproceedings{lemaignan_mason:_2006,
