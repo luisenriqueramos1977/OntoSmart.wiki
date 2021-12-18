@@ -44,18 +44,8 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
 	
 
 <a id="1">[12]</a> 
-@article{dartigues_cad/capp_2007,
-	title = {CAD/CAPP Integration using Feature Ontology},
-	volume = {15},
-	
-	number = {2},
-	urldate = {2010-08-03},
-	journal = {Concurrent Engineering},
-	author = {Dartigues, Christel and Ghodous, Parisa and Gruninger, Michael and Pallez, Denis and Sriram, Ram},
-	month = jun,
-	year = {2007},
-	pages = {237 --249}
-}
+        Dartigues, Christel and Ghodous, Parisa and Gruninger, Michael and Pallez, Denis and Sriram, Ram. (2007). CAD/CAPP Integration using Feature Ontology. 15(2), pages 237 --249. Concurrent Engineering.
+
 
 <a id="1">[13]</a> 
 @inproceedings{semere_daniel_machining_2007,
