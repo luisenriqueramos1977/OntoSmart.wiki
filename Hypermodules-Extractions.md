@@ -38,12 +38,11 @@ Procedure Preprocessing(O_1,O_2) Comment{Preprocessing Repository}
 	  EndFor
 EndProcedure Comment{End of preprocessing}
 		
-		\Procedure{Matching}{$a,b$}\Comment{Matching every pair of ontologies in repository} 
-		
-		\State mapping $=$ Yam++\{$O_{1},O_{2}$\}
-		\State $C_{1}=ExtractConceptFrom\{O_{1}\}$
-		\State $C_{2}=ExtractConceptFrom\{O_{2}\}$ 
-		\State $mt=matching\{C_{1},C_{2}\}$ \Comment{Evaluates if matching is true} 
+Procedure Matching(a,b) Comment{Matching every pair of ontologies in repository} 
+		mapping = Yam++(O_1,O_2)
+		C_1=ExtractConceptFrom(O_1)
+		C_2=ExtractConceptFrom(O_2) 
+		mt=matching(C_1,C_2) Comment{Evaluates if matching is true} 
 		\If{$mt$}
 		\State $CreateHyperMatchingRecord H_{r}$
 		\State $StoreinHyperMatchingRecord \{C_{1},C_{2},H_{r}\}$
