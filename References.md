@@ -115,14 +115,7 @@ Spiliopoulos, Vassilis and Vouros, George A. and Karkaletsis, Vangelis. (2010). 
 Dorr, Hans J. (1987). CAD-CAM zwischen Traum und Wirklichkeit. RKW.
 
 <a id="1">[32]</a>
-@misc{hepp_references_2013,
-	title = {References GoodRelations Wiki},
-	howpublished = {http://wiki.goodrelations-vocabulary.org/References},
-	urldate = {2016-03-27},
-	journal = {Prominent Users of GoodRelations},
-	author = {Hepp, Martin},
-	year = {2013}
-}
+Hepp, Martin. (2013). References GoodRelations Wiki. Available at http://wiki.goodrelations-vocabulary.org/References. 
 
 <a id="1">[33]</a>
 @article{radhakrishnan_design_1996,
