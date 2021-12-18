@@ -73,18 +73,7 @@ Chungoora, N. and Young, R. I. M. (2008). Ontology Mapping to Support Semantic I
         Krdzavac, Nenad and Gasevic, Dragan. (2011). Reasoning with part–part relations in a description logic. 24,(2),pages 347--353. Knowledge-Based Systems.	
 
 <a id="1">[20]</a> 
-@article{YANG2019148,
-	title = {Ontology-based systems engineering: A state-of-the-art review},
-	journal = {Computers in Industry},
-	volume = {111},
-	pages = {148-171},
-	year = {2019},
-	issn = {0166-3615},
-	doi = {https://doi.org/10.1016/j.compind.2019.05.003},
-	url = {https://www.sciencedirect.com/science/article/pii/S0166361518307887},
-	author = {Lan Yang and Kathryn Cormican and Ming Yu},
-	keywords = {systems engineering, ontology, state of the art, systematic literature review},
-}
+Lan Yang and Kathryn Cormican and Ming Yu. (2019). Ontology-based systems engineering: A state-of-the-art review. Computers in Industry. 111, pages 148-171. Available at https://www.sciencedirect.com/science/article/pii/S0166361518307887.
 
 <a id="1">[21]</a> 
 @article{Tudorache2020OntologyEC,
