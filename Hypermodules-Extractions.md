@@ -2,17 +2,9 @@ Modularity, as a previous step to hyper ontology, can be pursued as an alternati
 
 In addition to mappings between concepts that are considered equivalent, which is the foundation of hyper ontological networks, we argue that the identification and consideration of subsumption relations   between equivalent concepts in this hyper ontology will allow us to identify _hyper modules_. 
 
-We define Hyper modules as identified sets of concepts that constitute commonalities in a network of ontologies. According to Fig. \ref{figure4-14}, given a network of ontologies $O_{1}$, $O_{2}$, $O_{n}$, a hyper module is bounded by mapped  root concepts ($C_{r}$) and a set of mapped leaf concepts ($C_{1}$), which are connected by subsumption arcs, providing a path from root to leaf concepts. Then the  concepts involved in such hyper modules are those with  mappings  ($m_{1}$, $m_{2}$, $m_{3}$, $m_{n}$) and the quality of such modules is given by the number of mapped concepts and the distance ($d_{i,j}$) that separates root and leaf concepts. This quality level can be understood as the more hyper mapped concepts we find in an hyper module, the more ontological related is this section (hyper module) of these ontologies.
+We define Hyper modules as identified sets of concepts that constitute commonalities in a network of ontologies. According to Fig. [Hypermodule Structure](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/hypermodule_structure.jpg), given a network of ontologies $O_{1}$, $O_{2}$, $O_{n}$, a hyper module is bounded by mapped  root concepts ($C_{r}$) and a set of mapped leaf concepts ($C_{1}$), which are connected by subsumption arcs, providing a path from root to leaf concepts. Then the  concepts involved in such hyper modules are those with  mappings  ($m_{1}$, $m_{2}$, $m_{3}$, $m_{n}$) and the quality of such modules is given by the number of mapped concepts and the distance ($d_{i,j}$) that separates root and leaf concepts. This quality level can be understood as the more hyper mapped concepts we find in an hyper module, the more ontological related is this section (hyper module) of these ontologies.
 
-
-
-\begin{figure}
-	\begin{center}
-		\includegraphics[scale=0.4]{figure-chapterIV/fig4-14}\\
-		\caption{Hypermodule Structure}
-		\label{figure4-14}
-	\end{center}
-\end{figure}
+![https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/hypermodule_structure.jpg](Hypermodule Structure)
 
 
 
