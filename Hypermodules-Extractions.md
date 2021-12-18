@@ -20,16 +20,13 @@ Given that in the previous paragraphs we defined the required terminology, below
 Because our intend was to confirm the existence of an **ULO**. Consequently, below we describe **Algorithm 2** to get our hyper modules, if any. 
 
 
-
-* The first step of Procedure \texttt{ComputeHyperModule} of Algorithm  \ref{algorithm2}, consists of processing \texttt{Hypermatching\_record} to generate hyper modules. First we have to detect \texttt{mono\_modules}. These are individual concepts that are hyper mapped, but they are not connected to any leaf concepts by means of subsumption arcs. If we find some of these, we store them in a \texttt{mono\_module\_record}, which maintains these concepts and a reference to their mappings. 
+* The first step of Procedure **ComputeHyperModule** of Algorithm 2, consists of processing _Hypermatching_record_ to generate hyper modules. First we have to detect _mono_modules_. These are individual concepts that are hyper mapped, but they are not connected to any leaf concepts by means of subsumption arcs. If we find some of these, we store them in a _mono_module_record_, which maintains these concepts and a reference to their mappings. 
 	
-* Else, the hyper mapped evaluated concept must be connected to some leaf concepts, then the reference is instead stored in the \texttt{multi\_module\_record}.  
+* Else, the hyper mapped evaluated concept must be connected to some leaf concepts, then the reference is instead stored in the _multi_module_record_.  
 	
-* Afterwards, bounds are set for these modules, by identifying \texttt{hyper\_root} and \texttt{hyper\_leaf} concepts.
+* Afterwards, bounds are set for these modules, by identifying _hyper_root_ and _hyper_leaf_ concepts.
 	
-* With this information it is possible to group sets of concepts which are bounded by upper bounds and lower bounds. This is executed by the \texttt{set}   \texttt{\_hyper} \texttt{module} procedure, which consequently generates hyper modules as required.
-
-
+* With this information it is possible to group sets of concepts which are bounded by upper bounds and lower bounds. This is executed by the _set_hyper_module_ procedure, which consequently generates hyper modules as required.
 
 
 \begin{algorithm}[H]
