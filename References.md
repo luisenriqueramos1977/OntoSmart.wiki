@@ -128,25 +128,8 @@ Lastra, Jose L. Martinez and Delamer, Ivan M. (2009). Ontologies for Production 
 W3C. (2005). Product Modelling using Semantic Web Technologies. Available at https://goo.gl/mn6RPG.
 
 <a id="1">[36]</a>
-@InProceedings{Bellahsene_2017,
-	author="Bellahsene, Zohra
-	and Emonet, Vincent
-	and Ngo, Duyhoa
-	and Todorov, Konstantin",
-	editor="Blomqvist, Eva
-	and Hose, Katja
-	and Paulheim, Heiko
-	and {\L}awrynowicz, Agnieszka
-	and Ciravegna, Fabio
-	and Hartig, Olaf",
-	title="YAM++ Online: A Web Platform for Ontology and Thesaurus Matching and Mapping Validation",
-	booktitle="The Semantic Web: ESWC 2017 Satellite Events",
-	year="2017",
-	publisher="Springer International Publishing",
-	address="Cham",
-	pages="137--142",
-	isbn="978-3-319-70407-4"
-}
+Bellahsene, Zohra and Emonet, Vincent and Ngo, Duyhoa and Todorov, Konstantin. (2017). YAM++ Online: A Web Platform for Ontology and Thesaurus Matching and Mapping Validation. The Semantic Web: ESWC 2017 Satellite Events. Springer International Publishing.
+
 
 <a id="1">[37]</a>
 @article{oliver_kutz_chinese_2010,
