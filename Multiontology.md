@@ -1,10 +1,7 @@
 Here, the current task consists of mapping all ontologies against each other so that we can obtain ontological commitments among them.  The resulting mappings per pair of ontologies will be recorded and will be maintained as a hyper-ontological structure over modules, if any (outcome 5). The number of mapping sets grows according to the result of applying equation \ref{eq.3.1} \cite{una_int_prob} to the number of ontologies. Where $n$ corresponds to the number of ontologies to be mapped. For instance, in the case that we have 10 ontologies, we should carry out 45 pairings for analysis:
 
 
-\begin{equation}\label{eq.3.1}
-	\frac{n!}{(n-2)!×2!}
-\end{equation}
-
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{n!}{(n-2)!2!}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{n!}{(n-2)!2!}" title="\frac{n!}{(n-2)!2!}" /></a>
 
 
 We can synthesize the result of this mapping among a set of ontologies as depicted in Fig. \ref{figure3-2}. There, we show three possible outputs of this task. \textbf{Model 1}, corresponds to a main ontology or subsumer (big blue oval) combined with a larger set of smaller ontologies (small blue ovals). Such an ontological pattern  includes a unique subsumer ontology, with a set of  terms that can be used as a connector with the terms of another subsumable ontology.  This model could be related to the \gls{ulo} approach, however we must confirm such ontology is accepted as \gls{ulo}. In this case, such a pattern differs from the definition of \textit{upper ontology} in the sense that the resulting upper ontology of \textbf{Model 1} is \textit{upper} to the given network of ontology, consequently the upper ontology of \textbf{Model 1} is not necessarily a generalization. We will refer to this pattern as an ontological specialization   into the target domain -- in other words an ontological specialization occurs when, in a network of ontologies, there are two or more ontologies linked by means of an upper ontology of the same network.  
