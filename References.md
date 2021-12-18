@@ -1,51 +1,47 @@
 
-
-<a id="1">[1]</a>
 ### [1] 
 Martin, Patrick and D'Acunto, Alain. (2003). Design of a production system: an application of integration product-process. International Journal of Computer Integrated Manufacturing, 16,(7), 509. Available at http://www.informaworld.com/10.1080/0951192031000115831.
 
-
-<a id="1">[2]</a> 
 ### [2]
 Keil, Jan Martin and Schindler, Sirko. (2018). 	Comparison and evaluation of ontologies for units of measurement. Semantic Web Journal, 10.
 
 
-<a id="1">[3]</a> 
+### [3]
 Codescu, Mihai and Mossakowski, Till and Kutz, Oliver. (2014). A Categorical Approach to Ontology Alignment. Proceedings of the 9th International Conference on Ontology Matching, 1317, Pages 1–12.
 
 
-<a id="1">[4]</a> 
+### [4]
 Ramos, Luis. (2012). Hetereogeneous Logics for Semantic Manufacturing. OSEMA 2012 Ontology and Semantic Web for Manufacturing, 886. CEUR.
 	Available at http://ceur-ws.org/Vol-886/.
 
 
-<a id="1">[5]</a> 
+### [5]
 Belay, Alemu Moges and Helo, Petri and Kasie, Fentahun Moges. (2011). Concurrent Engineering Yesterday, Today and Tomorrow. Improving Complex Systems Today. Springer London. 
 
 
-<a id="1">[6]</a> 
+### [6]
 Alexandre Thibault, Ali Siadat, Mohsen Sadeghi, Régis Bigot, Patrick Martin. (2012). Knowledge formalization for product–process integration applied to forging domain. The International Journal of Advanced Manufacturing Technology, 44, pages 1116–1132.
 
 
-<a id="1">[7]</a> 
+### [7]
 Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Review of Analytical Models. Management Science, 32(7), pages 890--905.
 
 
-<a id="1">[8]</a> 
+### [8]
         Onitsuka, Hiroshi and Eguchi, Kaoru and Miura, Naoaki and Matsumura, Hiroatsu. (1995). Productivity evaluation method and design for manufacturability. JSAE Review, 16(4), pages 375--381.
 
-<a id="1">[9]</a> 
+### [9]
         ElMaraghy, Hoda A. (2006). Flexible and reconfigurable manufacturing systems paradigms. International Journal of Flexible Manufacturing Systems. 17(4), pages 261--276. Available at goo.gl/YJCLoS.
 
-<a id="1">[10]</a> 
+### [10] 
         Abdul Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane. (2006). An Ontology-based Approach for Procedural CAD Models Data Exchange. Proceeding of the 2006 conference on Leading the Web in Concurrent Engineering: Next Generation Concurrent Engineering. IOS Press.
 
 
-<a id="1">[11]</a> 
+### [11] 
         Li, Xun and Yoo, Sang Bong. (2011). Integrity validation in semantic engineering design environment. 62(3), pages 281--291. Computers in Industry}. 
 	
 
-<a id="1">[12]</a> 
+### [12]
         Dartigues, Christel and Ghodous, Parisa and Gruninger, Michael and Pallez, Denis and Sriram, Ram. (2007). CAD/CAPP Integration using Feature Ontology. 15(2), pages 237 --249. Concurrent Engineering.
 
 
