@@ -80,19 +80,8 @@ Tania Tudorache. (2020). Ontology engineering: Current state, challenges, and fu
 
 
 <a id="1">[22]</a> 
-@article{suarez-figueroa_neon_2015,
-	title = {The {NeOn} {Methodology} framework: {A} scenario-based methodology for ontology development},
-	volume = {10},
-	issn = {18758533, 15705838},
-	shorttitle = {The {NeOn} {Methodology} framework},
-	number = {2},
-	urldate = {2015-10-15},
-	journal = {Applied Ontology},
-	author = {Suarez-Figueroa, Mari Carmen and Gomez-Perez, Asuncion and Fernandez-Lopez, Mariano},
-	month = sep,
-	year = {2015},
-	pages = {107--145}
-}
+        Suarez-Figueroa, Mari Carmen and Gomez-Perez, Asuncion and Fernandez-Lopez, Mariano. (2015). The NeOn Methodology framework: A scenario-based methodology for ontology development. 10(2), pages 107--145.	
+
 
 <a id="1">[23]</a> 
 @misc{mosskowski_hets,
