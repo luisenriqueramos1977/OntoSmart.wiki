@@ -59,20 +59,8 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
 Tsinarakis, G.J. and Tsinaraki, C.J. (2013). OntoMoPS: A modular production system description ontology. 21st Mediterranean Conference on Control Automation (MED). 
 
 <a id="1">[16]</a> 
-@article{kjellberg_machine_2009,
-	title = {The machine tool model--{A} core part of the digital factory},
-	volume = {58},
-	issn = {0007-8506},
-	note = {Available at \url{http://www.sciencedirect.com/science/article/B8CXH-4W1SGP9-G/2/725ddad6ba71adb44a955ff46acd9124}},
-	doi = {10.1016/j.cirp.2009.03.035},
-	number = {1},
-	urldate = {2010-08-20},
-	journal = {CIRP Annals - Manufacturing Technology},
-	author = {Kjellberg, T. and von Euler-Chelpin, A. and Hedlind, M. and Lundgren, M. and Sivard, G. and Chen, D.},
-	year = {2009},
-	keywords = {Machine tool, Model, Ontology},
-	pages = {425--428}
-}
+Kjellberg, T. and von Euler-Chelpin, A. and Hedlind, M. and Lundgren, M. and Sivard, G. and Chen, D. (2009). The machine tool model--A core part of the digital factory. 58(1), pages 425--428. CIRP Annals - Manufacturing Technology. Available at http://www.sciencedirect.com/science/article/B8CXH-4W1SGP9-G/2/725ddad6ba71adb44a955ff46acd9124.
+
 
 
 <a id="1">[17]</a> 
