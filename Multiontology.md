@@ -17,15 +17,12 @@ The resulting ontology should have a size that keeps it manageable, and should n
 At this point we should have one of the following options available: 
 
 
-\begin{enumerate}
-	\item One ontology, if we have developed one from scratch, 
-	\item One ontology developed from a group of ontologies, 
-	\item A set of linked (or to be linked) ontologies for reuse, or
-	\item a group of ontology modules.  
-\end{enumerate}
+1. One ontology, if we have developed one from scratch, 
+2. One ontology developed from a group of ontologies, 
+3. A set of linked (or to be linked) ontologies for reuse, or
+4. a group of ontology modules.  
 
-
-In the next Building Block description, we will describe the Modularity Building block, and present a proposal work flow.
+In the next Building Block description, we will describe the Modularity Building block, and present a proposal workflow.
 
 
 
