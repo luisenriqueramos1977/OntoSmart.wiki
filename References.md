@@ -48,13 +48,7 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
 
 
 <a id="1">[13]</a> 
-@inproceedings{semere_daniel_machining_2007,
-	address = {Goeteborg, Sweden},
-	title = {Machining {Ontology} and {Knowledge} {Modelling}},
-	
-	author = {Semere, Daniel and Saqib, Dilshad and Lindberg Bengt},
-	year = {2007}
-}
+        Semere, Daniel and Saqib, Dilshad and Lindberg Bengt. (2007). Machining Ontology and Knowledge Modelling.
 
 <a id="1">[14]</a> 
 	Lee, Yang W. and Strong, Diane M. and Kahn, Beverly K. and Wang, Richard Y. (2002). AIMQ: A Methodology for Information Quality Assessment.
