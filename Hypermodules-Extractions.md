@@ -20,15 +20,15 @@ Given that in the previous paragraphs we defined the required terminology, below
 Because our intend was to confirm the existence of an **ULO**. Consequently, below we describe **Algorithm 2** to get our hyper modules, if any. 
 
 
-\begin{itemize}
-	\item The first step of Procedure \texttt{ComputeHyperModule} of Algorithm  \ref{algorithm2}, consists of processing \texttt{Hypermatching\_record} to generate hyper modules. First we have to detect \texttt{mono\_modules}. These are individual concepts that are hyper mapped, but they are not connected to any leaf concepts by means of subsumption arcs. If we find some of these, we store them in a \texttt{mono\_module\_record}, which maintains these concepts and a reference to their mappings. 
+
+* The first step of Procedure \texttt{ComputeHyperModule} of Algorithm  \ref{algorithm2}, consists of processing \texttt{Hypermatching\_record} to generate hyper modules. First we have to detect \texttt{mono\_modules}. These are individual concepts that are hyper mapped, but they are not connected to any leaf concepts by means of subsumption arcs. If we find some of these, we store them in a \texttt{mono\_module\_record}, which maintains these concepts and a reference to their mappings. 
 	
-	\item Else, the hyper mapped evaluated concept must be connected to some leaf concepts, then the reference is instead stored in the \texttt{multi\_module\_record}.  
+* Else, the hyper mapped evaluated concept must be connected to some leaf concepts, then the reference is instead stored in the \texttt{multi\_module\_record}.  
 	
-	\item Afterwards, bounds are set for these modules, by identifying \texttt{hyper\_root} and \texttt{hyper\_leaf} concepts.
+* Afterwards, bounds are set for these modules, by identifying \texttt{hyper\_root} and \texttt{hyper\_leaf} concepts.
 	
-	\item  With this information it is possible to group sets of concepts which are bounded by upper bounds and lower bounds. This is executed by the \texttt{set}   \texttt{\_hyper} \texttt{module} procedure, which consequently generates hyper modules as required.
-\end{itemize}
+* With this information it is possible to group sets of concepts which are bounded by upper bounds and lower bounds. This is executed by the \texttt{set}   \texttt{\_hyper} \texttt{module} procedure, which consequently generates hyper modules as required.
+
 
 
 
