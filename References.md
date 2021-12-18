@@ -162,7 +162,7 @@ Luttich, Klaus. (2004). Specification of Ontologies in CASL. Formal Ontology in 
 	G&oacute;mez-P&eacute;rez, Asunci&oacute;n and Fern&aacute;ndez-L&oacute;pez, Mariano and Corcho, Oscar. (2007).
 	Ontological Engineering: With Examples from the Areas of Knowledge Management, e-Commerce and the Semantic Web. (Advanced Information and Knowledge Processing). Springer-Verlag. Berlin, Heidelberg.
 
-<a id="1">[45]</a>
+
 ### [45]
 Gruber, Thomas R. and Olsen, Gregory R. (1994). An Ontology for Engineering Mathematics.
 	KR'94: Proceedings of the Fourth International Conference on Principles of Knowledge Representation and Reasoning,
