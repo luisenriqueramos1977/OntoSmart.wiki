@@ -139,16 +139,8 @@ Borgo, Stefano and Leitao, Paulo. (2004). The role of foundational ontologies in
 
 
 <a id="1">[39]</a>
-@inproceedings{lemaignan_mason:_2006,
-	title = {{MASON}: {A} {Proposal} {For} {An} {Ontology} {Of} {Manufacturing} {Domain}},
-	shorttitle = {{MASON}},
-	
-	urldate = {2010-08-20},
-	booktitle = {Distributed {Intelligent} {Systems}: {Collective} {Intelligence} and {Its} {Applications}, 2006. {DIS} 2006. {IEEE} {Workshop} on},
-	author = {Lemaignan, S. and Siadat, A. and Dantan, J.-Y. and Semenenko, A.},
-	year = {2006},
-	pages = {195--200}
-}
+Lemaignan, S. and Siadat, A. and Dantan, J.-Y. and Semenenko, A. (2006). MASON: A Proposal For An Ontology Of Manufacturing Domain. Distributed Intelligent Systems Collective Intelligence and Its Applications DIS 2006. IEEE Workshop on.
+
 
 <a id="1">[40]</a>
 @inproceedings{abdul-ghafour_common_2007,
