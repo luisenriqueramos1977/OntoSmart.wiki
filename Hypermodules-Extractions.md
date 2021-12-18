@@ -66,14 +66,12 @@ Procedure CleanHyperMatchingRecord(H_r)
 
 ### algorithm2
 ```
-	\caption{Pseudo Code for Compute Hyper Module}\label{algorithm2} 
-		
-		\Procedure{ComputeHyperModule}{$H_{r}$}
-		
-		\For{$r \gets 0$ to $n$}
-		\State $GetMatchingConcept\{C_{1},C_{2}\}$
-		\State $Hypersubsummed = GetSubsummedwithHyperMapping\{C_{1},C_{2}\}$
-		\State $Hypersubsummer = GetSubsummerwithHyperMapping\{C_{1},C_{2}\}$
+Pseudo Code for Compute Hyper Module
+Procedure ComputeHyperModule(H_r)
+     For r gets 0 to n
+          GetMatchingConcept(C_1,C_2)
+	  Hypersubsummed = GetSubsummedwithHyperMapping(C_1,C_2)
+          Hypersubsummer = GetSubsummerwithHyperMapping(C_1,C_2
 		\If{$Hypersubsummed$ \textbf{AND} $Hypersubsummer = 0$}
 		\State $MonoModuleRecord\{C_{1},C_{2},H_{r}\}$
 		\Else
