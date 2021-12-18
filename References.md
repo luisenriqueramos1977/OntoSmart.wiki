@@ -147,16 +147,8 @@ Abdul-Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane. 
 
 
 <a id="1">[41]</a>
-@article{chungoora_towards_2010,
-	title = {Towards expressive ontology-based approaches to manufacturing knowledge representation and sharing},
-	volume = {23},
-	issn = {0951-192X},
-	number = {12},
-	urldate = {2012-05-08},
-	journal = {International Journal of Computer Integrated Manufacturing},
-	author = {Chungoora, Nitishal and Canciglieri,Jr., Osiris and Young, R. I. M.},
-	year = {2010}
-}
+Chungoora, Nitishal and Canciglieri,Jr., Osiris and Young, R. I. M. (2012). Towards expressive ontology-based approaches to manufacturing knowledge representation and sharing. (2010). International Journal of Computer Integrated Manufacturing. 23(12).
+
 
 <a id="1">[42]</a>
 @article{codescu2017,
