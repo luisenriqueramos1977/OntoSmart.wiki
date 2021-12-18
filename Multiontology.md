@@ -3,7 +3,7 @@
 Here, the current task consists of mapping all ontologies against each other so that we can obtain ontological commitments among them.  The resulting mappings per pair of ontologies will be recorded and will be maintained as a hyper-ontological structure over modules, if any (outcome 5). The number of mapping sets grows according to the result of applying Equation \ref{eq.3.1} \cite{una_int_prob} to the number of ontologies. Where $n$ corresponds to the number of ontologies to be mapped. For instance, in the case that we have 10 ontologies, we should carry out 45 pairings for analysis:
 
 ```math
-\frac{n!}{(n-2)!2!}
+{n!}{(n-2)!2!}
 ```
 
 
