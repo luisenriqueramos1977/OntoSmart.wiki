@@ -96,18 +96,7 @@ Joaqu&iacute;n Ortega and Mairo Schebor. (1993). Introducci&oacute;n a la Probab
 
 
 <a id="1">[26]</a> 
-@incollection{daquin_modular_2009,
-	address = {Berlin, Heidelberg},
-	title = {Modular {Ontologies}},
-	isbn = {978-3-642-01906-7},
-	note = {Available at \url{http://dx.doi.org/10.1007/978-3-642-01907-4_4}},
-	urldate = {2012-11-23},
-	publisher = {Springer-Verlag},
-	author = {D'Aquin, Mathieu and Schlicht, Anne and Stuckenschmidt, Heiner and Sabou, Marta},
-	editor = {Stuckenschmidt, Heiner and Parent, Christine and Spaccapietra, Stefano},
-	year = {2009},
-	pages = {67--89}
-}
+D'Aquin, Mathieu and Schlicht, Anne and Stuckenschmidt, Heiner and Sabou, Marta. (2009). Modular Ontologies. Springer-Verlag. Available at http://dx.doi.org/10.1007/978-3-642-01907-4_4.
 
 <a id="1">[27]</a> 
 @inproceedings{gangemi_modelling_2006,
