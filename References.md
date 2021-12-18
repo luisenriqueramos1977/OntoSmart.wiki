@@ -102,19 +102,7 @@ D'Aquin, Mathieu and Schlicht, Anne and Stuckenschmidt, Heiner and Sabou, Marta.
 Gangemi, Aldo and Catenacci, Carola and Ciaramita, Massimiliano and Lehmann, Jos. (2006). Modelling ontology evaluation and validation. Proceedings of the 3rd European Semantic Web Conference (ESWC 2006). Springer.
 
 <a id="1">[28]</a> 
-@article{manouselis_exploring_2010,
-	title = {Exploring ontology metrics in the biomedical domain},
-	volume = {1},
-	issn = {1877-0509},
-	number = {1},
-	urldate = {2012-08-16},
-	journal = {Procedia Computer Science},
-	author = {Manouselis, N. and Sicilia, M.A. and Rodriguez, D.},
-	month = may,
-	year = {2010},
-	keywords = {Ontology metrics, owl},
-	pages = {2319--2328}
-}
+Manouselis, N. and Sicilia, M.A. and Rodriguez, D. (2010). Exploring ontology metrics in the biomedical domain. 1(1), pages 2319--2328. Procedia Computer Science.
 
 <a id="1">[29]</a> 
 @inproceedings{randelli_introducing_2010,
