@@ -155,8 +155,7 @@ Codescu, Mihai and Mossakowski, Till and Kutz, Oliver. (2017). A Categorical App
 Luttich, Klaus. (2004). Specification of Ontologies in CASL. Formal Ontology in Information Systems  Proceedings of the Third International Conference (FOIS-2004). Frontiers in Artificial Intelligence and Applications. 114. IOS Press. 
 
 ### [44]
-	G&oacute;mez-P&eacute;rez, Asunci&oacute;n and Fern&aacute;ndez-L&oacute;pez, Mariano and Corcho, Oscar. (2007).
-	Ontological Engineering: With Examples from the Areas of Knowledge Management, e-Commerce and the Semantic Web. (Advanced Information and Knowledge Processing). Springer-Verlag. Berlin, Heidelberg.
+G&oacute;mez-P&eacute;rez, Asunci&oacute;n and Fern&aacute;ndez-L&oacute;pez, Mariano and Corcho, Oscar. (2007). Ontological Engineering: With Examples from the Areas of Knowledge Management, e-Commerce and the Semantic Web. (Advanced Information and Knowledge Processing). Springer-Verlag. Berlin, Heidelberg.
 
 
 ### [45]
