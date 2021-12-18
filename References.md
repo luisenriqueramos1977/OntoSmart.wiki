@@ -33,20 +33,7 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
         Onitsuka, Hiroshi and Eguchi, Kaoru and Miura, Naoaki and Matsumura, Hiroatsu. (1995). Productivity evaluation method and design for manufacturability. JSAE Review, 16(4), pages 375--381.
 
 <a id="1">[9]</a> 
-@article{elmaraghy_flexible_2006,
-	title = {Flexible and reconfigurable manufacturing systems paradigms},
-	volume = {17},
-	issn = {0920-6299, 1572-9370},
-	note = {Available at \url{goo.gl/YJCLoS}},
-	doi = {10.1007/s10696-006-9028-7},
-	number = {4},
-	urldate = {2012-02-21},
-	journal = {International Journal of Flexible Manufacturing Systems},
-	author = {ElMaraghy, Hoda A.},
-	month = oct,
-	year = {2006},
-	pages = {261--276}
-}
+        ElMaraghy, Hoda A. (2006). Flexible and reconfigurable manufacturing systems paradigms. International Journal of Flexible Manufacturing Systems. 17(4), pages 261--276. Available at goo.gl/YJCLoS.
 
 <a id="1">[10]</a> 
 @inproceedings{abdul_ghafour_ontology-based_2006,
