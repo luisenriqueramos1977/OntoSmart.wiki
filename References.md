@@ -132,12 +132,7 @@ Bellahsene, Zohra and Emonet, Vincent and Ngo, Duyhoa and Todorov, Konstantin. (
 
 
 <a id="1">[37]</a>
-@article{oliver_kutz_chinese_2010,
-	title = {Chinese whispers and connected alignments.},
-	author = {Kutz, Oliver and Immanuel Normann},
-	note = {Available at: \url{ceur-ws.org/Vol-689/om2010_Tpaper3.pdf}},
-	year = {2010}
-}
+Kutz, Oliver and Immanuel Normann. (2010). Chinese whispers and connected alignments. Available at ceur-ws.org/Vol-689/om2010_Tpaper3.pdf.
 
 <a id="1">[38]</a>
 @article{borgo_role_2004,
