@@ -43,24 +43,24 @@ Procedure Matching(a,b) Comment{Matching every pair of ontologies in repository}
 		C_1=ExtractConceptFrom(O_1)
 		C_2=ExtractConceptFrom(O_2) 
 		mt=matching(C_1,C_2) Comment{Evaluates if matching is true} 
-		\If{$mt$}
-		\State $CreateHyperMatchingRecord H_{r}$
-		\State $StoreinHyperMatchingRecord \{C_{1},C_{2},H_{r}\}$
-		\EndIf
-		\EndProcedure \Comment{End of Matching}
+		If(mt)
+		     CreateHyperMatchingRecord H_r
+		     StoreinHyperMatchingRecord(C_1,C_2,H_r)
+		EndIf
+		EndProcedure Comment{End of Matching}
 		
-		\Procedure{CleanHyperMatchingRecord}{$H_{r}$} 
-		\For{$r \gets 0$ to $n$} 
-		\State $ExpertValidate\{H_{r}\}$
-		\If{$ExpertValidate\{H_{r}\} = FALSE$}
-		\State $DeleteHyperMatchingRecord$ $H_{r}$
-		\Else
-		\State $r=r+1$
-		\State $Continue$      
-		\EndIf
-		\EndFor
-		\EndProcedure \Comment{End of CleanHyperMatchingRecord}
-		\State $Hypersubsummed = GetSubsummedwithHypermapping\{C_{1},C_{2}\}$
+Procedure CleanHyperMatchingRecord(H_r) 
+     For r gets 0 to n 
+          ExpertValidate(H_r)
+		If ExpertValidate(H_r) = FALSE
+		     DeleteHyperMatchingRecord(H_r)
+		Else
+		     r=r+1
+		    Continue      
+		EndIf
+		EndFor
+		EndProcedure Comment{End of CleanHyperMatchingRecord}
+		Hypersubsummed = GetSubsummedwithHypermapping(C_1,C_2)
 ```	
 
 
