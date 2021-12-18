@@ -8,7 +8,7 @@ We define Hyper modules as identified sets of concepts that constitute commonali
 
 
 
-Given that in the previous paragraphs we defined the required terminology, below, with Algorithm \ref{algorithm1} and Algorithm \ref{algorithm2}, we describe the recommended procedure to generate our hyper modules: 
+Given that in the previous paragraphs we defined the required terminology, below, with **Algorithm 1** and **Algorithm 2**, we describe the recommended procedure to generate our hyper modules: 
 
 
 \begin{itemize}
