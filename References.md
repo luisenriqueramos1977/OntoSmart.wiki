@@ -40,18 +40,8 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
 
 
 <a id="1">[11]</a> 
-@article{li_integrity_2011,
-	title = {Integrity validation in semantic engineering design environment},
-	volume = {62},
-	issn = {0166-3615},
-	number = {3},
-	urldate = {2011-05-10},
-	journal = {Computers in Industry},
-	author = {Li, Xun and Yoo, Sang Bong},
-	year = {2011},
-	keywords = {collaborative design environment, Database trigger, Design rule, Integrity validation, Ontology, semantic Web},
-	pages = {281--291}
-}
+        Li, Xun and Yoo, Sang Bong. (2011). Integrity validation in semantic engineering design environment. 62(3), pages 281--291. Computers in Industry}. 
+	
 
 <a id="1">[12]</a> 
 @article{dartigues_cad/capp_2007,
