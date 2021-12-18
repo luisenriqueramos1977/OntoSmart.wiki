@@ -64,18 +64,7 @@ Kjellberg, T. and von Euler-Chelpin, A. and Hedlind, M. and Lundgren, M. and Siv
 
 
 <a id="1">[17]</a> 
-@article{vegetti_pronto:_2011,
-	title = {PRONTO: An ontology for comprehensive and consistent representation of product information},
-	volume = {24},
-	issn = {0952-1976},
-	number = {8},
-	urldate = {2011-11-08},
-	journal = {Engineering Applications of Artificial Intelligence},
-	author = {Vegetti, Marcela and Leone, Horacio and Henning, Gabriela},
-	year = {2011},
-	pages = {1305--1327}
-}
-
+        Vegetti, Marcela and Leone, Horacio and Henning, Gabriela. (2011). PRONTO: An ontology for comprehensive and consistent representation of product information. 24(8), pages 1305--1327. Engineering Applications of Artificial Intelligence.
 
 <a id="1">[18]</a> 
 @book{chungoora_ontology_2008,
