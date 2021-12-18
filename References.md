@@ -121,17 +121,7 @@ Hepp, Martin. (2013). References GoodRelations Wiki. Available at http://wiki.go
 Radhakrishnan, Raj and Amsalu, Araya and Kamran, Mehran and Nnaji, B. O. (1996). Design rule checker for sheet metal components using medial axis transformation and geometric reasoning}. 15(3). Journal of Manufacturing Systems.
 
 <a id="1">[34]</a>
-@incollection{lastra_ontologies_2009,
-	title = {Ontologies for {Production} {Automation}},
-	isbn = {978-3-540-89783-5},
-	note = {Available at \url{http://portal.acm.org/citation.cfm?id=1505694}},
-	urldate = {2010-08-18},
-	booktitle = {Advances in {Web} {Semantics} {I}: {Ontologies}, {Web} {Services} and {Applied} {Semantic} {Web}},
-	publisher = {Springer-Verlag},
-	author = {Lastra, Jose L. Martinez and Delamer, Ivan M.},
-	year = {2009},
-	pages = {276--289},
-}
+Lastra, Jose L. Martinez and Delamer, Ivan M. (2009). Ontologies for Production Automation. Advances in Web Semantics I: Ontologies, Web Services and Applied Semantic Web. Available at http://portal.acm.org/citation.cfm?id=1505694.
 
 
 <a id="1">[35]</a>
