@@ -92,13 +92,7 @@ CoRR.
 
 
 <a id="1">[25]</a> 
-@book{una_int_prob,
-	title = {Introducci{\'o}n a la Probabilidad},
-	isbn = {980-236-192-3},
-	publisher = {Universidad Nacional Abierta},
-	author = {Joaqu{\'i}n Ortega and Mairo Schebor},
-	year = {1993}
-}
+Joaqu&iacute;n Ortega and Mairo Schebor. (1993). Introducci&oacute;n a la Probabilidad. Universidad Nacional Abierta. Caracas, Venezuela. 
 
 
 <a id="1">[26]</a> 
