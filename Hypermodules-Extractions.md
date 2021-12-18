@@ -32,8 +32,8 @@ Because our intend was to confirm the existence of an **ULO**. Consequently, bel
 ### algorithm1
 ```
 Pseudo Code for Hyper-Modularization
-Procedure{Preprocessing}{$O_{1},O_{2}$}\Comment{Preprocessing Repository} 
-		\ForAll{$O_{1}\not=O_{2}$} 
+Procedure Preprocessing(O_1,O_2) Comment{Preprocessing Repository} 
+		ForAll  O_1 not = O_2 
 		\State MATCHING\{$O_{1},O_{2}$\}
 		\EndFor
 		\EndProcedure \Comment{End of preprocessing}
