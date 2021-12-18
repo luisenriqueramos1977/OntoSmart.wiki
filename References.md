@@ -151,16 +151,7 @@ Chungoora, Nitishal and Canciglieri,Jr., Osiris and Young, R. I. M. (2012). Towa
 
 
 <a id="1">[42]</a>
-@article{codescu2017,
-	author = {Codescu, Mihai and Mossakowski, Till and Kutz, Oliver},
-	year = {2017},
-	month = {11},
-	pages = {},
-	title = {A Categorical Approach to Networks of Aligned Ontologies},
-	volume = {6},
-	journal = {Journal on Data Semantics},
-	doi = {10.1007/s13740-017-0080-0}
-}
+Codescu, Mihai and Mossakowski, Till and Kutz, Oliver. (2017). A Categorical Approach to Networks of Aligned Ontologies. Journal on Data Semantics. 6. doi 10.1007/s13740-017-0080-0.
 
 <a id="1">[43]</a>
 @inproceedings{luttich_specification_2004,
