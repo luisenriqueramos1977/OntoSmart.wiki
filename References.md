@@ -154,15 +154,7 @@ Chungoora, Nitishal and Canciglieri,Jr., Osiris and Young, R. I. M. (2012). Towa
 Codescu, Mihai and Mossakowski, Till and Kutz, Oliver. (2017). A Categorical Approach to Networks of Aligned Ontologies. Journal on Data Semantics. 6. doi 10.1007/s13740-017-0080-0.
 
 <a id="1">[43]</a>
-@inproceedings{luttich_specification_2004,
-	title = {Specification of {Ontologies} in {CASL}},
-	
-	booktitle = {Formal {Ontology} in {Information} {Systems} – {Proceedings} of the {Third} {International} {Conference} ({FOIS}-2004), volume 114 of {Frontiers} in {Artificial} {Intelligence} and {Applications}},
-	publisher = {IOS Press},
-	author = {Luttich, Klaus},
-	year = {2004},
-	pages = {140--150}
-}
+Luttich, Klaus. (2004). Specification of Ontologies in CASL. Formal Ontology in Information Systems  Proceedings of the Third International Conference (FOIS-2004). Frontiers in Artificial Intelligence and Applications. 114. IOS Press. 
 
 <a id="1">[44]</a>
 	G&oacute;mez-P&eacute;rez, Asunci&oacute;n and Fern&aacute;ndez-L&oacute;pez, Mariano and Corcho, Oscar. (2007).
