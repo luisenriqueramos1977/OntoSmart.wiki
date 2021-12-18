@@ -4,7 +4,7 @@ In addition to mappings between concepts that are considered equivalent, which i
 
 We define Hyper modules as identified sets of concepts that constitute commonalities in a network of ontologies. According to Fig. [Hypermodule Structure](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/hypermodule_structure.jpg), given a network of ontologies $O_{1}$, $O_{2}$, $O_{n}$, a hyper module is bounded by mapped  root concepts ($C_{r}$) and a set of mapped leaf concepts ($C_{1}$), which are connected by subsumption arcs, providing a path from root to leaf concepts. Then the  concepts involved in such hyper modules are those with  mappings  ($m_{1}$, $m_{2}$, $m_{3}$, $m_{n}$) and the quality of such modules is given by the number of mapped concepts and the distance ($d_{i,j}$) that separates root and leaf concepts. This quality level can be understood as the more hyper mapped concepts we find in an hyper module, the more ontological related is this section (hyper module) of these ontologies.
 
-![https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/hypermodule_structure.jpg](Hypermodule Structure)
+![](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/hypermodule_structure.jpg)
 
 
 
