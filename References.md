@@ -36,17 +36,8 @@ Buzacott, J. A. and Yao, David D. (1986). Flexible Manufacturing Systems: A Revi
         ElMaraghy, Hoda A. (2006). Flexible and reconfigurable manufacturing systems paradigms. International Journal of Flexible Manufacturing Systems. 17(4), pages 261--276. Available at goo.gl/YJCLoS.
 
 <a id="1">[10]</a> 
-@inproceedings{abdul_ghafour_ontology-based_2006,
-	address = {Amsterdam, The Netherlands, The Netherlands},
-	title = {An {Ontology}-based {Approach} for {Procedural} {CAD} {Models} {Data} {Exchange}},
-	isbn = {1-58603-651-3},
-	
-	booktitle = {Proceeding of the 2006 conference on {Leading} the {Web} in {Concurrent} {Engineering}: {Next} {Generation} {Concurrent} {Engineering}},
-	publisher = {IOS Press},
-	author = {Abdul Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane},
-	year = {2006},
-	note = {ACM ID: 1566692}
-}
+        Abdul Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane. (2006). An Ontology-based Approach for Procedural CAD Models Data Exchange. Proceeding of the 2006 conference on Leading the Web in Concurrent Engineering: Next Generation Concurrent Engineering. IOS Press.
+
 
 <a id="1">[11]</a> 
 @article{li_integrity_2011,
