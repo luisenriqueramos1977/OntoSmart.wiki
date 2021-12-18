@@ -13,19 +13,18 @@ The possibility of ontology re utilization is for more than saving time in devel
 	
 	As soon as we find ontologies and we accept their quality, we proceed to perform a first check against requirements. This stage relies on the implementation of _CQ_ which the chosen ontology has to answer. Competency reasoning tasks can also be included. This step has to be carried out for any ontology found in previous steps, and considering the availability of query tools for the ontology implementation language. Given that in our previous quality control, we included the _reproducibility_ variable, at this stage such requirements must already be granted. 
 	
-	To apply _CQ_´s in the selected ontologies we followed a process similar to the one proposed by [[24]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#24) for performing automatic questions answering using Semantic Web Technologies. Those specific steps are listed bellow:
+	To apply _CQ´s_ in the selected ontologies we followed a process similar to the one proposed by [[24]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#24) for performing automatic questions answering using Semantic Web Technologies. Those specific steps are listed bellow:
 	
 	
-		1. To identify entities, properties, actions (verbs) and classes in _CQ_. 
+1. To identify entities, properties, actions (verbs) and classes in _CQ_. 
 		
-		2. To identify possible query patterns. 
+2. To identify possible query patterns. 
 		
-		3. To build queries according to patterns.
+3. To build queries according to patterns.
 		
-		4. To apply queries to ontologies. 
+4. To apply queries to ontologies. 
 		
-		5. To tabulate and graph results.
-	
+5. To tabulate and graph results.
 	
 	
 	After following the steps indicated above in the set of preselected ontologies, we can tabulate them in order to assess ontology performance. If we find any ontology which provides answers to all _CQ_, then we can proceed to consider that ontology for use and continue with the evaluation of the system implemented. This scenario would corresponds to a full reusable ontology as define in [Definition 3](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Formal-Definitions#definition-3). Finding partial answers to queries will require the development of ontologies, but finding distributed answers throughout ontologies means that hyper relations may be beneficial, but they have to be found by another procedure. We formalized this scenario in [Definition 4](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Formal-Definitions#definition-4). 
