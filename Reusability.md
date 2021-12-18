@@ -31,12 +31,12 @@ The possibility of ontology re utilization is for more than saving time in devel
 
 From the above described scenario we have the following possible outcomes (patterns): 
 
-1. To find a fully reusable ontology is an ideal situation, \textbf{full reuse}.
-2. To require development from scratch, \textbf{full creation}; 
-3. To develop an ontology using parts of others, \textbf{partial reuse} 
-4. To extract modules in order to reuse ontologies, \textbf{modularity}.
-5. To  define hype-relations along networks of ontologies \textbf{(hyper-ontology)}.
-6. To require heterogeneous logics for modelling our use case, \textbf{heterogeneity}.
+1. To find a fully reusable ontology is an ideal situation, **full reuse**.
+2. To require development from scratch, **full creation**; 
+3. To develop an ontology using parts of others, **partial reuse**.
+4. To extract modules in order to reuse ontologies, **modularity**.
+5. To  define hype-relations along networks of ontologies (**hyper-ontology**).
+6. To require heterogeneous logics for modelling our use case, **heterogeneity**.
 
 
 The application of the first outcome (**full reuse**) indicates that the previous activities were properly performed, and that at proceeding directly to implementation we save resources. The second outcome (**full creation**) could indicate that the previous activities were not properly performed; this last case will be confirmed if in the development process of the new ontology we find references to related ontologies. Such references will force us to return to the previous prematurely terminated activity. The third outcome (**partial reuse**) means we have found previously developed ontologies, but they do not entirely fulfil our requirements, so we will have to generate a new one by using other(s) as input(s) or re-edit the existing ontology in order to make one of them appropriate for the current requirements. Another possibility is to have several ontologies, where each one makes certain contributions to modeling the domain. This outcome is known as (**modularity**). Here we want to remark that modularity is an Ontology Engineering approach initially proposed as a mean for facilitating large ontology reuse. In our case we consider the possibility of finding modules from previously and independently developed ontologies.   
