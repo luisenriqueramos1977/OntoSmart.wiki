@@ -144,17 +144,17 @@ Lemaignan, S. and Siadat, A. and Dantan, J.-Y. and Semenenko, A. (2006). MASON: 
 Abdul-Ghafour, Samer and Ghodous, Parisa and Shariat, Behzad and Perna, Eliane. (2007). A Common Design Features Ontology for Product Data Semantics Interoperability. Proceedings of the IEEE WIC ACM International Conference on Web Intelligence. IEEE Computer Society. Available at https://goo.gl/1tD6ki.
 
 
-<a id="1">[41]</a>
+### [41]
 Chungoora, Nitishal and Canciglieri,Jr., Osiris and Young, R. I. M. (2012). Towards expressive ontology-based approaches to manufacturing knowledge representation and sharing. (2010). International Journal of Computer Integrated Manufacturing. 23(12).
 
 
-<a id="1">[42]</a>
+### [42]
 Codescu, Mihai and Mossakowski, Till and Kutz, Oliver. (2017). A Categorical Approach to Networks of Aligned Ontologies. Journal on Data Semantics. 6. doi 10.1007/s13740-017-0080-0.
 
-<a id="1">[43]</a>
+### [43]
 Luttich, Klaus. (2004). Specification of Ontologies in CASL. Formal Ontology in Information Systems  Proceedings of the Third International Conference (FOIS-2004). Frontiers in Artificial Intelligence and Applications. 114. IOS Press. 
 
-<a id="1">[44]</a>
+### [44]
 	G&oacute;mez-P&eacute;rez, Asunci&oacute;n and Fern&aacute;ndez-L&oacute;pez, Mariano and Corcho, Oscar. (2007).
 	Ontological Engineering: With Examples from the Areas of Knowledge Management, e-Commerce and the Semantic Web. (Advanced Information and Knowledge Processing). Springer-Verlag. Berlin, Heidelberg.
 
