@@ -105,18 +105,8 @@ Gangemi, Aldo and Catenacci, Carola and Ciaramita, Massimiliano and Lehmann, Jos
 Manouselis, N. and Sicilia, M.A. and Rodriguez, D. (2010). Exploring ontology metrics in the biomedical domain. 1(1), pages 2319--2328. Procedia Computer Science.
 
 <a id="1">[29]</a> 
-@inproceedings{randelli_introducing_2010,
-	address = {Amsterdam, The Netherlands, The Netherlands},
-	title = {Introducing {Ontology} {Best} {Practices} and {Design} {Patterns} into {Robotics}: {USAREnv}},
-	isbn = {978-1-60750-543-3},
-	shorttitle = {Introducing {Ontology} {Best} {Practices} and {Design} {Patterns} into {Robotics}},
-	
-	booktitle = {Proceedings of the 2010 {Conference} on {Modular} {Ontologies}: {Proceedings} of the {Fourth} {International} {Workshop} ({WoMO} 2010)},
-	publisher = {IOS Press},
-	author = {Randelli, Gabriele and Nardi, Daniele},
-	year = {2010},
-	pages = {67--80}
-}
+Randelli, Gabriele and Nardi, Daniele. (2010). Introducing Ontology Best Practices and Design Patterns into Robotics: USAREnv. Proceedings of the 2010 Conference on Modular Ontologies: Proceedings of the Fourth International Workshop (WoMO 2010). IOS Press.
+
 
 <a id="1">[30]</a> 
 @article{spiliopoulos_discovery_2010,
