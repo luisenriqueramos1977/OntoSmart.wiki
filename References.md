@@ -77,36 +77,36 @@ Lan Yang and Kathryn Cormican and Ming Yu. (2019). Ontology-based systems engine
 Tania Tudorache. (2020). Ontology engineering: Current state, challenges, and future directions. Semantic Web. 11, pages 125-138.
 
 
-<a id="1">[22]</a> 
-        Suarez-Figueroa, Mari Carmen and Gomez-Perez, Asuncion and Fernandez-Lopez, Mariano. (2015). The NeOn Methodology framework: A scenario-based methodology for ontology development. 10(2), pages 107--145.	
+### [22] 
+Suarez-Figueroa, Mari Carmen and Gomez-Perez, Asuncion and Fernandez-Lopez, Mariano. (2015). The NeOn Methodology framework: A scenario-based methodology for ontology development. 10(2), pages 107--145.	
 
 
-<a id="1">[23]</a> 
+### [23] 
 Mossakowski, Till and Maeder, Christian and Codescu, Mihai. (2012). HETS User Guide. Available at goo.gl/ecSFYx.
 
-<a id="1">[24]</a> 
-	Dennis Diefenbach and Andreas Both and Kamal Deep Singh and Pierre Maret. (2008). Towards a Question Answering System over the Semantic Web.
+### [24] 
+Dennis Diefenbach and Andreas Both and Kamal Deep Singh and Pierre Maret. (2008). Towards a Question Answering System over the Semantic Web.
 CoRR.
 
 
-<a id="1">[25]</a> 
+### [25]
 Joaqu&iacute;n Ortega and Mairo Schebor. (1993). Introducci&oacute;n a la Probabilidad. Universidad Nacional Abierta. Caracas, Venezuela. 
 
 
-<a id="1">[26]</a> 
+### [26] 
 D'Aquin, Mathieu and Schlicht, Anne and Stuckenschmidt, Heiner and Sabou, Marta. (2009). Modular Ontologies. Springer-Verlag. Available at http://dx.doi.org/10.1007/978-3-642-01907-4_4.
 
-<a id="1">[27]</a> 
+### [27] 
 Gangemi, Aldo and Catenacci, Carola and Ciaramita, Massimiliano and Lehmann, Jos. (2006). Modelling ontology evaluation and validation. Proceedings of the 3rd European Semantic Web Conference (ESWC 2006). Springer.
 
-<a id="1">[28]</a> 
+### [28]
 Manouselis, N. and Sicilia, M.A. and Rodriguez, D. (2010). Exploring ontology metrics in the biomedical domain. 1(1), pages 2319--2328. Procedia Computer Science.
 
-<a id="1">[29]</a> 
+### [29]
 Randelli, Gabriele and Nardi, Daniele. (2010). Introducing Ontology Best Practices and Design Patterns into Robotics: USAREnv. Proceedings of the 2010 Conference on Modular Ontologies: Proceedings of the Fourth International Workshop (WoMO 2010). IOS Press.
 
 
-<a id="1">[30]</a> 
+### [30] 
 Spiliopoulos, Vassilis and Vouros, George A. and Karkaletsis, Vangelis. (2010). On the discovery of subsumption relations for the alignment of ontologies. 8. Web Semantics: Science, Services and Agents on the World Wide Web. 
 
 <a id="1">[31]</a>
