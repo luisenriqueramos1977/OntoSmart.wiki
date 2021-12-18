@@ -33,10 +33,10 @@ Because our intend was to confirm the existence of an **ULO**. Consequently, bel
 ```
 Pseudo Code for Hyper-Modularization
 Procedure Preprocessing(O_1,O_2) Comment{Preprocessing Repository} 
-		ForAll  O_1 not = O_2 
-		\State MATCHING\{$O_{1},O_{2}$\}
-		\EndFor
-		\EndProcedure \Comment{End of preprocessing}
+          ForAll  O_1 not = O_2 
+              MATCHING(O_1,O_2)
+	  EndFor
+EndProcedure Comment{End of preprocessing}
 		
 		\Procedure{Matching}{$a,b$}\Comment{Matching every pair of ontologies in repository} 
 		
