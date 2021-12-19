@@ -138,7 +138,7 @@ Where <a href="https://www.codecogs.com/eqnedit.php?latex=N_{C_{hs}\in&space;O_{
 ### Domain Strength
 <a href="https://www.codecogs.com/eqnedit.php?latex=DS&space;=&space;\dfrac{N_{C_{hs}\in&space;O_{h}}}{N_{O_{b}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?DS&space;=&space;\dfrac{N_{C_{hs}\in&space;O_{h}}}{N_{O_{b}}}" title="DS = \dfrac{N_{C_{hs}\in O_{h}}}{N_{O_{b}}}" /></a>
 	
-	Where <a href="https://www.codecogs.com/eqnedit.php?latex=N_{C_{hs}\in&space;O_{h}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{C_{hs}\in&space;O_{h}}" title="N_{C_{hs}\in O_{h}}" /></a> and _N<sub>O<sub>b</sub></sub> were explained for the previous metric. 
+Where <a href="https://www.codecogs.com/eqnedit.php?latex=N_{C_{hs}\in&space;O_{h}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{C_{hs}\in&space;O_{h}}" title="N_{C_{hs}\in O_{h}}" /></a> and _N<sub>O<sub>b</sub></sub> were explained for the previous metric. 
 	
 
 
