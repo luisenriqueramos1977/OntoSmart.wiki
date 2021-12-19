@@ -157,21 +157,18 @@ When applying a measurement procedure _mp_ to obtain a value of the dimension _D
 
 In contrast to the approach of [[27]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#27), which was proposed for the evaluation of individual ontologies, we define several measurement sets. That is a multi-ontology environment from where several modules can be obtained. Those sets were: 
 
+* The set of upper nodes<a href="https://www.codecogs.com/eqnedit.php?latex=C_{u}&space;\in&space;O_{u}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{u}&space;\in&space;O_{u}" title="C_{u} \in O_{u}" /></a>, where upper nodes are those concepts of the upper ontology that are  mapped to <a href="https://www.codecogs.com/eqnedit.php?latex=C_{s}&space;\in&space;O_{s}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{s}&space;\in&space;O_{s}" title="C_{s} \in O_{s}" /></a> in the source ontology and  <a href="https://www.codecogs.com/eqnedit.php?latex=C_{t}&space;\in&space;O_{t}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{t}&space;\in&space;O_{t}" title="C_{t} \in O_{t}" /></a>, in the target ontology.
+	
+* The set of source nodes <a href="https://www.codecogs.com/eqnedit.php?latex=C_{s}&space;\in&space;O_{s}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{s}&space;\in&space;O_{s}" title="C_{s} \in O_{s}" /></a>, where source nodes correspond to those which are  mapped to a set of upper nodes in _O<sub>u</sub>_. 
+	
+* The set of target nodes <a href="https://www.codecogs.com/eqnedit.php?latex=C_{t}&space;\in&space;O_{t}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{t}&space;\in&space;O_{t}" title="C_{t} \in O_{t}" /></a>, where target nodes correspond to those which have positive mappings  to a set of upper nodes of _O<sub>u</sub>_. 
+	
+* The set of deployed nodes <a href="https://www.codecogs.com/eqnedit.php?latex=DEPC_{j&space;\in&space;O{x}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?DEPC_{j&space;\in&space;O{x}}" title="DEPC_{j \in O{x}}" /></a>, connected to the same positive mapped node (concepts) _C<sub>j</sub>_in an ontology _O<sub>x</sub>_, which can be source or target ontology.
+	
+* The set of mappings _MP_ where _MP_ groups sequences of directly mapped concepts from independent ontologies starting in the source concept  <a href="https://www.codecogs.com/eqnedit.php?latex=C_{u}&space;\in&space;O_{u}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{u}&space;\in&space;O_{u}" title="C_{u} \in O_{u}" /></a> and ending in a target concept <a href="https://www.codecogs.com/eqnedit.php?latex=C_{t}&space;\in&space;O_{t}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{t}&space;\in&space;O_{t}" title="C_{t} \in O_{t}" /></a>. 
+	
+* The set of deployment levels (depth) _LD-, where a deployment level is measured from a mapped  concept, either source or target or to the leaf concept. That is, the number of branches that start in the mapped concept and end in the leaf concept. In Fig. \ref{figure4-12} we measure deployment level in _C<sub>t</sub>_ and  _C<sub>s</sub>_,  nor in _C<sub>u</sub>_. 
 
-\begin{itemize}
-	\item 	The set of upper nodes $C_{u} \in  O_{u}$, where upper nodes are those concepts of the upper ontology that are  mapped to $C_{s} \in  O_{s} $ in the source ontology and  $C_{t} \in O_{t} $, in the target ontology.
-	
-	\item 	The set of source nodes $C_{s} \in  O_{s}$, where source nodes correspond to those which are  mapped to a set of upper nodes in $O_{u}$. 
-	
-	\item 	The set of target nodes $C_{t}  \in  O_{t} $, where target nodes correspond to those which have positive mappings  to a set of upper nodes of $O_{u}$. 
-	
-	\item 	The set of deployed nodes $DEPC_{j \in O{x}}$, connected to the same positive mapped node (concepts) $C_{j}$ in an ontology $O{x}$, which can be source or target ontology.
-	
-	\item 	The set of mappings $MP$ where $MP$ groups sequences of directly mapped concepts from independent ontologies starting in the source concept  $C_{u} \in O_{u} $ and ending in a target concept $C_{t} \in O_{t}$. 
-	
-	\item 	The set of deployment levels (depth) $LD$, where a deployment level is measured from a mapped  concept, either source or target or to the leaf concept. That is, the number of branches that start in the mapped concept and end in the leaf concept. In Fig. \ref{figure4-12} we measure deployment level in $C_{t}$ and  $C_{s}$,  nor in $C_{u}$. 
-	
-\end{itemize}
 
 With the definition of the terminology depicted above, we can proceed to propose the following metrics in order to determine when an ontology is upper level. 
 
