@@ -167,7 +167,7 @@ In contrast to the approach of [[27]](https://github.com/luisenriqueramos1977/On
 	
 * The set of mappings _MP_ where _MP_ groups sequences of directly mapped concepts from independent ontologies starting in the source concept  <a href="https://www.codecogs.com/eqnedit.php?latex=C_{u}&space;\in&space;O_{u}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{u}&space;\in&space;O_{u}" title="C_{u} \in O_{u}" /></a> and ending in a target concept <a href="https://www.codecogs.com/eqnedit.php?latex=C_{t}&space;\in&space;O_{t}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{t}&space;\in&space;O_{t}" title="C_{t} \in O_{t}" /></a>. 
 	
-* The set of deployment levels (depth) _LD-, where a deployment level is measured from a mapped  concept, either source or target or to the leaf concept. That is, the number of branches that start in the mapped concept and end in the leaf concept. In Fig. \ref{figure4-12} we measure deployment level in _C<sub>t</sub>_ and  _C<sub>s</sub>_,  nor in _C<sub>u</sub>_. 
+* The set of deployment levels (depth) _LD_, where a deployment level is measured from a mapped  concept, either source or target or to the leaf concept. That is, the number of branches that start in the mapped concept and end in the leaf concept. In Fig. \ref{figure4-12} we measure deployment level in _C<sub>t</sub>_ and  _C<sub>s</sub>_,  nor in _C<sub>u</sub>_. 
 
 
 With the definition of the terminology depicted above, we can proceed to propose the following metrics in order to determine when an ontology is upper level. 
