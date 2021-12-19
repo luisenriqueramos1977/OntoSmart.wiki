@@ -130,9 +130,7 @@ The sets defined above let us create two regions in the network of ontologies. O
 In this case we are interested to know how many times a concept appears in the hyper module, and to how many concepts out of the hyper module is linked. In the more ontologies the concept is present, the strengthen the concept will be. That means there is more possibilities to use this concept for interoperability. We name to this relation **Strength**. This strength comes from the possibility to provide interoperability is these regions. There is one strength related to the hyper module itself, which we call it **BS**, and there is another related to the network of ontologies, which we call it **DS**. After defining the sets, and describe the intuitions we can then formalized these metrics as follows:
 
 ### Bounded Strength:
-	\begin{equation}\label{BoundedStrength}
-		BS = \dfrac{N_{C_{hs}\in O_{h}}}{N_{O_{d}}}
-	\end{equation}
+	<a href="https://www.codecogs.com/eqnedit.php?latex=BS&space;=&space;\dfrac{N_{C_{hs}\in&space;O_{h}}}{N_{O_{d}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?BS&space;=&space;\dfrac{N_{C_{hs}\in&space;O_{h}}}{N_{O_{d}}}" title="BS = \dfrac{N_{C_{hs}\in O_{h}}}{N_{O_{d}}}" /></a>
 	
 	Where $N_{C_{hs}\in O_{h}}$  corresponds to the number of times that a concept of a hyper module appears in the network of ontologies and  ${N_{O_{d}}}$ was defined above.  
 	
