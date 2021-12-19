@@ -121,7 +121,7 @@ We also want to measure the distribution level of a concept _C<sub>n</sub>_ in a
 * _N<sub>O<sub>b</sub></sub>_  corresponds to the number of   ontologies of the domain under study which have a mapped concept <a href="https://www.codecogs.com/eqnedit.php?latex=O_{b}&space;\leq&space;\&space;O_{d}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O_{b}&space;\leq&space;\&space;O_{d}" title="O_{b} \leq \ O_{d}" /></a>.
 	
 
-The sets defined above let us create two regions in the network of ontologies. One inner most formed by the concepts of a given hyper-module, and one outermost formed by the concepts that are not directly mapped in the hyper-module, but that belong to the other ontologies in the domain. Fig.  illustrates this scenario. 
+The sets defined above let us create two regions in the network of ontologies. One inner most formed by the concepts of a given hyper-module, and one outermost formed by the concepts that are not directly mapped in the hyper-module, but that belong to the other ontologies in the domain. Fig.  [Domain and Boundaries](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Hypermodules-Extractions#domain-and-boundaries)illustrates this scenario. 
 
 ### Domain and Boundaries
 ![Domian and Boundary](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/domain_boundary.jpg)
