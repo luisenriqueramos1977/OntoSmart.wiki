@@ -116,13 +116,10 @@ We also want to measure the distribution level of a concept _C<sub>n</sub>_ in a
 
 * For each ontology _O<sub>h</sub>_, the set of nodes <a href="https://www.codecogs.com/eqnedit.php?latex=C_{hs}&space;\in&space;O_{h}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{hs}&space;\in&space;O_{h}" title="C_{hs} \in O_{h}" /></a> which are subsumed by a mapped concept.
 	
-* $N_{O_{d}}$  N<sub>O<sub>h</sub></sub> corresponds to the number of all  ontologies $O_{d}$ of the domain under study.
+* _N<sub>O<sub>d</sub></sub>_ corresponds to the number of all  ontologies _O<sub>d</sub> of the domain under study.
 	
-* $N_{O_{b}}$  corresponds to the number of   ontologies of the domain under study which have a mapped concept. $ O_{b} \leq \ O_{d} $.
+* _N<sub>O<sub>b</sub></sub>_  corresponds to the number of   ontologies of the domain under study which have a mapped concept <a href="https://www.codecogs.com/eqnedit.php?latex=O_{b}&space;\leq&space;\&space;O_{d}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O_{b}&space;\leq&space;\&space;O_{d}" title="O_{b} \leq \ O_{d}" /></a>.
 	
-
-
-
 
 The sets defined above let us create two regions in the network of ontologies. One inner most formed by the concepts of a given hyper-module, and one outermost formed by the concepts that are not directly mapped in the hyper-module, but that belong to the other ontologies in the domain. Fig. \ref{figure4-42} illustrates this scenario. 
 
