@@ -143,11 +143,11 @@ Where <a href="https://www.codecogs.com/eqnedit.php?latex=N_{C_{hs}\in&space;O_{
 
 Thus, the following measurement function M was implemented:
 
-_M=〈D,S,mp〉-
+_M=〈D,S,mp〉_
 
 Where:
 
-$\langle D \rangle =Dimension$ is the graph property   we want  to measure, e.g depth, breath or deployment. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;D&space;\rangle&space;=Dimension" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;D&space;\rangle&space;=Dimension" title="\langle D \rangle =Dimension" /></a> is the graph property   we want  to measure, e.g depth, breath or deployment. 
 
 $ \langle S_{x} \rangle $ $=$ $Set$ $ of $ $ graph$ $ element$s is the collection of elements  in the $x$ graph, those elements correspond to nodes or arcs. In ontology, these elements can define instances or “is a” arcs.  $x$ corresponds to the type of graph   or ontology we are considering, these can be source, upper or target ontology. 
 
