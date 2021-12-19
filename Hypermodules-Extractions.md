@@ -105,7 +105,7 @@ Additionally, we provide a quality metric mechanism for hyper modules applying t
 
 
 ### Module Quality (MQ)
-	<a href="https://www.codecogs.com/eqnedit.php?latex=MQ=\frac{\sum_{j=1}^{P_{i,j}}&space;N_{C_{h}&space;\in&space;C_{m}}&space;}&space;{\sum_{k=1}^{P_{i,j}}&space;N_{C_{&space;\in&space;C_{m}}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?MQ=\frac{\sum_{j=1}^{P_{i,j}}&space;N_{C_{h}&space;\in&space;C_{m}}&space;}&space;{\sum_{k=1}^{P_{i,j}}&space;N_{C_{&space;\in&space;C_{m}}}}" title="MQ=\frac{\sum_{j=1}^{P_{i,j}} N_{C_{h} \in C_{m}} } {\sum_{k=1}^{P_{i,j}} N_{C_{ \in C_{m}}}}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=MQ=\frac{\sum_{j=1}^{P_{i,j}}&space;N_{C_{h}&space;\in&space;C_{m}}&space;}&space;{\sum_{k=1}^{P_{i,j}}&space;N_{C_{&space;\in&space;C_{m}}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?MQ=\frac{\sum_{j=1}^{P_{i,j}}&space;N_{C_{h}&space;\in&space;C_{m}}&space;}&space;{\sum_{k=1}^{P_{i,j}}&space;N_{C_{&space;\in&space;C_{m}}}}" title="MQ=\frac{\sum_{j=1}^{P_{i,j}} N_{C_{h} \in C_{m}} } {\sum_{k=1}^{P_{i,j}} N_{C_{ \in C_{m}}}}" /></a>
 
 
 
