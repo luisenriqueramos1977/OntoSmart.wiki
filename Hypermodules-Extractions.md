@@ -123,7 +123,7 @@ We also want to measure the distribution level of a concept _C<sub>n</sub>_ in a
 
 The sets defined above let us create two regions in the network of ontologies. One inner most formed by the concepts of a given hyper-module, and one outermost formed by the concepts that are not directly mapped in the hyper-module, but that belong to the other ontologies in the domain. Fig. \ref{figure4-42} illustrates this scenario. 
 
-Domain and Boundary
+![Domian and Boundary](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/domain_boundary.jpg)
 
 
 In this case we are interested to know how many times a concept appears in the hyper module, and to how many concepts out of the hyper module is linked. In the more ontologies the concept is present, the strengthen the concept will be. That means there is more possibilities to use this concept for interoperability. We name to this relation \textit{Strength}. This strength comes from the possibility to provide interoperability is these regions. There is one strength related to the hyper module itself, which we call it \gls{bs}, and there is another related to the network of ontologies, which we call it \gls{ds}. After defining the sets, and describe the intuitions we can then formalized these metrics as follows:
