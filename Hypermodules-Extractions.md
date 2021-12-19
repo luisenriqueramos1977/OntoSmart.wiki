@@ -141,32 +141,10 @@ Where <a href="https://www.codecogs.com/eqnedit.php?latex=N_{C_{hs}\in&space;O_{
 Where <a href="https://www.codecogs.com/eqnedit.php?latex=N_{C_{hs}\in&space;O_{h}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{C_{hs}\in&space;O_{h}}" title="N_{C_{hs}\in O_{h}}" /></a> and _N<sub>O<sub>b</sub></sub> were explained for the previous metric. 
 	
 
-
-\begin{figure}
-	\centering
-	\begin{minipage}{.5\textwidth}
-		\includegraphics[scale=0.25]{figure-chapterIV/fig4-42}\\
-		\caption{Domain and Boundary Illustration}
-		\label{figure4-42}
-	\end{minipage}%
-	\begin{minipage}{.5\textwidth}
-		\centering
-		\includegraphics[scale=0.25]{figure-chapterIV/fig4-12}\\
-		\caption{Average $C_{x}$ Deployment}
-		\label{figure4-12}
-	\end{minipage}
-\end{figure}
-
-
 Thus, the following measurement function M was implemented:
 
-\begin{equation}
-	M=〈D,S,mp〉
-\end{equation}
+_M=〈D,S,mp〉-
 
-\
-
-\noindent 
 Where:
 
 $\langle D \rangle =Dimension$ is the graph property   we want  to measure, e.g depth, breath or deployment. 
