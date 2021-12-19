@@ -114,11 +114,11 @@ Where _MQ_ sizes the quality of the module under evaluation, _P<sub>i,j</sub>_  
 We also want to measure the distribution level of a concept _C<sub>n</sub>_ in a Section of the hyper mapped network and the same concept _C<sub>hs</sub>_ in the total network. The greater presence of the given concept in both cases, the better it is. For this metric we define the following sets:
 
 
-For each ontology $O_{h}$, the set of nodes $C_{hs} \in O_{h}$ which are subsumed by a mapped concept.
+* For each ontology _O<sub>h</sub>_, the set of nodes <a href="https://www.codecogs.com/eqnedit.php?latex=C_{hs}&space;\in&space;O_{h}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C_{hs}&space;\in&space;O_{h}" title="C_{hs} \in O_{h}" /></a> which are subsumed by a mapped concept.
 	
-$N_{O_{d}}$  corresponds to the number of all  ontologies $O_{d}$ of the domain under study.
+* $N_{O_{d}}$  N<sub>O<sub>h</sub></sub> corresponds to the number of all  ontologies $O_{d}$ of the domain under study.
 	
-$N_{O_{b}}$  corresponds to the number of   ontologies of the domain under study which have a mapped concept. $ O_{b} \leq \ O_{d} $.
+* $N_{O_{b}}$  corresponds to the number of   ontologies of the domain under study which have a mapped concept. $ O_{b} \leq \ O_{d} $.
 	
 
 
