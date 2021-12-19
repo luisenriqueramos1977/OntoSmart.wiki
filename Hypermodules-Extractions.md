@@ -146,9 +146,9 @@ Where:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;D&space;\rangle&space;=Dimension" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;D&space;\rangle&space;=Dimension" title="\langle D \rangle =Dimension" /></a> is the graph property   we want  to measure, e.g depth, breath or deployment. 
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;S_{x}&space;\rangle" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;S_{x}&space;\rangle" title="\langle S_{x} \rangle" /></a> = Set of graph elements_ is the collection of elements  in the _x_ graph, those elements correspond to nodes or arcs. In ontology, these elements can define instances or “is a” arcs.  _x_ corresponds to the type of graph   or ontology we are considering, these can be source, upper or target ontology. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;S_{x}&space;\rangle" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;S_{x}&space;\rangle" title="\langle S_{x} \rangle" /></a> = _Set of graph elements_ is the collection of elements  in the _x_ graph, those elements correspond to nodes or arcs. In ontology, these elements can define instances or “is a” arcs.  _x_ corresponds to the type of graph   or ontology we are considering, these can be source, upper or target ontology. 
 
-$ \langle mp \rangle $ $=$ $Measurement$ $ procedure$ is the procedure followed to perform the measurement of the given dimension. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;mp&space;\rangle" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;mp&space;\rangle" title="\langle mp \rangle" /></a> = _Measurement procedure_ is the procedure followed to perform the measurement of the given dimension. 
 
 
 When applying a measurement procedure $mp$ to obtain a value of the dimension $D$ over a set $S$ of graph elements, we obtain  the  value of M:
