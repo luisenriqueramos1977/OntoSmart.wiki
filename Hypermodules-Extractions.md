@@ -111,16 +111,16 @@ Additionally, we provide a quality metric mechanism for hyper modules applying t
 
 Where _MQ_ sizes the quality of the module under evaluation, _P<sub>i,j</sub>_  corresponds to a given subsumption arc where a hyper mapped   concept of a hyper module is present; furthermore <a href="https://www.codecogs.com/eqnedit.php?latex=N_{C\in&space;C_{m}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{C\in&space;C_{m}}" title="N_{C\in C_{m}}" /></a> corresponds to the number of all concepts that are subsumed by _C<sub>m</sub>_, and <a href="https://www.codecogs.com/eqnedit.php?latex=N_{Ch&space;\in&space;C_{m}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{Ch&space;\in&space;C_{m}}" title="N_{Ch \in C_{m}}" /></a> corresponds to the number of those concepts that are equally subsumed by _C<sub>m</sub>_, but have hyper mappings to some other ontology. The formula returns a value between 0 and 1, indicating from the many concepts in a given module generated among a pair of ontologies,what proportion is related to any other arbitrary ontology. In this case the higher the value, more related the module to third ontologies, the better the quality. An hyper module with _MQ = 0_ indicates this module must be evaluated as  _mono_module_ instead of _multi_module_.
 
-We also want to measure the distribution level of a concept $C_{n}$ in a Section of the hyper mapped network and the same concept $C_{hs}$ in the total network. The greater presence of the given concept in both cases, the better it is. For this metric we define the following sets:
+We also want to measure the distribution level of a concept _C<sub>n</sub>_ in a Section of the hyper mapped network and the same concept _C<sub>hs</sub>_ in the total network. The greater presence of the given concept in both cases, the better it is. For this metric we define the following sets:
 
-\begin{itemize}
-	\item 	For each ontology $O_{h}$, the set of nodes $C_{hs} \in O_{h}$ which are subsumed by a mapped concept.
+
+For each ontology $O_{h}$, the set of nodes $C_{hs} \in O_{h}$ which are subsumed by a mapped concept.
 	
-	\item 	$N_{O_{d}}$  corresponds to the number of all  ontologies $O_{d}$ of the domain under study.
+$N_{O_{d}}$  corresponds to the number of all  ontologies $O_{d}$ of the domain under study.
 	
-	\item 	$N_{O_{b}}$  corresponds to the number of   ontologies of the domain under study which have a mapped concept. $ O_{b} \leq \ O_{d} $.
+$N_{O_{b}}$  corresponds to the number of   ontologies of the domain under study which have a mapped concept. $ O_{b} \leq \ O_{d} $.
 	
-\end{itemize}
+
 
 
 
