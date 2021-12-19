@@ -94,7 +94,7 @@ EndProcedure
 ```	
 
 
-With regards to the previous described Algorithms, in the related literature we found a similar algorithm proposed by [[37]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#37) to generate hyper modules from a multi-ontology environment. Comparatively Algorithms \ref{algorithm1} and \ref{algorithm2}, presented here as part of our proposal for this part of the whole methodology, differ from their work in that we include:
+With regards to the previous described Algorithms, in the related literature we found a similar algorithm proposed by [[37]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#37) to generate hyper modules from a multi-ontology environment. Comparatively Algorithm 1 and Algorithm 2, presented here as part of our proposal for this part of the whole methodology, differ from their work in that we include:
 
 
 * A validation procedure by an expert
