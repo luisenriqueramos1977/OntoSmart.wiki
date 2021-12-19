@@ -151,11 +151,11 @@ Where:
 <a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;mp&space;\rangle" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;mp&space;\rangle" title="\langle mp \rangle" /></a> = _Measurement procedure_ is the procedure followed to perform the measurement of the given dimension. 
 
 
-When applying a measurement procedure $mp$ to obtain a value of the dimension $D$ over a set $S$ of graph elements, we obtain  the  value of M:
+When applying a measurement procedure _mp_ to obtain a value of the dimension _D_ over a set _S_ of graph elements, we obtain  the  value of _M_:
 
-\begin{equation}
-	mp_{D,S}   \longrightarrow  m   \in R 
-\end{equation}
+
+	<a href="https://www.codecogs.com/eqnedit.php?latex=mp_{D,S}&space;\longrightarrow&space;m&space;\in&space;R" target="_blank"><img src="https://latex.codecogs.com/gif.latex?mp_{D,S}&space;\longrightarrow&space;m&space;\in&space;R" title="mp_{D,S} \longrightarrow m \in R" /></a>
+
 
 
 In contrast to the approach of \cite{gangemi_modelling_2006}, which was proposed for the evaluation of individual ontologies, we define several measurement sets. That is a multi-ontology environment from where several modules can be obtained. Those sets were: 
