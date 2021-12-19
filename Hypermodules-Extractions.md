@@ -96,17 +96,14 @@ EndProcedure
 
 With regards to the previous described Algorithms, in the related literature we found a similar algorithm proposed by [[37]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#37) to generate hyper modules from a multi-ontology environment. Comparatively [Algorithm 1](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Hypermodules-Extractions#algorithm1) and [Algorithm 2](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Hypermodules-Extractions#algorithm1), presented here as part of our proposal for this part of the whole methodology, differ from their work in that we include:
 
-
 * A validation procedure by an expert
 * Generation of two types of hyper modules, and that the creation of such modules is based on a closure procedure that includes the identification of root and leaf nodes or concepts. 
 * Some metrics of hyper module quality are included to provide the Ontological Engineer with tools to evaluate the resulting modules. 
 	 
 Additionally, we provide a quality metric mechanism for hyper modules applying the following metrics and criteria:
 
-
 ### Module Quality (MQ)
 <a href="https://www.codecogs.com/eqnedit.php?latex=MQ=\frac{\sum_{j=1}^{P_{i,j}}&space;N_{C_{h}&space;\in&space;C_{m}}&space;}&space;{\sum_{k=1}^{P_{i,j}}&space;N_{C_{&space;\in&space;C_{m}}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?MQ=\frac{\sum_{j=1}^{P_{i,j}}&space;N_{C_{h}&space;\in&space;C_{m}}&space;}&space;{\sum_{k=1}^{P_{i,j}}&space;N_{C_{&space;\in&space;C_{m}}}}" title="MQ=\frac{\sum_{j=1}^{P_{i,j}} N_{C_{h} \in C_{m}} } {\sum_{k=1}^{P_{i,j}} N_{C_{ \in C_{m}}}}" /></a>
-
 
 
 Where _MQ_ sizes the quality of the module under evaluation, _P<sub>i,j</sub>_  corresponds to a given subsumption arc where a hyper mapped   concept of a hyper module is present; furthermore <a href="https://www.codecogs.com/eqnedit.php?latex=N_{C\in&space;C_{m}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{C\in&space;C_{m}}" title="N_{C\in C_{m}}" /></a> corresponds to the number of all concepts that are subsumed by _C<sub>m</sub>_, and <a href="https://www.codecogs.com/eqnedit.php?latex=N_{Ch&space;\in&space;C_{m}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N_{Ch&space;\in&space;C_{m}}" title="N_{Ch \in C_{m}}" /></a> corresponds to the number of those concepts that are equally subsumed by _C<sub>m</sub>_, but have hyper mappings to some other ontology. The formula returns a value between 0 and 1, indicating from the many concepts in a given module generated among a pair of ontologies,what proportion is related to any other arbitrary ontology. In this case the higher the value, more related the module to third ontologies, the better the quality. An hyper module with _MQ = 0_ indicates this module must be evaluated as  _mono_module_ instead of _multi_module_.
@@ -149,7 +146,7 @@ Where:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;D&space;\rangle&space;=Dimension" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;D&space;\rangle&space;=Dimension" title="\langle D \rangle =Dimension" /></a> is the graph property   we want  to measure, e.g depth, breath or deployment. 
 
-$ \langle S_{x} \rangle $ $=$ $Set$ $ of $ $ graph$ $ element$s is the collection of elements  in the $x$ graph, those elements correspond to nodes or arcs. In ontology, these elements can define instances or “is a” arcs.  $x$ corresponds to the type of graph   or ontology we are considering, these can be source, upper or target ontology. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;S_{x}&space;\rangle" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;S_{x}&space;\rangle" title="\langle S_{x} \rangle" /></a> = Set of graph elements_ is the collection of elements  in the _x_ graph, those elements correspond to nodes or arcs. In ontology, these elements can define instances or “is a” arcs.  _x_ corresponds to the type of graph   or ontology we are considering, these can be source, upper or target ontology. 
 
 $ \langle mp \rangle $ $=$ $Measurement$ $ procedure$ is the procedure followed to perform the measurement of the given dimension. 
 
