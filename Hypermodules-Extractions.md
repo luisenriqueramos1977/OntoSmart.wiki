@@ -153,12 +153,9 @@ Where:
 
 When applying a measurement procedure _mp_ to obtain a value of the dimension _D_ over a set _S_ of graph elements, we obtain  the  value of _M_:
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=mp_{D,S}&space;\longrightarrow&space;m&space;\in&space;R" target="_blank"><img src="https://latex.codecogs.com/gif.latex?mp_{D,S}&space;\longrightarrow&space;m&space;\in&space;R" title="mp_{D,S} \longrightarrow m \in R" /></a>
 
-	<a href="https://www.codecogs.com/eqnedit.php?latex=mp_{D,S}&space;\longrightarrow&space;m&space;\in&space;R" target="_blank"><img src="https://latex.codecogs.com/gif.latex?mp_{D,S}&space;\longrightarrow&space;m&space;\in&space;R" title="mp_{D,S} \longrightarrow m \in R" /></a>
-
-
-
-In contrast to the approach of \cite{gangemi_modelling_2006}, which was proposed for the evaluation of individual ontologies, we define several measurement sets. That is a multi-ontology environment from where several modules can be obtained. Those sets were: 
+In contrast to the approach of [[27]](https://github.com/luisenriqueramos1977/OntoSmart/wiki/References#27), which was proposed for the evaluation of individual ontologies, we define several measurement sets. That is a multi-ontology environment from where several modules can be obtained. Those sets were: 
 
 
 \begin{itemize}
