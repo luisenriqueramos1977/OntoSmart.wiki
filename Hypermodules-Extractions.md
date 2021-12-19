@@ -123,7 +123,7 @@ We also want to measure the distribution level of a concept _C<sub>n</sub>_ in a
 
 The sets defined above let us create two regions in the network of ontologies. One inner most formed by the concepts of a given hyper-module, and one outermost formed by the concepts that are not directly mapped in the hyper-module, but that belong to the other ontologies in the domain. Fig.  illustrates this scenario. 
 
-
+### Domain and Boundaries
 ![Domian and Boundary](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/domain_boundary.jpg)
 
 
