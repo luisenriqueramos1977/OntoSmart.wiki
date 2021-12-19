@@ -96,12 +96,11 @@ EndProcedure
 
 With regards to the previous described Algorithms, in the related literature we found a similar algorithm proposed by \cite{oliver_kutz_chinese_2010} to generate hyper modules from a multi-ontology environment. Comparatively Algorithms \ref{algorithm1} and \ref{algorithm2}, presented here as part of our proposal for this part of the whole methodology, differ from their work in that we include:
 
-\begin{itemize}
-	\item A validation procedure by an expert
-	\item Generation of two types of hyper modules, and that the creation of such modules is based on a closure procedure that includes the identification of root and leaf nodes or concepts. 
-	\item Some metrics of hyper module quality are included to provide the Ontological Engineer with tools to evaluate the resulting modules. 
-	
-\end{itemize}, 
+
+* A validation procedure by an expert
+* Generation of two types of hyper modules, and that the creation of such modules is based on a closure procedure that includes the identification of root and leaf nodes or concepts. 
+* Some metrics of hyper module quality are included to provide the Ontological Engineer with tools to evaluate the resulting modules. 
+	 
 
 
 Additionally, we provide a quality metric mechanism for hyper modules applying the following metrics and criteria:
