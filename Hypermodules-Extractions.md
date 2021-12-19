@@ -101,15 +101,12 @@ With regards to the previous described Algorithms, in the related literature we 
 * Generation of two types of hyper modules, and that the creation of such modules is based on a closure procedure that includes the identification of root and leaf nodes or concepts. 
 * Some metrics of hyper module quality are included to provide the Ontological Engineer with tools to evaluate the resulting modules. 
 	 
-
-
 Additionally, we provide a quality metric mechanism for hyper modules applying the following metrics and criteria:
 
 
+### Module Quality (MQ)
+	<a href="https://www.codecogs.com/eqnedit.php?latex=MQ=\frac{\sum_{j=1}^{P_{i,j}}&space;N_{C_{h}&space;\in&space;C_{m}}&space;}&space;{\sum_{k=1}^{P_{i,j}}&space;N_{C_{&space;\in&space;C_{m}}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?MQ=\frac{\sum_{j=1}^{P_{i,j}}&space;N_{C_{h}&space;\in&space;C_{m}}&space;}&space;{\sum_{k=1}^{P_{i,j}}&space;N_{C_{&space;\in&space;C_{m}}}}" title="MQ=\frac{\sum_{j=1}^{P_{i,j}} N_{C_{h} \in C_{m}} } {\sum_{k=1}^{P_{i,j}} N_{C_{ \in C_{m}}}}" /></a>
 
-\begin{equation}\label{eq.4.7}
-	MQ=\frac{\sum_{j=1}^{P_{i,j}} N_{C_{h} \in C_{m}}  } {\sum_{k=1}^{P_{i,j}} N_{C_{ \in C_{m}}}}
-\end{equation}
 
 
 Where $MQ$ sizes the quality of the module under evaluation, $P_{i,j}$  corresponds to a given subsumption arc where a hyper mapped   concept of a hyper module is present; furthermore    $N_{C\in C_{m}}$corresponds to the number of all concepts that are subsumed by $C_{m}$, and $N_{Ch \in C_{m}}$ corresponds to the number of those concepts that are equally subsumed by $C_{m}$, but have hyper mappings to some other ontology. The formula returns a value between 0 and 1, indicating from the many concepts in a given module generated among a pair of ontologies,what proportion is related to any other arbitrary ontology. In this case the higher the value, more related the module to third ontologies, the better the quality. An hyper module with $MQ = 0$ indicates this module must be evaluated as  \texttt{mono\_module} instead of \texttt{multi\_module}.
