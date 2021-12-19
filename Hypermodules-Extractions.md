@@ -121,16 +121,15 @@ We also want to measure the distribution level of a concept _C<sub>n</sub>_ in a
 * _N<sub>O<sub>b</sub></sub>_  corresponds to the number of   ontologies of the domain under study which have a mapped concept <a href="https://www.codecogs.com/eqnedit.php?latex=O_{b}&space;\leq&space;\&space;O_{d}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?O_{b}&space;\leq&space;\&space;O_{d}" title="O_{b} \leq \ O_{d}" /></a>.
 	
 
-The sets defined above let us create two regions in the network of ontologies. One inner most formed by the concepts of a given hyper-module, and one outermost formed by the concepts that are not directly mapped in the hyper-module, but that belong to the other ontologies in the domain. Fig.  [Domain and Boundaries](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Hypermodules-Extractions#domain-and-boundaries)illustrates this scenario. 
+The sets defined above let us create two regions in the network of ontologies. One inner most formed by the concepts of a given hyper-module, and one outermost formed by the concepts that are not directly mapped in the hyper-module, but that belong to the other ontologies in the domain. Fig.  [Domain and Boundaries](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Hypermodules-Extractions#domain-and-boundaries) illustrates this scenario. 
 
 ### Domain and Boundaries
 ![Domian and Boundary](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/domain_boundary.jpg)
 
 
-In this case we are interested to know how many times a concept appears in the hyper module, and to how many concepts out of the hyper module is linked. In the more ontologies the concept is present, the strengthen the concept will be. That means there is more possibilities to use this concept for interoperability. We name to this relation \textit{Strength}. This strength comes from the possibility to provide interoperability is these regions. There is one strength related to the hyper module itself, which we call it \gls{bs}, and there is another related to the network of ontologies, which we call it \gls{ds}. After defining the sets, and describe the intuitions we can then formalized these metrics as follows:
+In this case we are interested to know how many times a concept appears in the hyper module, and to how many concepts out of the hyper module is linked. In the more ontologies the concept is present, the strengthen the concept will be. That means there is more possibilities to use this concept for interoperability. We name to this relation **Strength**. This strength comes from the possibility to provide interoperability is these regions. There is one strength related to the hyper module itself, which we call it **BS**, and there is another related to the network of ontologies, which we call it **DS**. After defining the sets, and describe the intuitions we can then formalized these metrics as follows:
 
-\begin{itemize}
-	\item Bounded Strength:
+### Bounded Strength:
 	\begin{equation}\label{BoundedStrength}
 		BS = \dfrac{N_{C_{hs}\in O_{h}}}{N_{O_{d}}}
 	\end{equation}
@@ -138,16 +137,14 @@ In this case we are interested to know how many times a concept appears in the h
 	Where $N_{C_{hs}\in O_{h}}$  corresponds to the number of times that a concept of a hyper module appears in the network of ontologies and  ${N_{O_{d}}}$ was defined above.  
 	
 	
-	\item Domain Strength
+### Domain Strength
 	
 	\begin{equation}\label{DomainStrength}
 		DS = \dfrac{N_{C_{hs}\in O_{h}}}{N_{O_{b}}}
 	\end{equation}
 	
-	
 	Where $N_{C_{hs}\in O_{h}}$ and ${N_{O_{b}}}$ were explained for the previous metric. 
 	
-\end{itemize}
 
 
 \begin{figure}
