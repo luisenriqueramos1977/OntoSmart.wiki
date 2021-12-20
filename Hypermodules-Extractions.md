@@ -185,7 +185,7 @@ Average $C_{x}$ Deployment:
 		
 Where _O<sub>x</sub>_ corresponds to an ontology, of kind _x_ either source or target, _C<sub>x</sub>_ refers to a given concept in one of those graphs or ontologies, and <a href="https://www.codecogs.com/eqnedit.php?latex={N_{MP(C_{x})}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?{N_{MP(C_{x})}}" title="{N_{MP(C_{x})}}" /></a> represents the numbers of mappings from source to target ontologies. In  Fig. \ref{figure4-12} we provide an example of this metric, there are ontologies (_O<sub>x<sub>1</sub></sub>_ and _O<sub>x<sub>2</sub></sub>_)  mapped to an Upper ontology _O<sub>u</sub>_. The mapping obtains one concept in each ontology, both ontologies are identified with an “_x_” subscript because ontology can be a source or a target. There are also 2 sets of deployed nodes, those are _DEPC<sub>1</sub>_ and _DEPC<sub>2</sub>_.
 		
-Besides obtaining a relation between deployed nodes and mapping, we also considered it necessary to measure the average of concept mappings per ontology $MP(O_{x})$ in source or target ontology. For this we introduce the following metric:
+Besides obtaining a relation between deployed nodes and mapping, we also considered it necessary to measure the average of concept mappings per ontology <a href="https://www.codecogs.com/eqnedit.php?latex=MP(O_{x})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?MP(O_{x})" title="MP(O_{x})" /></a> in source or target ontology. For this we introduce the following metric:
 		
 		
 Average Source Target (AST):
