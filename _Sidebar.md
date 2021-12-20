@@ -2,7 +2,7 @@
 * [[Justification]]
 * [[Building Blocks]]
 * [[Reusability]]
-* [[Reusability]]: [[Formal Definitions]]
+* [[Formal Definitions]]
 * [[Multiontology]]
 * [[Hypermodules Extractions]]
 * [[References]]
