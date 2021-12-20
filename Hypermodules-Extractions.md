@@ -178,7 +178,7 @@ This metric is illustrated in Fig. \ref{figure4-12}. It indicates how new concep
 The following were the specific deployment measurements used in our evaluation:
 	
 
-Average $C_{x}$ Deployment:
+### Average _C<sub>x</sub>_ Deployment:
 		
 		
 <a href="https://www.codecogs.com/eqnedit.php?latex=ADC_{x}&space;=&space;\frac{1}{N_{MP(C_{x})}}&space;\sum_{j=1}^{N_{MP(C_{x})}}&space;DEPC_{j}&space;\in&space;O_{x}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?ADC_{x}&space;=&space;\frac{1}{N_{MP(C_{x})}}&space;\sum_{j=1}^{N_{MP(C_{x})}}&space;DEPC_{j}&space;\in&space;O_{x}" title="ADC_{x} = \frac{1}{N_{MP(C_{x})}} \sum_{j=1}^{N_{MP(C_{x})}} DEPC_{j} \in O_{x}" /></a>
@@ -188,7 +188,7 @@ Where _O<sub>x</sub>_ corresponds to an ontology, of kind _x_ either source or t
 Besides obtaining a relation between deployed nodes and mapping, we also considered it necessary to measure the average of concept mappings per ontology <a href="https://www.codecogs.com/eqnedit.php?latex=MP(O_{x})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?MP(O_{x})" title="MP(O_{x})" /></a> in source or target ontology. For this we introduce the following metric:
 		
 		
-Average Source Target (AST):
+### Average Source Target (AST)
 		
 <a href="https://www.codecogs.com/eqnedit.php?latex=AST&space;=&space;\frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?AST&space;=&space;\frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" title="AST = \frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" /></a>
 		
