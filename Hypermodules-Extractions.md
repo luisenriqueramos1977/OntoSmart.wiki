@@ -188,18 +188,13 @@ The following were the specific deployment measurements used in our evaluation:
 > Besides obtaining a relation between deployed nodes and mapping, we also considered it necessary to measure the average of concept mappings per ontology $MP(O_{x})$ in source or target ontology. For this we introduce the following metric:
 		
 		
-> Average Source Target:
+> Average Source Target (AST):
 		
-		<a href="https://www.codecogs.com/eqnedit.php?latex=AST&space;=&space;\frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?AST&space;=&space;\frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" title="AST = \frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=AST&space;=&space;\frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?AST&space;=&space;\frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" title="AST = \frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" /></a>
 		
-		Where \texttt{\gls{ast}} provides the average of mappings distributed among source and target ontology for a given upper ontology. 
+> Where _AST_ provides the average of mappings distributed among source and target ontology for a given upper ontology. 
 		
-	
-	
-
-
-
-Within this specific procedure we continue with our methodology proposed in Fig. \ref{figure3-1}, specifically in the \texttt{Hyper-Rel} and \texttt{Modularity} activities. 
+Within this specific procedure we continue with our methodology proposed in Fig. \ref{figure3-1}, specifically in the _Hyper-Rel_ and _Modularity_ activities. 
 
 
 In the next Building Block description, we will discuss the Axiomatization requirements. 
