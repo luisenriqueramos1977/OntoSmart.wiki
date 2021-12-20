@@ -172,16 +172,13 @@ In contrast to the approach of [[27]](https://github.com/luisenriqueramos1977/On
 
 With the definition of the terminology depicted above, we can proceed to propose the following metrics in order to determine when an ontology is upper level. 
 
-\begin{enumerate}
-	\item Deployment Measures:
-	This metric is illustrated in Fig. \ref{figure4-12}. It indicates how new concepts derive from a mapped concept   which serves as root, either source or target. This measurement provides a numeric relation between the number of mappings present in the ontology, and the number of concepts that are derived from the mapped concept which serves as root. This indicates how many newer concepts arise among mappings, giving us an idea of growth within the mapping instances. 
+Deployment Measures:
+This metric is illustrated in Fig. \ref{figure4-12}. It indicates how new concepts derive from a mapped concept   which serves as root, either source or target. This measurement provides a numeric relation between the number of mappings present in the ontology, and the number of concepts that are derived from the mapped concept which serves as root. This indicates how many newer concepts arise among mappings, giving us an idea of growth within the mapping instances. 
 	
-	The following were the specific deployment measurements used in our evaluation:
+The following were the specific deployment measurements used in our evaluation:
 	
-	\begin{itemize}
-		
-		
-		\item[a] Average $C_{x}$ Deployment:
+
+> Average $C_{x}$ Deployment:
 		
 		
 		\begin{equation}\label{AverageDeployment}
@@ -193,7 +190,7 @@ With the definition of the terminology depicted above, we can proceed to propose
 		Besides obtaining a relation between deployed nodes and mapping, we also considered it necessary to measure the average of concept mappings per ontology $MP(O_{x})$ in source or target ontology. For this we introduce the following metric:
 		
 		
-		\item[b] \gls{ast}:
+> \gls{ast}:
 		
 		\begin{equation}\label{eq.4.6}
 			AST =  \frac{N_{MP(O_{x})}}{N_{O_{s,t}}}
@@ -201,10 +198,8 @@ With the definition of the terminology depicted above, we can proceed to propose
 		
 		Where \texttt{\gls{ast}} provides the average of mappings distributed among source and target ontology for a given upper ontology. 
 		
-	\end{itemize}
 	
 	
-\end{enumerate}
 
 
 
