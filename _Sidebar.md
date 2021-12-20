@@ -2,4 +2,6 @@
 * [[Justification]]
 * [[Building Blocks]]
 * [[Reusability]]
+* [[Multiontology]]
+* [Hypermodules Extraction]]
 * [[References]]
