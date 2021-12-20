@@ -1,2 +1,2 @@
-[[Home]]
-[[Justification]]
+* [[Home]]
+* [[Justification]]
