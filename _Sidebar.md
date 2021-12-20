@@ -3,5 +3,5 @@
 * [[Building Blocks]]
 * [[Reusability]]
 * [[Multiontology]]
-* [Hypermodules Extraction]]
+* [Hypermodules Extractions]]
 * [[References]]
