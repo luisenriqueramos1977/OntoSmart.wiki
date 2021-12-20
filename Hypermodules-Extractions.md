@@ -181,20 +181,16 @@ The following were the specific deployment measurements used in our evaluation:
 > Average $C_{x}$ Deployment:
 		
 		
-		\begin{equation}\label{AverageDeployment}
-			ADC_{x} = \frac{1}{N_{MP(C_{x})}} \sum_{j=1}^{N_{MP(C_{x})}} DEPC_{j} \in O_{x}
-		\end{equation}
+<a href="https://www.codecogs.com/eqnedit.php?latex=ADC_{x}&space;=&space;\frac{1}{N_{MP(C_{x})}}&space;\sum_{j=1}^{N_{MP(C_{x})}}&space;DEPC_{j}&space;\in&space;O_{x}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?ADC_{x}&space;=&space;\frac{1}{N_{MP(C_{x})}}&space;\sum_{j=1}^{N_{MP(C_{x})}}&space;DEPC_{j}&space;\in&space;O_{x}" title="ADC_{x} = \frac{1}{N_{MP(C_{x})}} \sum_{j=1}^{N_{MP(C_{x})}} DEPC_{j} \in O_{x}" /></a>
 		
-		Where $O_{x}$ corresponds to an ontology, of kind $x$ either source or target, $C_{x}$ refers to a given concept in one of those graphs or ontologies, and ${N_{MP(C_{x})}}$ represents the numbers of mappings from source to target ontologies. In  Fig. \ref{figure4-12} we provide an example of this metric, there are ontologies ($O_{x_{1}}$ and $O_{x_{2}}$)  mapped to an Upper ontology $O_{u}$. The mapping obtains one concept in each ontology, both ontologies are identified with an “$x$” subscript because ontology can be a source or a target. There are also 2 sets of deployed nodes, those are $DEPC_{1}$ and $DEPC_{2}$.
+> Where $O_{x}$ corresponds to an ontology, of kind $x$ either source or target, $C_{x}$ refers to a given concept in one of those graphs or ontologies, and ${N_{MP(C_{x})}}$ represents the numbers of mappings from source to target ontologies. In  Fig. \ref{figure4-12} we provide an example of this metric, there are ontologies ($O_{x_{1}}$ and $O_{x_{2}}$)  mapped to an Upper ontology $O_{u}$. The mapping obtains one concept in each ontology, both ontologies are identified with an “$x$” subscript because ontology can be a source or a target. There are also 2 sets of deployed nodes, those are $DEPC_{1}$ and $DEPC_{2}$.
 		
-		Besides obtaining a relation between deployed nodes and mapping, we also considered it necessary to measure the average of concept mappings per ontology $MP(O_{x})$ in source or target ontology. For this we introduce the following metric:
+> Besides obtaining a relation between deployed nodes and mapping, we also considered it necessary to measure the average of concept mappings per ontology $MP(O_{x})$ in source or target ontology. For this we introduce the following metric:
 		
 		
-> \gls{ast}:
+> Average Source Target:
 		
-		\begin{equation}\label{eq.4.6}
-			AST =  \frac{N_{MP(O_{x})}}{N_{O_{s,t}}}
-		\end{equation}
+		<a href="https://www.codecogs.com/eqnedit.php?latex=AST&space;=&space;\frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?AST&space;=&space;\frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" title="AST = \frac{N_{MP(O_{x})}}{N_{O_{s,t}}}" /></a>
 		
 		Where \texttt{\gls{ast}} provides the average of mappings distributed among source and target ontology for a given upper ontology. 
 		
