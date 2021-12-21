@@ -15,7 +15,7 @@ The horizontally lined region corresponds to only commonalities among our propos
 	
 * Our multi ontology activity has commonalities with scenario 1 of NeON. Although it seems a contradiction to find an activity in an advance stage of our methodology related with the first scenario of NeON, from our point of view the decision about a multiontology scenario has to be taken after specifying the domain, and finding a number of related ontologies. In the case of _DOL_, this scenario is assumed. 
 	
-* Our Hyper_Rel activity is another commonality with NeOn in scenario 5, and _DOL_. In the case of NeOn, They propose two possibilities as we did, but we include Fig. \ref{figure3-2} as a way to interpret results of this activity, and propose courses of action. 
+* Our Hyper_Rel activity is another commonality with NeOn in scenario 5, and _DOL_. In the case of NeOn, They propose two possibilities as we did, but we include Fig. [Modular Ontology](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/modular_patterns.png) as a way to interpret results of this activity, and propose courses of action. 
 	
 * With the commonality on Modularity we return to scenario 1, because ontologist is requested to decide about it in that scenario. As well as in scenario 8, where there is an ontology modularization activity. The fundamental difference in these activities is that we will proposed a set of metrics, and modules evaluation. 
 	
