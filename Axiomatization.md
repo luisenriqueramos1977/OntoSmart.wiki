@@ -2,7 +2,7 @@ From the intended use of an ontology, it is possible to draft the axiomatization
 Although, the difference between them is clear, we propose next Equation as the metric criterion to judge when an ontology can be considered as heavyweight or lightweight, where $ac$ corresponds to the percentage of defined concepts in ontology, $dc$ corresponds to the quantity of defined or restricted concepts in ontology, and finally $tc$ corresponds to the total numbers of concepts presented in ontology.
 
 
-https://www.HostMath.com/Show.aspx?Code=ac%3D%20(%5Cfrac%7Bdc%7D%7Btc%7D)*100
+<img src="https://latex.codecogs.com/svg.image?ac=&space;(\frac{dc}{tc})*100" title="ac= (\frac{dc}{tc})*100" />
 
 Where:
 	_dc_: is the number of defined or restricted concepts in ontology,
