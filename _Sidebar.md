@@ -6,5 +6,6 @@
 * [[Multiontology]]
 * [[Hypermodules Extractions]]
 * [[Axiomatization]]
+* [[Heterogeneity]]
 * [[References]]
 
