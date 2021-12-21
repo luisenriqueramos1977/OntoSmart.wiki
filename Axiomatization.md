@@ -5,9 +5,9 @@ Although, the difference between them is clear, we propose next Equation as the 
 <img src="https://latex.codecogs.com/svg.image?ac=&space;(\frac{dc}{tc})*100" title="ac= (\frac{dc}{tc})*100" />
 
 Where:
-	_dc_: is the number of defined or restricted concepts in ontology,
-	_tc_: is the total numbers of concepts presented in ontology, and
-	_ac_: then gives the average of defined concepts in ontology.
+* _dc_: is the number of defined or restricted concepts in ontology,
+* _tc_: is the total numbers of concepts presented in ontology, and
+* _ac_: then gives the average of defined concepts in ontology.
 
 But, before making such an estimation, we need to define if we require either a lightweight or a heavyweight ontology. Our criterion is: if the ontology is only for consultation of terms, or only for checking properties, then we have a lightweight task, and a lightweight ontology can be used. If, additionally, we require to perform precise classifications and to create or to select restricted sets of concepts or individuals, then we are in the presence of a heavyweight task. Consequently, we require a heavyweight ontology. The presence of defined concepts in the ontologies in reuse is also another indicator of the need for heavyweight ontologies.
 
