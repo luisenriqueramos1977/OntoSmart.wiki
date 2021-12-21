@@ -1,13 +1,6 @@
-\subsection{Comparision of Networked Methodologies}\label{comp_met}
+### Commonalities with NeOn methodology
 
-\begin{figure}
-	\begin{center}
-		\includegraphics[totalheight = 0.5\textheight, trim=0.3cm 0.3cm 0.3cm 0.3cm, clip=true]{figure-chapterIII/figure3-4}\\
-		\caption{Commonalities with NeOn methodology}
-		\label{figure3-4}
-	\end{center}
-\end{figure}
-
+![](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/Commonalities%20with%20NeOn%20methodology.pdf)
 
 Along this Section we described our proposed methodology shown in Fig. \ref{figure3-1}. Although modularity and heterogeneity are present there, it does not mean they have to be followed, and network of ontology have to be build. On the contrary, our vision is that the development of a new ontology has to be fully justified, as well as, the development of a network of ontologies. Accordingly, modularity and heterogeneity appear as branches to the main workflow in our proposed methodology. That means, those pathways have to be follow only if certain conditions are fulfilled.
 
