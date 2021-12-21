@@ -22,3 +22,11 @@ In science, quality measurement is mostly related to variables of **accuracy** a
 With this last step we finish the presentation of Onto\textit{Smart}, thus in next Section we present a brief comparison with other related methodologies, and in Section (\textbf{Section for example use case}) we will present an application use case, where we should make use of resulting ontology or ontology network in order to solve a given task. The possibility of solving of the problem will give us another quality metric. 
 
 Below we present a brief comparison with some other related methodologies. 
+
+
+* Item 1
+* Item 2
+* Item 3
+    * Item 3a
+    * Item 3b
+    * Item 3c
