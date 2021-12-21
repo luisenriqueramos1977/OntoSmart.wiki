@@ -5,5 +5,6 @@
 * [[Formal Definitions]]
 * [[Multiontology]]
 * [[Hypermodules Extractions]]
+* [[Axiomatization]]
 * [[References]]
 
