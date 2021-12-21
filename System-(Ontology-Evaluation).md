@@ -10,9 +10,7 @@ In science, quality measurement is mostly related to variables of **accuracy** a
 		4. Re-usability, as an average metric for re utilization, will indicate how interoperable   the system is by using inherited terms as a reference. For this task we will follow a criterion similar to that proposed by \cite{spiliopoulos_discovery_2010}, with the difference that we considered not pairs, but networks of ontologies. 
 	
 	
-* Evaluation related with functionality and implementation.
-	
-	This evaluation is, in our opinion, the most crucial one, but it is necessarily subject to the actual system development. In other words, this evaluation can only be done when some functional part of the system is able to carry out certain tasks. For a successful evaluation, developers should have previously categorized activities, their complexity level, similar to having a list of competency questions to be answered. The way to define complexity will be:
+
 	
 
 - Whether the answer to a query, or to carry out some task, can be done through the ontology, or consultation is required from other ontologies in order to provide the required answer, or carry out the task.
@@ -20,7 +18,9 @@ In science, quality measurement is mostly related to variables of **accuracy** a
 
 * Item 1
 * Item 2
-* Item 3
+* Evaluation related with functionality and implementation.
+	
+	This evaluation is, in our opinion, the most crucial one, but it is necessarily subject to the actual system development. In other words, this evaluation can only be done when some functional part of the system is able to carry out certain tasks. For a successful evaluation, developers should have previously categorized activities, their complexity level, similar to having a list of competency questions to be answered. The way to define complexity will be:
     * Item 3a
     * Item 3b
     * Item 3c
