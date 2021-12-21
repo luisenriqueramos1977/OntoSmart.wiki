@@ -18,15 +18,17 @@ In science, quality measurement is mostly related to variables of **accuracy** a
 - Whether the answer to a query, or to carry out some task, can be done through the ontology, or consultation is required from other ontologies in order to provide the required answer, or carry out the task.
 - If a decidable language is required to execute the corresponding tasks, but the chosen languages are not expressive enough to represent the required knowledge in the knowledge base, such a scenario will oblige us to consider a heterogeneous framework.
 
-
-With this last step we finish the presentation of Onto\textit{Smart}, thus in next Section we present a brief comparison with other related methodologies, and in Section (\textbf{Section for example use case}) we will present an application use case, where we should make use of resulting ontology or ontology network in order to solve a given task. The possibility of solving of the problem will give us another quality metric. 
-
-Below we present a brief comparison with some other related methodologies. 
-
-
 * Item 1
 * Item 2
 * Item 3
     * Item 3a
     * Item 3b
     * Item 3c
+
+
+With this last step we finish the presentation of Onto\textit{Smart}, thus in next Section we present a brief comparison with other related methodologies, and in Section (\textbf{Section for example use case}) we will present an application use case, where we should make use of resulting ontology or ontology network in order to solve a given task. The possibility of solving of the problem will give us another quality metric. 
+
+Below we present a brief comparison with some other related methodologies. 
+
+
+
