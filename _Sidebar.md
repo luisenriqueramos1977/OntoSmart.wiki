@@ -10,6 +10,8 @@
 * [[System (Ontology Evaluation)]]
 * [[Comparison of Networked Methodologies]]
 * [[Experimental Implementations]]
-     * [[Axiomatization]]
+     * [[Manufacturing Use Case 1]]
+     * [[Manufacturing Use Case 2]]
+     * [[Manufacturing Use Case 3]]
 * [[References]]
 
