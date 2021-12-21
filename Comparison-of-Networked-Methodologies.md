@@ -1,6 +1,6 @@
 ### Commonalities with NeOn methodology
 
-![](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/Commonalities%20with%20NeOn%20methodology.pdf)
+![](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/comparison%20methodologies.png)
 
 Along this Section we described our proposed methodology shown in Fig. \ref{figure3-1}. Although modularity and heterogeneity are present there, it does not mean they have to be followed, and network of ontology have to be build. On the contrary, our vision is that the development of a new ontology has to be fully justified, as well as, the development of a network of ontologies. Accordingly, modularity and heterogeneity appear as branches to the main workflow in our proposed methodology. That means, those pathways have to be follow only if certain conditions are fulfilled.
 
