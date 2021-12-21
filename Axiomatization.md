@@ -12,10 +12,10 @@ Where:
 But, before making such an estimation, we need to define if we require either a lightweight or a heavyweight ontology. Our criterion is: if the ontology is only for consultation of terms, or only for checking properties, then we have a lightweight task, and a lightweight ontology can be used. If, additionally, we require to perform precise classifications and to create or to select restricted sets of concepts or individuals, then we are in the presence of a heavyweight task. Consequently, we require a heavyweight ontology. The presence of defined concepts in the ontologies in reuse is also another indicator of the need for heavyweight ontologies.
 
 The existence of heavyweight ontologies indicates that the axiomatization process should be carefully considered in order to determine if the target language constructors are expressive enough to reach the expressiveness level required to fulfill our requirements. We have to be aware of the following indicators:
-\begin{itemize}
-	\item The presence of n-ary relations (higher than binary).
-	\item Mereotopological Relations.
-	\item Procedural reasoning and different unit systems
-\end{itemize}
+
+* The presence of n-ary relations (higher than binary).
+* Mereotopological Relations.
+* Procedural reasoning and different unit systems
+
 
 The aforementioned requirements could possibly enhance the expressiveness level of any language using them in a higher level. If any of them are present in the ontology or ontologies, limiting the full implementation of our model, then we should proceed   with a heterogeneity analysis to determine if a heterogeneous layer is required (outcome 6). Otherwise, we can proceed with system implementation.
