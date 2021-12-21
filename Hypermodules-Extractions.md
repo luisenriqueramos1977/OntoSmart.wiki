@@ -198,7 +198,7 @@ Besides obtaining a relation between deployed nodes and mapping, we also conside
 		
 Where _AST_ provides the average of mappings distributed among source and target ontology for a given upper ontology. 
 		
-Within this specific procedure we continue with our methodology proposed in Onto_Smart_ [Building Blocks](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Building-Blocks#ontosmart-building-blocks), specifically in the _Hyper-Rel_ and _Modularity_ activities. 
+Within this specific procedure we continue with our methodology proposed in Onto<em>Smart</em> [Building Blocks](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Building-Blocks#ontosmart-building-blocks), specifically in the _Hyper-Rel_ and _Modularity_ activities. 
 
 
 In the next Building Block description, we will discuss the Axiomatization requirements. 
