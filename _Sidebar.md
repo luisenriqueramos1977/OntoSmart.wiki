@@ -8,5 +8,6 @@
 * [[Axiomatization]]
 * [[Heterogeneity]]
 * [[System (Ontology Evaluation)]]
+* [[Comparison of Networked Methodologies]]
 * [[References]]
 
