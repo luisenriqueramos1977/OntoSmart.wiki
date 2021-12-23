@@ -10,6 +10,13 @@
 
 
 # Dimension: Verifiable
+| Current Ontology Situation  | Scale |Degree |
+| ------------- | ------------- |------------- |
+| Ontology has been referred to  in a research article or a technical report. Author and institution are identified?|1|Degree|
+| Ontology has not been referred in research articles, neither in technical report; but authors are identified and it is available for download in an institutional Web page|0.8|Degree|
+| Ontology has not been refereed in research or report papers and authors cannot be identified; but it is available for download. |0.6|Degree|
+
+
 # Dimension: Integrity
 # Dimension: Timeliness
 
