@@ -31,12 +31,10 @@
 
 | Current Ontology Situation  | Scale |Degree |
 | ------------- | ------------- |------------- |
-|       |1|Degree|
-|    |0.8|Degree|
-| |0.6|Degree|
-|    |0.4|Degree |
-|     |0.2|Degree|
-|  | 0.1 |Degree |
+|Last ontology version was published less than two years ago. |1|Degree|
+|Last ontology version was published more than two years ago and less than five years ago, but some terms are reused in a current ontology.|0.9|Degree|
+|Last ontology version was published more than five years ago, but some terms are mentioned in a current ontology. |0.8|Degree |
+|Last ontology version was published more than two years ago and less than five years ago, but no terms are mentioned in a current ontology. |0.4|Degree|
 
 
 
