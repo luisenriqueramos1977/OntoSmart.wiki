@@ -20,12 +20,12 @@
 # Dimension: Integrity
 | Current Ontology Situation  | Scale |Degree |
 | ------------- | ------------- |------------- |
-|       |1|Degree|
-|    |0.8|Degree|
-| |0.6|Degree|
-|    |0.4|Degree |
-|     |0.2|Degree|
-|  | 0.1 |Degree |
+|The authors explicitly have granted unlimited reuse and change right of the ontology, no accreditation is required. |1|Degree|
+|The authors explicitly have granted unlimited reuse and change right of the ontology, but accreditation is required. |0.8|Degree|
+|Users must request authorization for reuse and change. |0.6|Degree|
+|The authors explicitly have granted unlimited reuse right, changes are not allowed, but accreditation is required. |0.4|Degree |
+|Users must request authorization for reuse, but changes are not allowed.|0.2|Degree|
+|No license information is available. | 0.0 |Degree |
 
 # Dimension: Timeliness
 
