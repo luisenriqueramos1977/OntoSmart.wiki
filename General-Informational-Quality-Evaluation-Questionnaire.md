@@ -29,5 +29,15 @@
 
 # Dimension: Timeliness
 
+| Current Ontology Situation  | Scale |Degree |
+| ------------- | ------------- |------------- |
+|       |1|Degree|
+|    |0.8|Degree|
+| |0.6|Degree|
+|    |0.4|Degree |
+|     |0.2|Degree|
+|  | 0.1 |Degree |
+
+
 
 
