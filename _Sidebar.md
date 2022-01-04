@@ -3,6 +3,7 @@
 * [[Building Blocks]]
 * [[Reusability]]
 * [[Formal Definitions]]
+* [[Proposed Metrics]]
 * [[Multiontology]]
 * [[Hypermodules Extractions]]
 * [[Axiomatization]]
