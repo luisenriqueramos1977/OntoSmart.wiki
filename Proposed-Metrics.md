@@ -1,6 +1,6 @@
-With the definition of the terminology depicted above, we can proceed to propose the following metrics in order to determine when an ontology is upper level. 
+The following metric help us to determine when an ontology is upper level. 
 
-Deployment Measures:
+Deployment Measures
 This metric is illustrated in Fig. [Average C Deployment](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/average_c_deployment.jpg). It indicates how new concepts derive from a mapped concept   which serves as root, either source or target. This measurement provides a numeric relation between the number of mappings present in the ontology, and the number of concepts that are derived from the mapped concept which serves as root. This indicates how many newer concepts arise among mappings, giving us an idea of growth within the mapping instances. 
 	
 The following were the specific deployment measurements used in our evaluation:
