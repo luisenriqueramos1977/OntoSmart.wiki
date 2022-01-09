@@ -1,7 +1,7 @@
-The following metric help us to determine when an ontology is upper level. 
+The following metric helps us to determine when an ontology is at the upper level. 
 
 Deployment Measures
-This metric is illustrated in Fig. [Average C Deployment](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/average_c_deployment.jpg). It indicates how new concepts derive from a mapped concept   which serves as root, either source or target. This measurement provides a numeric relation between the number of mappings present in the ontology, and the number of concepts that are derived from the mapped concept which serves as root. This indicates how many newer concepts arise among mappings, giving us an idea of growth within the mapping instances. 
+This metric is illustrated in Fig. [Average C Deployment](https://github.com/luisenriqueramos1977/OntoSmart/blob/main/images/average_c_deployment.jpg). It indicates how new concepts derive from a mapped concept which serves as root, either source or target. This measurement provides a numeric relation between the number of mappings present in the ontology, and the number of concepts that are derived from the mapped concept which serves as the root. This indicates how many newer concepts arise among mappings, giving us an idea of growth within the mapping instances. 
 	
 The following were the specific deployment measurements used in our evaluation:
 	
@@ -26,4 +26,4 @@ Besides obtaining a relation between deployed nodes and mapping, we also conside
 		
 Where _AST_ provides the average of mappings distributed among source and target ontology for a given upper ontology. 
 		
-Within this specific procedure we continue with our methodology proposed in Onto<em>Smart</em> [Building Blocks](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Building-Blocks#ontosmart-building-blocks), specifically in the _Hyper-Rel_ and _Modularity_ activities. 
+Within this specific procedure, we continue with our methodology proposed in Onto<em>Smart</em> [Building Blocks](https://github.com/luisenriqueramos1977/OntoSmart/wiki/Building-Blocks#ontosmart-building-blocks), specifically in the _Hyper-Rel_ and _Modularity_ activities. 
